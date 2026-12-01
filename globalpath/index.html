@@ -3,9 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="GlobalPath helps learners discover education, scholarships, internships and career opportunities around the world.">
+<meta name="description" content="Find scholarships, study abroad programs, internships, paid research studies and remote freelance work. Explore trusted opportunity sources with GlobalPath.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ndatimanajeande-a11y.github.io/globalpath/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GlobalPath">
+<meta property="og:title" content="GlobalPath | Scholarships, Study Abroad and Remote Opportunities">
+<meta property="og:description" content="Explore scholarships, study programs, internships, paid research and remote freelance opportunities from official sources.">
+<meta property="og:url" content="https://ndatimanajeande-a11y.github.io/globalpath/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="GlobalPath | Find Your Next Opportunity">
+<meta name="twitter:description" content="Discover scholarships, study abroad, paid research, internships and remote work.">
+<link rel="sitemap" type="application/xml" href="https://ndatimanajeande-a11y.github.io/sitemap.xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"GlobalPath","url":"https://ndatimanajeande-a11y.github.io/globalpath/","description":"An independent opportunity discovery directory for scholarships, study abroad, internships, paid research participation, freelance work and online tutoring.","inLanguage":"en","publisher":{"@type":"Person","name":"Ndatimana Jean de Dieu"}}
+</script>
 <meta name="theme-color" content="#102a43">
-<title>GlobalPath | Your next opportunity starts here</title>
+<title>GlobalPath | Scholarships, Study Abroad & Remote Work</title>
 <style>
 :root{--navy:#102a43;--blue:#1769aa;--teal:#0f9d8a;--ink:#182b3a;--muted:#637587;--line:#e4ebf1;--bg:#f5f8fb;--white:#fff;--gold:#f2b84b}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
@@ -31,14 +45,14 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="logo">G</span> GlobalPath</a>
-<nav class="links"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#features">For students</a></nav>
+<nav class="links"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#features">For students</a><a href="#guidance">Search guidance</a></nav>
 <div class="nav-actions"><button class="btn btn-outline" id="trackNav">My applications</button><button class="btn btn-primary" id="profileNav">Create profile</button></div>
 </div></header>
 <main>
 <div class="hero"><div class="wrap hero-grid">
 <div><span class="eyebrow">🌍 A world of opportunity, in one place</span>
-<h1>Your future has<br><span>no borders.</span></h1>
-<p>Discover universities, scholarships, internships and career opportunities around the world. Find your next step and keep your journey organized.</p>
+<h1>Find scholarships,<br><span>study and work</span><br>opportunities worldwide.</h1>
+<p>Search trusted sources for scholarships, study abroad programs, internships, paid research studies, freelance gigs and online tutoring. Compare options and organize your next steps.</p>
 <div class="hero-buttons"><a class="btn btn-primary" href="#explore">Explore opportunities ↗</a><button class="btn btn-outline" id="heroProfile">Build my student profile</button></div>
 <div class="hero-note">For learners and early-career talent everywhere. Start exploring for free.</div></div>
 <div class="visual-card"><div class="visual-top"><div><strong>Your opportunity journey</strong><div class="mini-label">A simple place to get organized</div></div><span class="match">Your next step</span></div>
@@ -50,7 +64,7 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 <div class="stat"><b>One profile</b><span>Reuse your key information</span></div><div class="stat"><b>Global search</b><span>Explore across opportunity types</span></div><div class="stat"><b>One tracker</b><span>Keep your next steps together</span></div>
 </div></div>
 <section id="explore"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Explore opportunities</div><h2>Find your next possibility</h2><p>Search and filter the opportunity directory.</p></div><button class="btn btn-outline" id="allClear">Clear filters</button></div>
+<div class="section-head"><div><div class="kicker">Explore opportunities</div><h2>Find your next possibility</h2><p>Explore official scholarship databases, study programs, paid research platforms and remote work marketplaces. Always confirm eligibility and current openings with the provider.</p></div><button class="btn btn-outline" id="allClear">Clear filters</button></div>
 <div class="search-panel">
 <div class="field"><label for="q">What are you looking for?</label><input id="q" placeholder="Try: computer science, scholarship, internship..."></div>
 <div class="field"><label for="country">Country</label><select id="country"><option value="">All countries</option><option>United States</option><option>United Kingdom</option><option>Germany</option><option>Canada</option><option>Rwanda</option><option>Global / Remote</option></select></div>
@@ -59,8 +73,13 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 </div>
 <div class="tabs" id="tabs"><button class="tab active" data-type="All">All opportunities</button><button class="tab" data-type="University">Universities</button><button class="tab" data-type="Scholarship">Scholarships</button><button class="tab" data-type="Internship">Internships</button><button class="tab" data-type="Work">Jobs</button><button class="tab" data-type="Fellowship">Fellowships</button><button class="tab" data-type="Paid research">Paid meetings</button><button class="tab" data-type="Freelance">Freelance gigs</button><button class="tab" data-type="Microtasks">Microtasks</button><button class="tab" data-type="Tutoring">Online tutoring</button></div>
 <div class="cards" id="cards" aria-live="polite"></div>
-<div class="notice"><strong>Important:</strong> Education cards marked DEMO DATA are fictional examples, not active offers. Paid research and gig cards link to external platforms, not guaranteed jobs or paid bookings. Country eligibility, screening, age limits, payout methods, platform fees and available work vary. Never pay a recruiter to get a job, and never share passwords or one-time codes.</div>
+<div class="notice"><strong>Directory status:</strong> These are starting points that link to external providers, not confirmed live vacancies or guaranteed paid work. Provider websites control current openings, eligibility, selection and payment. Country eligibility, age rules, language, screening and payout options vary. Check whether Rwanda is supported before spending time on an application. Never pay a recruiter to get a job or share passwords and one-time codes. Links reviewed: 1 December 2026.</div>
 </div></section>
+<section id="guidance"><div class="wrap"><div class="section-head"><div><div class="kicker">Start with reliable sources</div><h2>How to search smarter from Rwanda or anywhere</h2><p>Use GlobalPath to find the provider, then verify every requirement on its official website.</p></div></div><div class="feature-grid">
+<div class="feature"><div class="feature-icon">🌍</div><h3>Check nationality rules</h3><p>Scholarships and jobs may be restricted by citizenship, residence, degree level or destination. Read the eligibility section before preparing documents.</p></div>
+<div class="feature"><div class="feature-icon">💳</div><h3>Confirm how you get paid</h3><p>Before doing paid studies or freelance work, check whether the provider supports your country and a payout method you can actually use.</p></div>
+<div class="feature"><div class="feature-icon">🛡️</div><h3>Avoid recruitment scams</h3><p>Use official provider domains, never pay to unlock a job, and never send passwords, verification codes or banking login details.</p></div>
+</div></div></section>
 <section class="features" id="features"><div class="wrap"><div class="section-head"><div><div class="kicker">Built around your journey</div><h2>More than a search engine</h2><p>Tools to help you move from discovery to a prepared application.</p></div></div>
 <div class="feature-grid">
 <div class="feature"><div class="feature-icon">🎓</div><h3>Student profile</h3><p>Keep your education background, interests and goals together in one place.</p></div>
@@ -72,21 +91,27 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 </div></div></section>
 <section id="how"><div class="wrap"><div class="section-head"><div><div class="kicker">Simple steps</div><h2>From searching to taking action</h2><p>Your journey, organized in four steps.</p></div></div>
 <div class="how-grid"><div class="step"><div class="step-num">STEP 01</div><h3>Create your profile</h3><p>Tell GlobalPath about your background and what you want to achieve.</p></div><div class="step"><div class="step-num">STEP 02</div><h3>Explore opportunities</h3><p>Search across countries, study levels and career pathways.</p></div><div class="step"><div class="step-num">STEP 03</div><h3>Save and prepare</h3><p>Keep a shortlist and note the documents and requirements to check.</p></div><div class="step"><div class="step-num">STEP 04</div><h3>Track your progress</h3><p>Update your application status as you move forward.</p></div></div></div></section>
-<div class="wrap"><div class="cta"><div><h2>Your next chapter could start anywhere.</h2><p>Build your profile and start organizing your global opportunity journey.</p></div><button class="btn btn-primary" id="ctaProfile">Get started →</button></div></div>
+<section id="faq"><div class="wrap"><div class="section-head"><div><div class="kicker">Frequently asked questions</div><h2>Before you apply</h2><p>Quick answers for using GlobalPath safely.</p></div></div>
+<div class="feature-grid">
+<div class="feature"><h3>Is GlobalPath a scholarship provider?</h3><p>No. GlobalPath is an independent directory that helps you discover official scholarship and study funding sources. Applications are handled by the university or funder.</p></div>
+<div class="feature"><h3>Can people in Rwanda use paid research websites?</h3><p>It depends on each platform and study. Check its supported countries, identity requirements and payout methods before registering. A website being global does not mean every study accepts Rwandan participants.</p></div>
+<div class="feature"><h3>Does GlobalPath guarantee online income?</h3><p>No. Freelance marketplaces and research platforms have screening, competition, fees and variable task availability. Earnings are never guaranteed.</p></div>
+<div class="feature"><h3>Does GlobalPath store my documents?</h3><p>This version stores only the profile fields and saved list in your browser's local storage. Do not enter passwords, bank details or upload sensitive documents.</p></div>
+</div></div></section>\n<div class="wrap"><div class="cta"><div><h2>Your next chapter could start anywhere.</h2><p>Build your profile and start organizing your global opportunity journey.</p></div><button class="btn btn-primary" id="ctaProfile">Get started →</button></div></div>
 </main>
-<footer><div class="wrap foot"><div><a class="brand" href="#" style="color:#fff"><span class="logo">G</span> GlobalPath</a><p><small>Discover. Prepare. Go further.</small></p></div><div><strong>Explore</strong><p><a href="#explore">Opportunities</a><br><a href="#features">Student tools</a><br><a href="#how">How it works</a></p></div><div><strong>Important</strong><p><small>GlobalPath is an independent prototype.<br>It is not affiliated with Common App or any university.<br>Verify opportunities with official providers.</small></p></div></div></footer>
+<footer><div class="wrap foot"><div><a class="brand" href="#" style="color:#fff"><span class="logo">G</span> GlobalPath</a><p><small>Discover. Prepare. Go further.</small></p></div><div><strong>Explore</strong><p><a href="#explore">Opportunities</a><br><a href="#features">Student tools</a><br><a href="#how">How it works</a></p></div><div><strong>Important</strong><p><small>GlobalPath is an independent directory prototype.<br>It is not affiliated with Common App, universities or providers.<br>Listings are links, not guarantees. Verify each offer.</small></p></div></div></footer>
 <div class="modal-backdrop" id="profileModal"><div class="modal"><div class="modal-head"><h2>Your student profile</h2><button class="close" data-close>✕</button></div><p>Enter a few details to personalize your opportunity journey. This prototype stores your profile only in this browser.</p>
 <form id="profileForm"><div class="form-grid"><div class="field"><label for="fullName">Full name</label><input id="fullName" required placeholder="Your name"></div><div class="field"><label for="homeCountry">Country of residence</label><input id="homeCountry" placeholder="Your country"></div><div class="field"><label for="interest">Field of interest</label><input id="interest" placeholder="e.g. Engineering"></div><div class="field"><label for="goal">Main goal</label><select id="goal"><option>Study abroad</option><option>Scholarship</option><option>Internship</option><option>Find work</option><option>Explore all opportunities</option></select></div></div><div class="modal-actions"><button type="button" class="btn btn-outline" data-close>Cancel</button><button class="btn btn-primary" type="submit">Save profile</button></div></form></div></div>
 <div class="modal-backdrop" id="trackModal"><div class="modal"><div class="modal-head"><h2>My applications</h2><button class="close" data-close>✕</button></div><p>Your saved opportunities and progress notes appear here. External platforms handle their own applications and payments.</p><div id="savedList"></div><div class="modal-actions"><button class="btn btn-primary" data-close>Done</button></div></div></div>
 <div class="toast" id="toast" role="status"></div>
 <script>
 const listings=[
-{id:1,type:"University",title:"International Undergraduate Pathway",org:"Global University Example",country:"United States",level:"Undergraduate",field:"Multiple fields",desc:"Example university listing for testing search and saved opportunities.",url:"https://example.org",demo:true},
-{id:2,type:"Scholarship",title:"Future Leaders Scholarship",org:"Example Education Foundation",country:"United Kingdom",level:"Undergraduate",field:"Leadership and academics",desc:"Demonstration scholarship card. Replace with a verified official listing.",url:"https://example.org",demo:true},
-{id:3,type:"Internship",title:"Digital Skills Internship",org:"Example Innovation Lab",country:"Global / Remote",level:"Early career",field:"Technology",desc:"Sample remote internship listing for testing the directory.",url:"https://example.org",demo:true},
-{id:4,type:"Work",title:"Junior Research Assistant",org:"Example Research Network",country:"Germany",level:"Early career",field:"Research",desc:"Illustrative early-career role. Not an active vacancy.",url:"https://example.org",demo:true},
-{id:5,type:"Fellowship",title:"Emerging Changemakers Fellowship",org:"Example Global Institute",country:"Canada",level:"Graduate",field:"Leadership",desc:"Sample fellowship entry. Verify all requirements with the provider.",url:"https://example.org",demo:true},
-{id:6,type:"Scholarship",title:"STEM Access Award",org:"Example Science Fund",country:"Rwanda",level:"Undergraduate",field:"Science and engineering",desc:"Fictional local example to demonstrate country filtering.",url:"https://example.org",demo:true},
+{id:1,type:"Scholarship",title:"DAAD Scholarship Database",org:"German Academic Exchange Service",country:"Germany",level:"Graduate",field:"Study · research · engineering · sciences",desc:"Search funding by country of residence, academic level, purpose and subject. Check each programme's country rules and current deadline.",url:"https://www.daad.de/en/study-and-research-in-germany/scholarships/",demo:false},
+{id:2,type:"Scholarship",title:"Erasmus Mundus Joint Masters",org:"European Commission · Erasmus+",country:"Global / Remote",level:"Graduate",field:"Joint master's · study in multiple countries",desc:"Explore joint master's programmes. Full scholarships are available for selected applicants worldwide; apply directly to the programme consortium and check its current call.",url:"https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",demo:false},
+{id:3,type:"Scholarship",title:"Scholarships and funding to study in Europe",org:"European Education Area",country:"Global / Remote",level:"All levels",field:"European study funding · grants · scholarships",desc:"Official European Union guide to national funding schemes, Erasmus opportunities, university funding and scholarship databases.",url:"https://education.ec.europa.eu/study-in-europe/planning-your-studies/scholarships-and-funding",demo:false},
+{id:4,type:"Scholarship",title:"Scholarship and financial aid guidance",org:"EducationUSA",country:"United States",level:"Undergraduate",field:"US university funding · financial aid",desc:"Start with official EducationUSA guidance and then confirm international student aid directly with each US university. Awards and eligibility differ by institution.",url:"https://educationusa.state.gov/your-5-steps-us-study/finance-your-studies",demo:false},
+{id:5,type:"Fellowship",title:"Research jobs and funding opportunities",org:"EURAXESS",country:"Global / Remote",level:"Graduate",field:"Research careers · doctoral funding · fellowships",desc:"Search research jobs, funding and mobility information across Europe. Read each host institution's eligibility and employment terms.",url:"https://euraxess.ec.europa.eu/jobs",demo:false},
+{id:6,type:"Work",title:"United Nations jobs, internships and consultancies",org:"United Nations Careers",country:"Global / Remote",level:"Early career",field:"International development · policy · operations · internships",desc:"Browse official UN Secretariat vacancies, internships and consultancies. Eligibility and duty station requirements are specific to each vacancy. The UN says it does not charge recruitment fees.",url:"https://careers.un.org/",demo:false},
 {id:7,type:"Paid research",title:"Paid interviews, focus groups and research studies",org:"User Interviews",country:"Global / Remote",level:"All levels",field:"Paid meetings · consumer research · product feedback",desc:"Create a participant profile, apply to studies that fit your background, attend the scheduled session and receive the stated incentive if selected and the study is completed. Country coverage and reward method vary.",url:"https://www.userinterviews.com/participants/signup",demo:false},
 {id:8,type:"Paid research",title:"Paid expert calls and research interviews",org:"Respondent",country:"Global / Remote",level:"Early career",field:"Paid meetings · professional expertise · focus groups",desc:"A platform for paid research studies and interviews. Many studies require a specific job, industry or consumer profile. Screening and selection are not guaranteed; confirm payment terms before accepting.",url:"https://www.respondent.io/become-a-participant",demo:false},
 {id:9,type:"Paid research",title:"Paid academic studies and online tasks",org:"Prolific",country:"Global / Remote",level:"All levels",field:"Research participation · surveys · AI studies",desc:"Opt-in academic and AI research tasks. Participant registration may involve a waitlist and country eligibility restrictions. Check supported countries and cash-out options before joining.",url:"https://www.prolific.com/participants-join-us",demo:false},
