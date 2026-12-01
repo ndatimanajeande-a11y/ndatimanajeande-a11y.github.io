@@ -1,30 +1,31 @@
-# GlobalPath — Education, paid research and independent work
+# GlobalPath
 
-GlobalPath is an independent project area inside the personal GitHub Pages website of `ndatimanajeande-a11y`.
+GlobalPath is an independent opportunity discovery directory and application organizer for learners and early-career people worldwide.
 
-## Current MVP
-- Responsive education and opportunity discovery page.
-- Search and filters for universities, scholarships, internships, jobs and fellowships.
-- Paid research participation and paid meeting discovery (User Interviews, Respondent, Prolific, UserTesting).
-- Independent earning platforms (Upwork, Fiverr, Freelancer, Contra, Clickworker and Preply).
-- Browser-local profile, saved list and progress tracking.
+## Live page
+https://ndatimanajeande-a11y.github.io/globalpath/
 
-## Important distinctions
-- The six education listings currently marked `DEMO DATA` are fictional examples. They must be replaced with confirmed, official opportunities before being advertised as real.
-- `EXTERNAL PLATFORM` cards are links to third-party platforms, not a claim that a particular paid study, job, client contract or meeting is currently open to the user.
-- Selection is never guaranteed. Availability, country eligibility, age rules, identity checks, fees, task supply, payment rails and payout thresholds vary by platform and may change. Check the platform's current official terms before investing time.
-- Never pay an individual recruiter to unlock a job, buy a guaranteed interview, or receive a promised payment. Never share passwords, one-time codes or sensitive identity documents through informal messages.
+## What it includes
+- Search and filter external scholarship, study, research, internship, work and gig platforms.
+- Participant links for paid research and user interviews.
+- Freelance marketplaces, microtask and online tutoring links.
+- Browser-only profile, saved list and application status tracker.
+- Search metadata, canonical URL, social sharing metadata, JSON-LD WebSite data, sitemap and robots file.
 
-## Publish location
-This folder is intended to be deployed as a subpath of the personal GitHub Pages site:
-`https://ndatimanajeande-a11y.github.io/globalpath/`
+## Accuracy and safety
+- Directory entries are starting points, not confirmed vacancies or guaranteed paid work.
+- Providers control eligibility, country support, selection, availability, deadlines, fees and payouts.
+- Check whether Rwanda is supported before signing up or investing time.
+- Never pay a recruiter to access a job. Never share passwords or one-time codes.
+- GlobalPath is not affiliated with Common App, any university, employer or linked provider.
 
-## Current technical limitations
-This is a static front-end MVP. Profile and saved items are stored only in the current browser using local storage. There are no real user accounts, cloud database, secure document vault, automatic job feed, AI matching, email alerts or direct application submission yet.
+## Technical limits
+This is a static GitHub Pages prototype. Profile and saved data are stored in the visitor's browser local storage. It has no backend, real user accounts, secure document storage, live provider feeds, automatic deadline alerts, AI matching or server-side data synchronization. Do not store sensitive information in this prototype.
 
-## Next development milestones
-1. Replace fictional education entries with a reviewed, source-linked opportunity database.
-2. Add a backend, authentication and user-specific database.
-3. Add country-aware eligibility and payment-method information for Rwanda and other regions.
-4. Add deadline notifications, document vault with private access controls, and AI application assistance.
-5. Add moderation and scam-reporting processes for external listings.
+## Google indexing
+After GitHub Pages is serving the page:
+1. Add https://ndatimanajeande-a11y.github.io/ as a URL-prefix property in Google Search Console.
+2. Verify ownership using one of Google's supported methods.
+3. Submit https://ndatimanajeande-a11y.github.io/sitemap.xml.
+4. Use URL Inspection on the GlobalPath URL and request indexing.
+5. Recheck indexing and search performance over the following weeks. Indexing and ranking are controlled by Google and are not guaranteed.
