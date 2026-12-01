@@ -38,7 +38,7 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 .modal-backdrop{position:fixed;inset:0;background:#06182799;display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal-backdrop.show{display:flex}.modal{width:min(560px,100%);max-height:88vh;overflow:auto;background:#fff;border-radius:18px;padding:24px}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal h2{margin:0;color:var(--navy)}.close{border:0;background:#eef2f5;border-radius:9px;padding:7px 10px;cursor:pointer}.modal p{color:var(--muted)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.modal .field{margin-top:12px}.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
 .notice{font-size:.8rem;color:#6b7f90;background:#f0f5f8;padding:11px 13px;border-radius:10px;margin-top:18px}
 .toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#102a43;color:#fff;padding:11px 16px;border-radius:10px;z-index:50;transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.visual-card{max-width:520px}.cards{grid-template-columns:repeat(2,1fr)}.search-panel{grid-template-columns:1fr 1fr}.search-panel .field:first-child{grid-column:1/-1}.feature-grid{grid-template-columns:repeat(2,1fr)}.how-grid{grid-template-columns:repeat(2,1fr)}.links{display:none}}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.visual-card{max-width:520px}.cards{grid-template-columns:repeat(2,1fr)}.search-panel{grid-template-columns:1fr 1fr}.search-panel .field:first-child{grid-column:1/-1}.feature-grid{grid-template-columns:repeat(2,1fr)}.how-grid{grid-template-columns:repeat(2,1fr)}.nav{position:relative}.menu-toggle{display:inline-flex}.links{display:none}.links.open{display:flex;position:absolute;top:calc(100% + 4px);left:0;right:0;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 14px;box-shadow:0 12px 24px #102a4320}.links.open a{padding:10px 0}}
 @media(max-width:560px){.nav{height:62px}.nav-actions .btn-outline{display:none}.hero{padding:55px 0}.hero-grid{gap:30px}.stats{grid-template-columns:1fr;margin-top:15px}.stat{display:flex;justify-content:space-between;align-items:center;padding:13px 16px}.section-head{display:block}.section-head .btn{margin-top:12px}.search-panel{grid-template-columns:1fr}.search-panel .field:first-child{grid-column:auto}.cards,.feature-grid,.how-grid{grid-template-columns:1fr}.cta{display:block;padding:27px}.cta .btn{margin-top:18px}.form-grid{grid-template-columns:1fr}.hero h1{font-size:2.65rem}}
 
 /* Academic and regional matching */
@@ -56,13 +56,17 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 @media(max-width:700px){.match-grid{grid-template-columns:1fr 1fr}.match-panel{padding:18px}}
 @media(max-width:460px){.match-grid{grid-template-columns:1fr}}
 
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;color:var(--navy)}
+.skip-link{position:absolute;left:-9999px;top:8px;background:#fff;color:var(--navy);padding:10px 14px;border-radius:8px;z-index:100}
+.skip-link:focus{left:10px}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#explore">Skip to opportunities</a>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="logo">G</span> GlobalPath</a>
-<nav class="links"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#features">For students</a><a href="#guidance">Search guidance</a><a href="https://ndatimanajeande-a11y.github.io/">Ndatimana Home</a></nav>
-<div class="nav-actions"><button class="btn btn-outline" id="trackNav">My applications</button><button class="btn btn-primary" id="profileNav">Create profile</button></div>
+<nav class="links" id="mainLinks"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#features">For students</a><a href="#guidance">Search guidance</a><a href="https://ndatimanajeande-a11y.github.io/">Ndatimana Home</a></nav>
+<div class="nav-actions"><button class="btn menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainLinks" aria-label="Toggle navigation">Menu</button><button class="btn btn-outline" id="trackNav">My applications</button><button class="btn btn-primary" id="profileNav">Create profile</button></div>
 </div></header>
 <main>
 <div class="hero"><div class="wrap hero-grid">
@@ -184,6 +188,8 @@ function closeModals(){$$(" .modal-backdrop")}
 function $$(sel){document.querySelectorAll(sel).forEach(x=>x.classList.remove("show"))}
 ["profileNav","heroProfile","ctaProfile"].forEach(id=>$(id).addEventListener("click",()=>openModal("profileModal")));
 $("trackNav").addEventListener("click",()=>{renderSaved();openModal("trackModal")});
+$("menuToggle").addEventListener("click",()=>{const open=$("mainLinks").classList.toggle("open");$("menuToggle").setAttribute("aria-expanded",String(open));$("menuToggle").textContent=open?"Close":"Menu";});
+document.querySelectorAll("#mainLinks a").forEach(a=>a.addEventListener("click",()=>{$("mainLinks").classList.remove("open");$("menuToggle").setAttribute("aria-expanded","false");$("menuToggle").textContent="Menu";}));
 document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>b.closest(".modal-backdrop").classList.remove("show")));
 document.querySelectorAll(".modal-backdrop").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("show")}));
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));b.classList.add("active");activeType=b.dataset.type;render()}));
