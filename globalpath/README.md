@@ -2,8 +2,11 @@
 
 GlobalPath is an independent opportunity discovery directory and application organizer for learners and early-career people worldwide.
 
-## Live page
-https://ndatimanajeande-a11y.github.io/globalpath/
+## Live pages
+- Main platform: https://ndatimanajeande-a11y.github.io/globalpath/
+- About: https://ndatimanajeande-a11y.github.io/globalpath/about.html
+- Privacy: https://ndatimanajeande-a11y.github.io/globalpath/privacy.html
+- Terms: https://ndatimanajeande-a11y.github.io/globalpath/terms.html
 
 ## What it includes
 - Search and filter external scholarship, study, research, internship, work and gig platforms.
@@ -29,3 +32,25 @@ After GitHub Pages is serving the page:
 3. Submit https://ndatimanajeande-a11y.github.io/sitemap.xml.
 4. Use URL Inspection on the GlobalPath URL and request indexing.
 5. Recheck indexing and search performance over the following weeks. Indexing and ranking are controlled by Google and are not guaranteed.
+
+
+## Publish or move the site
+
+This folder is a self-contained static website. It does not need npm, a build command, a database or paid hosting.
+
+### GitHub Pages (current hosting)
+The parent repository is a GitHub Pages user site. Keep this folder at `globalpath/` and commit changes to `main`. The published address is `https://ndatimanajeande-a11y.github.io/globalpath/`. In repository **Settings → Pages**, the source should be **Deploy from a branch**, branch **main**, folder **/(root)**.
+
+### Other static hosts
+To move GlobalPath to another static host, upload the contents of this `globalpath/` folder as the site's document root. Ensure the host serves `index.html` by default and preserves the relative paths to `about.html`, `privacy.html` and `terms.html`. No environment variables or secret keys are required.
+
+### Directory maintenance
+Before adding or changing an entry:
+1. Use the provider's official programme or careers page as the source.
+2. Confirm the exact URL, current programme name, education stage, location, deadline, payment or funding conditions, and country restrictions.
+3. Mark evergreen portals as directory resources, not open vacancies.
+4. Add a deadline only when it is visible on the official current call. Remove or relabel expired calls promptly.
+5. Never imply that a listing guarantees selection, income, admission or eligibility.
+
+### Before adding backend features
+The current browser-only privacy notice is accurate for this static prototype. If you add accounts, analytics, cookies beyond essential hosting, forms, cloud sync or a database, review security, consent, retention, access controls and the privacy notice before launch.
