@@ -37,3 +37,27 @@ The Projects page includes a video player that expects a file named `clean-water
 ## Content accuracy
 
 Project descriptions distinguish early research and author-reported impact from independently verified results. The water-filtration research is preliminary and is not a certification of drinking-water safety.
+
+
+## GlobalPath student opportunity platform
+
+- Live platform: https://ndatimanajeande-a11y.github.io/globalpath/
+- About: https://ndatimanajeande-a11y.github.io/globalpath/about.html
+- Privacy notice: https://ndatimanajeande-a11y.github.io/globalpath/privacy.html
+- Terms of use: https://ndatimanajeande-a11y.github.io/globalpath/terms.html
+
+GlobalPath is a free, static opportunity-discovery directory for students worldwide. It links to external scholarship databases, university resources, internships, research participation and work platforms. The profile matcher ranks the existing directory entries by simple text-based relevance; its scores are not admissions or hiring probabilities.
+
+### Hosting and deployment
+
+GlobalPath lives in the `globalpath/` folder of this GitHub Pages repository. It is published automatically with the rest of this user-site repository when changes are committed to the `main` branch. No build command, package manager, database or paid hosting plan is required.
+
+To publish from a fresh copy of this repository, open **Settings → Pages** in GitHub and select **Deploy from a branch**, branch **main**, folder **/(root)**. Keep the GlobalPath files in `/globalpath`; its public URL will be `https://ndatimanajeande-a11y.github.io/globalpath/`.
+
+### Current technical scope
+
+- Static HTML, CSS and JavaScript; no build step or server required.
+- Student profile, saved opportunities and tracker statuses are stored in browser local storage only.
+- No online account, cloud synchronization, live vacancy feed, email alerts, payment processing or application submission.
+- Directory records and deadlines must be reviewed and updated manually. Always verify the official provider page before applying.
+- Privacy and terms pages describe the current prototype and must be updated before adding accounts, analytics, forms or server-side storage.
