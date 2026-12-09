@@ -1,71 +1,73 @@
-# Ndatimana Jean de Dieu
+# Jean de Dieu Ndatimana
 
-**Rwandan gap-year learner | Emerging technology builder | Community-focused problem solver**
+**Building knowledge. Creating practical solutions. Serving people.**
 
-I am from Rwanda and am currently on a gap year. I use this time to keep learning, develop practical projects and prepare for my next educational opportunity.
+I am a Rwandan learner and emerging project builder interested in using science, technology, and entrepreneurship to address practical challenges. My story begins on Nkombo Island, Rwanda, where growing up with limited resources shaped my curiosity, resilience, and commitment to learning.
 
-I previously studied online at the **University of the People for one term**. I paused my studies because the cost became difficult to sustain. I am **not currently enrolled at a university**. I remain committed to continuing my education through an affordable pathway.
+I am currently on a gap year, continuing independent learning and preparing for my next educational opportunity. I previously studied online at the University of the People for one term. I am not currently enrolled at a university.
 
-## Explore my work
+[Visit my portfolio](https://ndatimanajeande-a11y.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/) · [Explore my GitHub projects](https://github.com/ndatimanajeande-a11y)
 
-- **Portfolio:** https://ndatimanajeande-a11y.github.io/
-- **Projects:** https://ndatimanajeande-a11y.github.io/projects.html
+---
 
-- **PAIS Movement applicant portfolio:** https://ndatimanajeande-a11y.github.io/pais-missionary-portfolio.html
-- **Articles and personal story:** https://ndatimanajeande-a11y.github.io/blog.html
-- **LinkedIn:** https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/
-- **Delphi digital profile:** https://www.delphi.co/ndatimana-dieu
+## What I care about
 
-## Selected projects
+- **Science and engineering:** chemistry, water quality, and practical problem-solving.
+- **Technology:** computer science, AI, cybersecurity, and useful digital products.
+- **Education:** widening access to learning and opportunities for students.
+- **Community:** entrepreneurship, youth leadership, mentoring, and service.
 
-### GlobalPath
-A free, static opportunity-discovery directory for students worldwide. It brings together links to scholarship databases, university resources, internships, research opportunities and work platforms.
+## Projects
 
-- Live project: https://ndatimanajeande-a11y.github.io/globalpath/
-- GlobalPath is an early-stage directory. Its matching feature uses text-based relevance, not admissions or hiring probabilities.
-- Saved profiles and tracker statuses are stored in the visitor's browser. There are no online accounts, cloud sync, live vacancy feeds or application submissions.
+### [GlobalPath](https://ndatimanajeande-a11y.github.io/globalpath/)
+An early-stage, free opportunity-discovery directory for students worldwide. It points learners toward scholarship databases, university resources, internships, research opportunities, and work platforms.
 
-### Ripple Rwanda
-A proposed scheduled, fixed-price cargo-delivery concept for market vendors and small businesses in Kigali.
+**Current limitations:** relevance is based on text matching, not admission or hiring probabilities. Saved information stays in the visitor's browser. There are no online accounts, cloud synchronization, live vacancy feeds, or application submissions.
 
-- Prototype: https://ndatimanajeande-a11y.github.io/ripple-rwanda/
-- This is a concept demonstration, not a live logistics service. Booking, tracking, payments and dispatch are not connected to live systems.
+### [Ripple Rwanda](https://ndatimanajeande-a11y.github.io/ripple-rwanda/)
+A concept demonstration exploring scheduled, fixed-price cargo delivery for market vendors and small businesses in Kigali.
 
-### Affordable water-filtration exploration
-A school and community-focused project exploring low-cost water filtration ideas and practical water-quality challenges in Rwanda.
+**Current status:** this is a prototype, not a live logistics service. Booking, dispatch, tracking, and payments are not connected to live systems.
 
-- Project overview: https://ndatimanajeande-a11y.github.io/projects.html
-- Early project measurements and impact figures are project-reported, not independently certified. A filtration prototype is not proof that water is safe to drink; appropriate laboratory testing is necessary.
+### [Water-filtration exploration](https://ndatimanajeande-a11y.github.io/projects.html)
+A learning and community-focused exploration of affordable water filtration and water-quality challenges in Rwanda.
 
-### Other learning and collaboration
-The portfolio also documents work and learning related to AI, small-business tools, agriculture, leadership and community initiatives. Each project page should be read for its specific role, collaborators and current stage.
+**Important note:** project measurements are reported as exploratory work, not independent certification. A prototype alone does not establish that water is safe to drink; appropriate laboratory testing is essential.
 
-## What I am learning and exploring
+### [Personal story and articles](https://ndatimanajeande-a11y.github.io/blog.html)
+Reflections on my journey, education, technology, leadership, and lessons from building projects.
 
-- Computer science and software development
-- Artificial intelligence and digital products
+## Learning
+
+I am developing my knowledge in:
+
+- Computer science and web development
+- Artificial intelligence and digital innovation
 - Cybersecurity fundamentals
-- Entrepreneurship and practical problem-solving
-- Chemistry, engineering and affordable water solutions
-- Youth leadership, mentoring and education access
+- Chemistry, engineering, and water solutions
+- Entrepreneurship, communication, and leadership
 
-## Personal story
+My portfolio currently uses **HTML, CSS, and JavaScript** for its static website. I aim to keep learning by building, testing, documenting, and improving practical projects.
 
-My story begins in Nkombo Island, Rwanda. Growing up with limited resources shaped how I see education, technology and opportunity. I am interested in learning how practical ideas can respond to everyday challenges in communities like mine.
+## Experience and development
 
-Read my articles and reflections: https://ndatimanajeande-a11y.github.io/blog.html
+My learning journey includes leadership development, community participation, peer learning, public speaking, and cybersecurity training. I document experiences in more detail on my [portfolio](https://ndatimanajeande-a11y.github.io/) and avoid presenting participation or early-stage work as qualifications I have not earned.
 
-## Website and technical notes
+## My direction
 
-This repository publishes my personal portfolio through GitHub Pages.
+I hope to deepen my education in science and technology, contribute to research and practical engineering, and help create solutions that serve communities with limited resources.
 
-- Main site: https://ndatimanajeande-a11y.github.io/
-- Projects: https://ndatimanajeande-a11y.github.io/projects.html
-- Articles: https://ndatimanajeande-a11y.github.io/blog.html
-- Sitemap: https://ndatimanajeande-a11y.github.io/sitemap.xml
+I believe progress comes from curiosity, consistent work, honest reflection, and using what we learn to help others.
 
-The portfolio uses static HTML, CSS and JavaScript. GlobalPath is stored in the `globalpath/` folder. No build command or paid hosting plan is required for the current static site.
+## Explore more
 
-## Contact
+- [Personal portfolio](https://ndatimanajeande-a11y.github.io/)
+- [Projects](https://ndatimanajeande-a11y.github.io/projects.html)
+- [Articles and personal story](https://ndatimanajeande-a11y.github.io/blog.html)
+- [PAIS Movement applicant portfolio](https://ndatimanajeande-a11y.github.io/pais-missionary-portfolio.html)
+- [LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/)
+- [Delphi digital profile](https://www.delphi.co/ndatimana-dieu)
 
-For collaboration, learning opportunities or project conversations, connect with me on [LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/) or explore the links on my portfolio.
+---
+
+*From Nkombo Island, Rwanda, with a commitment to keep learning and building for a better future.*
