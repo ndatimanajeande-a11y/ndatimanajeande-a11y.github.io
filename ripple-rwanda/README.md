@@ -1,0 +1,51 @@
+# Ripple Rwanda
+
+**A concept exploring more dependable local cargo delivery in Kigali.**
+
+Ripple Rwanda is a project concept focused on scheduled, fixed-price cargo delivery for market vendors and small businesses. The aim is to explore how a simple booking experience and clear communication could make local deliveries easier to arrange.
+
+## Project links
+
+- Concept demonstration: https://ndatimanajeande-a11y.github.io/ripple-rwanda/
+- Main portfolio: https://ndatimanajeande-a11y.github.io/projects.html
+
+## Problem being explored
+
+Small businesses and market vendors may need to move goods reliably while managing cost, time and communication. Ripple Rwanda explores a simple service concept around scheduled delivery requests and customer communication.
+
+## Current status
+
+This repository folder contains a prototype and supporting workflow material. It should not be described as a fully operating logistics service.
+
+Unless separately tested and confirmed:
+- Booking forms are demonstrations and are not proof of a functioning dispatch operation.
+- Live driver assignment, GPS tracking and delivery status are not available.
+- Payments are not processed by the prototype.
+- A displayed price or service area is a concept assumption and must be confirmed before real-world use.
+
+## Technology
+
+- HTML, CSS and JavaScript for the customer-facing prototype.
+- Google Apps Script and Google Sheets materials for exploring booking-record workflows.
+
+## Folder contents
+
+- `index.html`: customer-facing concept demonstration.
+- `Code.gs`: Apps Script code for the booking workflow.
+- `SETUP-CUSTOMER-MANAGEMENT.md`: setup and workflow notes.
+
+## Development priorities
+
+1. Test the booking flow end to end using non-sensitive test data.
+2. Confirm that submitted requests are recorded correctly before describing the workflow as operational.
+3. Define service areas, pricing, delivery responsibilities and customer support.
+4. Add privacy, data-retention and security safeguards before collecting real customer information.
+5. Document any pilot results with dates, scope and evidence.
+
+## Safety and privacy
+
+Do not commit customer names, phone numbers, addresses, access tokens, API keys, spreadsheet credentials or other private information. Use placeholders in examples and keep secrets outside public source code.
+
+## About the project
+
+Ripple Rwanda is an early-stage initiative in development. Its purpose is to learn, test assumptions and explore a useful service concept. Claims about customers served, revenue, completed deliveries or operational performance should only be added when supported by records.
