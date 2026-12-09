@@ -61,3 +61,13 @@ Growing up around Lake Kivu helped me recognise how important water and sanitati
 I also hope to represent Rwanda as a scientist and innovator, showing that ideas and solutions can emerge from communities where access to resources has not always been easy.
 
 My journey is still developing. But the curiosity that began with a small library book continues to guide me. I want to keep asking questions, learning from failure, building practical solutions and using education to create opportunities beyond myself.
+
+## The Reality Behind the Dream
+
+Some of the reasons I want to work on practical community solutions are visible in ordinary moments around me.
+
+**Photograph 1: Water containers at home.** The yellow jerrycans, buckets and basins in this photograph are part of the everyday work of storing and handling water. They remind me that access to water is not only a technical subject. It affects daily routines, families and the time people spend meeting basic needs. I want my future work in water science and engineering to respond to realities like these, with solutions that are safe, affordable and maintainable.
+
+**Photograph 2: A wall of inspiration.** The second photograph shows a small room with papers, pictures, university materials and reminders covering the wall, beneath a single bright bulb. To me, it represents the habit of keeping possibilities in sight even when the space and resources around me are modest. The materials on the wall are reminders to keep learning, exploring opportunities and working toward a future that can serve others.
+
+These photographs belong beside the story because they show two sides of the journey: the everyday challenges that make the work meaningful, and the hopes that encourage me to keep moving forward.
