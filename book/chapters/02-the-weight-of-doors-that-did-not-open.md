@@ -6,18 +6,18 @@ My journey toward higher education and meaningful work has not been a straight r
 
 In January 2026, I submitted an application to Amherst College through the Common Application. In April 2026, I received an unsuccessful decision. I had hoped for a different answer, but I had to accept that this particular application had not opened the door I wanted.
 
-Other education applications brought different kinds of disappointment. Hungary did not nominate me for the opportunity I had applied for. My application for a Chinese Government Scholarship was reviewed, but other applicants were selected. Reed College placed me on its waitlist, which was not the same as a final rejection. I was also not selected for an Aspire grant that would have helped with examination fees. Each outcome was different, but each reminded me how much hope a person can place in an application.
+I also explored other scholarship and university opportunities. Not every part of that journey ended with a clear decision, and I want to be careful not to describe an application as rejected unless I have a message confirming that outcome. I began an Aspire Academic Advancement Grant application in September 2026 to seek support for standardized examination registration fees. An Aspire reminder dated September 15 said that I had started the application but had not yet submitted it. I therefore cannot describe that grant as a rejection.
 
 That was not the end of my efforts. I kept applying and looking for ways to learn, build and serve. Some opportunities ended in rejection. Others ended in non-selection, a capacity decision or a delay. I began to understand that these outcomes should not all be described in the same way.
 
 ## The decisions I received
 
-The following dates and outcomes are drawn from the messages I received:
+The following dates and outcomes are confirmed by messages in my email:
 
 - **April 25, 2026 — Africa CEO Forum 2026:** My pre-registration was not accepted. The organisers explained that they had to limit attendance because of high demand and consider factors such as company size, country representation, sector and seniority. This was a declined pre-registration, not a judgement on my worth.
 - **August 15, 2026 — Hanga Pitchfest:** I received a rejection notice. The message said my application did not meet the eligibility requirements for that particular opportunity and encouraged me to stay connected for future opportunities.
 - **September 8, 2026 — YCompassion Leadership Programme:** I was not offered a scholarship place. The programme explained that there were few scholarships and that, in this round, it prioritised applicants whose work had been directly affected by global aid funding cuts. I replied on October 19, thanked the team and asked to be considered for future opportunities and possible ways to contribute from Rwanda.
-- **September 14, 2026 — Oboe Learn-a-thon:** I was not selected as a winner. However, the organisers gave participants a one-year Oboe Pro subscription at no cost. The competition had also ended earlier than planned after the platform struggled to handle more than 12,000 registrations. This was a competition outcome, not a university admission rejection.
+- **September 14, 2026 — Oboe Learn-a-thon:** I was not selected as a winner. However, the organisers gave participants a one-year Oboe Pro subscription at no cost. The competition had ended earlier than planned after the platform struggled to handle more than 12,000 registrations. This was a competition outcome, not a university admission rejection.
 - **September 24, 2026 — Japan Water Forum Fund 2026:** I was informed that my project had not been selected for funding after the review and screening process.
 
 There were also events that were not rejections:
@@ -25,7 +25,7 @@ There were also events that were not rejections:
 - **June 3, 2026 — TechRise STEM Training:** The American Center informed participants that the training had been postponed to June 25, 2026. A postponement is a delay, not a rejection.
 - **November 8, 2026 — HEC Government Study Loan, January 2027 intake:** The Higher Education Council told me that my application was still under review and that I would be notified when the evaluation was complete. At that point, there was no final decision.
 
-I want to record these details honestly. A declined registration, a scholarship decision, a competition result, a waitlist, a postponed event and an application still under review are different experiences. Naming them correctly matters because my story should be truthful, not exaggerated.
+I want to record these details honestly. A declined registration, a scholarship decision, a competition result, a grant application that I started but did not submit, a postponed event and an application still under review are different experiences. Naming them correctly matters because my story should be truthful, not exaggerated.
 
 ## The rain, the bicycle and the questions
 
