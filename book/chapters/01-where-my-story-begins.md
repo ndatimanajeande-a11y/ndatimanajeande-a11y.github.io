@@ -71,3 +71,13 @@ Some of the reasons I want to work on practical community solutions are visible 
 **Photograph 2: A wall of inspiration.** The second photograph shows a small room with papers, pictures, university materials and reminders covering the wall, beneath a single bright bulb. To me, it represents the habit of keeping possibilities in sight even when the space and resources around me are modest. The materials on the wall are reminders to keep learning, exploring opportunities and working toward a future that can serve others.
 
 These photographs belong beside the story because they show two sides of the journey: the everyday challenges that make the work meaningful, and the hopes that encourage me to keep moving forward.
+
+## The Landscape That Shaped Me
+
+The next two photographs show a green rural landscape with banana plants, thick grasses, cultivated slopes and a narrow earthen path.
+
+**Photograph 3: The path through the greenery.** The path and banana plants are part of the landscape I know. They remind me that a person's ambitions can grow from an ordinary rural environment. My background is not something I need to hide as I pursue education and new opportunities. It is part of the perspective I carry with me.
+
+**Photograph 4: Growing among the hills.** This view of vegetation and cultivated land reminds me of the importance of agriculture and the people whose livelihoods depend on the land. It also connects to my interest in practical solutions for rural communities. I want the knowledge I gain through education to remain connected to the places and people that shaped me.
+
+These photographs add another part of the story: not only the challenges I hope to address, but also the landscape, work and community that are part of where I come from.
