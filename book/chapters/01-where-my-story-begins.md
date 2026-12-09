@@ -1,5 +1,23 @@
 # Chapter One: Where My Story Begins
 
+## Four Batteries and a Small Light
+
+In 2016, when I was in Primary Five, I wanted to find a way to bring light into our home. We did not have electricity, but I remembered a lesson from my Primary Four textbook about making a lamp by connecting dry cells in series.
+
+The lesson had stayed with me. I remembered that the positive terminal of one cell had to connect to the negative terminal of the next. I wanted to try what I had learned rather than leave the idea only in a schoolbook.
+
+In our village, people used radios that ran on dry cells. When the batteries became weak and people replaced them, the old cells were often thrown away. I began collecting them. I also found an old torch with several small lamps and removed one of its bulbs to use in my project.
+
+The wires were harder to find. I knew Simon, a person in our village who repaired radios and had electrical materials. I went to him and got the wires I needed.
+
+Back at home, I connected the dry cells one after another, joining the positive terminal of one cell to the negative terminal of the next until I had connected four. I connected the small bulb with the wires and tried the arrangement.
+
+The bulb lit.
+
+It was a simple lamp, made from things I had gathered in the village: used dry cells, a small bulb from an old torch and wires. But it gave me light at home and enough brightness to read. Sometimes I studied late beneath it, until my mother reminded me that I needed to sleep and told me to cut the wire.
+
+I was in Primary Five, but I was already experiencing something important: a lesson from a textbook could become useful outside the classroom. I had read how cells could be connected in series, remembered the idea and applied it to a problem in my own home. That small lamp strengthened my curiosity about science and showed me the value of trying to solve problems with the materials available.
+
 My story begins in Rwanda, in Mataba Cell, Terimbere Village, Rutsiro District. I later grew up on Nkombo Island in Lake Kivu, a place that became an important part of my identity and shaped how I understand community, opportunity and the challenges people face when resources are limited.
 
 Growing up, I became interested in science and the way the world works. Yet the classrooms around me did not always have the laboratories, equipment or practical learning opportunities that could bring scientific ideas to life. Much of what I learned came from textbooks, explanations and imagination.
