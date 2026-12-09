@@ -1,63 +1,69 @@
-# Ndatimana Jean de Dieu — Personal Portfolio
+# Ndatimana Jean de Dieu
 
-Official portfolio website for **Ndatimana Jean de Dieu**, a Computer Science student and emerging technology builder based in Rwanda.
+**Rwandan gap-year learner | Emerging technology builder | Community-focused problem solver**
 
-## Live website
+I am from Rwanda and am currently on a gap year. I use this time to keep learning, develop practical projects and prepare for my next educational opportunity.
 
-- Homepage: https://ndatimanajeande-a11y.github.io/
+I previously studied online at the **University of the People for one term**. I paused my studies because the cost became difficult to sustain. I am **not currently enrolled at a university**. I remain committed to continuing my education through an affordable pathway.
+
+## Explore my work
+
+- **Portfolio:** https://ndatimanajeande-a11y.github.io/
+- **Projects:** https://ndatimanajeande-a11y.github.io/projects.html
+- **Articles and personal story:** https://ndatimanajeande-a11y.github.io/blog.html
+- **LinkedIn:** https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/
+- **Delphi digital profile:** https://www.delphi.co/ndatimana-dieu
+
+## Selected projects
+
+### GlobalPath
+A free, static opportunity-discovery directory for students worldwide. It brings together links to scholarship databases, university resources, internships, research opportunities and work platforms.
+
+- Live project: https://ndatimanajeande-a11y.github.io/globalpath/
+- GlobalPath is an early-stage directory. Its matching feature uses text-based relevance, not admissions or hiring probabilities.
+- Saved profiles and tracker statuses are stored in the visitor's browser. There are no online accounts, cloud sync, live vacancy feeds or application submissions.
+
+### Ripple Rwanda
+A proposed scheduled, fixed-price cargo-delivery concept for market vendors and small businesses in Kigali.
+
+- Prototype: https://ndatimanajeande-a11y.github.io/ripple-rwanda/
+- This is a concept demonstration, not a live logistics service. Booking, tracking, payments and dispatch are not connected to live systems.
+
+### Affordable water-filtration exploration
+A school and community-focused project exploring low-cost water filtration ideas and practical water-quality challenges in Rwanda.
+
+- Project overview: https://ndatimanajeande-a11y.github.io/projects.html
+- Early project measurements and impact figures are project-reported, not independently certified. A filtration prototype is not proof that water is safe to drink; appropriate laboratory testing is necessary.
+
+### Other learning and collaboration
+The portfolio also documents work and learning related to AI, small-business tools, agriculture, leadership and community initiatives. Each project page should be read for its specific role, collaborators and current stage.
+
+## What I am learning and exploring
+
+- Computer science and software development
+- Artificial intelligence and digital products
+- Cybersecurity fundamentals
+- Entrepreneurship and practical problem-solving
+- Chemistry, engineering and affordable water solutions
+- Youth leadership, mentoring and education access
+
+## Personal story
+
+My story begins in Nkombo Island, Rwanda. Growing up with limited resources shaped how I see education, technology and opportunity. I am interested in learning how practical ideas can respond to everyday challenges in communities like mine.
+
+Read my articles and reflections: https://ndatimanajeande-a11y.github.io/blog.html
+
+## Website and technical notes
+
+This repository publishes my personal portfolio through GitHub Pages.
+
+- Main site: https://ndatimanajeande-a11y.github.io/
 - Projects: https://ndatimanajeande-a11y.github.io/projects.html
 - Articles: https://ndatimanajeande-a11y.github.io/blog.html
+- Sitemap: https://ndatimanajeande-a11y.github.io/sitemap.xml
 
-## Website features
+The portfolio uses static HTML, CSS and JavaScript. GlobalPath is stored in the `globalpath/` folder. No build command or paid hosting plan is required for the current static site.
 
-- Responsive portfolio layout for desktop and mobile
-- Project and article pages
-- Search-engine metadata, canonical URLs, structured data and XML sitemap
-- Accessible navigation, skip links and keyboard focus styles
-- Read-aloud and browser-supported voice input
-- Optional language translation and theme controls
-- Reduced-motion support and subtle page animations
-- Custom branded 404 page
+## Contact
 
-## Featured project prototype
-
-- Ripple Rwanda logistics concept: https://ndatimanajeande-a11y.github.io/ripple-rwanda/
-- This is a front-end demonstration only. Booking, QR-style visuals, tracking and partner enquiries are not connected to a live backend.
-
-## Publishing
-
-This repository is configured as a GitHub Pages user site. Changes committed to the default branch are published at the homepage URL above. The sitemap is available at:
-
-https://ndatimanajeande-a11y.github.io/sitemap.xml
-
-## Clean-water project video
-
-The Projects page includes a video player that expects a file named `clean-water-project.mp4` in the repository root. Add that MP4 to the root of this repository for the player to display the video. The video is a separate media asset and is not embedded in the HTML file.
-
-## Content accuracy
-
-Project descriptions distinguish early research and author-reported impact from independently verified results. The water-filtration research is preliminary and is not a certification of drinking-water safety.
-
-
-## GlobalPath student opportunity platform
-
-- Live platform: https://ndatimanajeande-a11y.github.io/globalpath/
-- About: https://ndatimanajeande-a11y.github.io/globalpath/about.html
-- Privacy notice: https://ndatimanajeande-a11y.github.io/globalpath/privacy.html
-- Terms of use: https://ndatimanajeande-a11y.github.io/globalpath/terms.html
-
-GlobalPath is a free, static opportunity-discovery directory for students worldwide. It links to external scholarship databases, university resources, internships, research participation and work platforms. The profile matcher ranks the existing directory entries by simple text-based relevance; its scores are not admissions or hiring probabilities.
-
-### Hosting and deployment
-
-GlobalPath lives in the `globalpath/` folder of this GitHub Pages repository. It is published automatically with the rest of this user-site repository when changes are committed to the `main` branch. No build command, package manager, database or paid hosting plan is required.
-
-To publish from a fresh copy of this repository, open **Settings → Pages** in GitHub and select **Deploy from a branch**, branch **main**, folder **/(root)**. Keep the GlobalPath files in `/globalpath`; its public URL will be `https://ndatimanajeande-a11y.github.io/globalpath/`.
-
-### Current technical scope
-
-- Static HTML, CSS and JavaScript; no build step or server required.
-- Student profile, saved opportunities and tracker statuses are stored in browser local storage only.
-- No online account, cloud synchronization, live vacancy feed, email alerts, payment processing or application submission.
-- Directory records and deadlines must be reviewed and updated manually. Always verify the official provider page before applying.
-- Privacy and terms pages describe the current prototype and must be updated before adding accounts, analytics, forms or server-side storage.
+For collaboration, learning opportunities or project conversations, connect with me on [LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/) or explore the links on my portfolio.
