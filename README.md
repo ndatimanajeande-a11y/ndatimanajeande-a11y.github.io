@@ -10,6 +10,8 @@ I previously studied online at the **University of the People for one term**. I 
 
 - **Portfolio:** https://ndatimanajeande-a11y.github.io/
 - **Projects:** https://ndatimanajeande-a11y.github.io/projects.html
+
+- **PAIS Movement applicant portfolio:** https://ndatimanajeande-a11y.github.io/pais-missionary-portfolio.html
 - **Articles and personal story:** https://ndatimanajeande-a11y.github.io/blog.html
 - **LinkedIn:** https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/
 - **Delphi digital profile:** https://www.delphi.co/ndatimana-dieu
