@@ -1,33 +1,50 @@
 # Chapter Two: The Weight of Doors That Did Not Open
 
-There is a side of ambition that people do not always see. They celebrate admission letters, scholarships, awards and opportunities, but behind many achievements are unanswered applications, unsuccessful attempts, difficult decisions and moments when a person must find the courage to begin again.
+There is a side of ambition that people do not always see. People celebrate admission letters, scholarships, awards and opportunities, but behind every application is a person waiting, hoping and trying to prepare for a future that is not yet certain.
 
-My journey toward higher education was not a straight road. I applied to universities and scholarship programmes because I believed education could give me the knowledge and opportunities to make a meaningful contribution to my community and my country.
+My journey toward higher education and meaningful work has not been a straight road. I applied to universities, scholarships, leadership programmes and innovation opportunities because I believed education and practical experience could help me contribute to my community and my country.
 
-In January 2026, I submitted an application to Amherst College through the Common Application. In April 2026, I received the final notification. The outcome was not what I had hoped for. I responded respectfully, grateful for the opportunity to have been considered.
+In January 2026, I submitted an application to Amherst College through the Common Application. In April 2026, I received an unsuccessful decision. I had hoped for a different answer, but I had to accept that this particular application had not opened the door I wanted.
 
-I also pursued international scholarship opportunities. In September 2026, my application to the Türkiye Scholarships programme was not selected to proceed. In March 2026, I applied for the Chinese Government Scholarship through Rwanda's Higher Education Council (HEC), but I was not selected. Later, in August 2026, I also applied for the Hungary–Government of Rwanda Scholarship through HEC. That application was unsuccessful as well.
+That was not the only disappointment. I kept applying and looking for ways to learn, build and serve. Some opportunities ended in rejection. Others ended in non-selection, a capacity decision or a delay. I began to understand that these outcomes should not all be described in the same way.
 
-One difficult experience involved my application to the University of Michigan College of Engineering. I understood the February 2026 outcome to be an administrative withdrawal because certain required materials had not been processed by the strict deadline. It taught me that submitting an application is only one part of the process. Applicants must monitor document delivery, confirm that institutions have received every required item and follow up early when something is missing.
+## The decisions I received
 
-## Setbacks beyond university applications
+The following dates and outcomes are drawn from the messages I received:
 
-My development also involved leadership and learning programmes. Some demanding assessments and programme opportunities did not produce the outcomes I wanted. Balancing these processes with my responsibilities in AgriTrust Rwanda and my work developing hardware projects in maker-space environments was not always easy.
+- **April 25, 2026 — Africa CEO Forum 2026:** My pre-registration was not accepted. The organisers explained that they had to limit attendance because of high demand and consider factors such as company size, country representation, sector and seniority. This was a declined pre-registration, not a judgement on my worth.
+- **August 15, 2026 — Hanga Pitchfest:** I received a rejection notice. The message said my application did not meet the eligibility requirements for that particular opportunity and encouraged me to stay connected for future opportunities.
+- **September 8, 2026 — YCompassion Leadership Programme:** I was not offered a scholarship place. The programme explained that there were few scholarships and that, in this round, it prioritised applicants whose work had been directly affected by global aid funding cuts. I replied on October 19, thanked the team and asked to be considered for future opportunities and possible ways to contribute from Rwanda.
+- **September 14, 2026 — Oboe Learn-a-thon:** I was not selected as a winner. However, the organisers gave participants a one-year Oboe Pro subscription at no cost. The competition had also ended earlier than planned after the platform struggled to handle more than 12,000 registrations. This was a competition outcome, not a university admission rejection.
+- **September 24, 2026 — Japan Water Forum Fund 2026:** I was informed that my project had not been selected for funding after the review and screening process.
 
-On August 15, 2026, I received an unsuccessful application decision from Hanga Pitchfest's sixth edition. I had submitted my application on July 23. On September 14, I learned that I had not been selected as a winner of the Oboe Learn-a-Thon, although I received a one-year Oboe Pro subscription at no cost. On September 24, I learned that I had not been selected for the Japan Water Forum Fund.
+There were also events that were not rejections:
 
-My pre-registration for the Africa CEO Forum 2026 was declined on April 25 because of limited capacity and selection criteria. The American Center TechRise STEM Training was postponed to June 25, 2026; that was a postponement, not a rejection.
+- **June 3, 2026 — TechRise STEM Training:** The American Center informed participants that the training had been postponed to June 25, 2026. A postponement is a delay, not a rejection.
+- **November 8, 2026 — HEC Government Study Loan, January 2027 intake:** The Higher Education Council told me that my application was still under review and that I would be notified when the evaluation was complete. At that point, there was no final decision.
 
-These outcomes were not all the same. Some were scholarship rejections, some were unsuccessful competitions, some were administrative barriers, and others were delays or capacity decisions. Learning to distinguish them helped me respond more thoughtfully.
+I want to record these details honestly. A declined registration, a scholarship decision, a competition result, a postponed event and an application still under review are different experiences. Naming them correctly matters because my story should be truthful, not exaggerated.
 
-## The lesson of persistence
+## The rain, the bicycle and the questions
 
-I learned that preparation must go beyond completing an application. Documents, deadlines, recommendations and follow-up communication matter. I learned that one route should not define an entire dream, and that time management is part of leadership.
+There were moments when the weight of these outcomes followed me beyond my computer screen. I remember riding my bicycle in the rain and falling on the road. When I think about that moment together with the applications that did not work out, I remember how exhausted and discouraged I felt. I wondered whether all the effort would lead anywhere.
 
-I also learned that an administrative setback is not necessarily an academic judgement. It is important to understand why an application did not progress.
+But that feeling was not the whole of my story. I was disappointed, but I still had hope. I still had reasons to continue, people I cared about and work I wanted to do.
 
-There were moments when I questioned whether I was doing enough or whether my goals were too ambitious. But I kept reminding myself why I started. I come from a background in which access to advanced scientific facilities and educational resources was limited. I know what it means to be curious about something that is difficult to experience directly.
+## Faith when a door closes
 
-I do not want to measure my potential only by the institutions that select me or the scholarships I receive. I want to measure it also by what I learn, what I build, the people I serve and the problems I help solve.
+My hope is also rooted in the Bible and in God. When an application is rejected, I try to remember that perhaps I am not ready for that particular academic opportunity yet. I may need more preparation, more experience or another season of learning. I can grow and apply again later.
 
-The doors that did not open taught me to look for other entrances. They reminded me that my journey is not defined only by where I was rejected. It is also defined by how I responded, what I learned and why I continued.
+I do not claim to know exactly why every door closes, or to understand the whole plan God has for my life. But my faith reminds me not to let one decision become the definition of my future. I can pray, learn, prepare carefully and keep taking responsible steps.
+
+I began to understand that a closed door is not proof that I have no future. Sometimes it simply means that this particular opportunity did not work out at this particular time. Another opportunity may come, and I want to be better prepared when it does.
+
+## What rejection taught me
+
+I learned that preparation must go beyond completing an application. Documents, deadlines, eligibility rules, recommendations and follow-up communication matter. I learned to read requirements carefully, ask questions early and keep records of every submission.
+
+I also learned not to measure my potential only by the institutions that select me or the scholarships I receive. I want to measure my growth by what I learn, what I build, the people I serve and the problems I help solve.
+
+The doors that did not open taught me to look for other entrances. They taught me patience, better preparation and humility. They reminded me that I can feel disappointed without surrendering my hope.
+
+**When one door closes, I can keep preparing for the next one. My journey is still in God's hands, and I still have work to do.**
