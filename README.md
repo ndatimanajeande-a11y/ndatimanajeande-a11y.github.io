@@ -1,73 +1,103 @@
-# Jean de Dieu Ndatimana
+# Ndatimana Jean de Dieu
 
 **Building knowledge. Creating practical solutions. Serving people.**
 
-I am a Rwandan learner and emerging project builder interested in using science, technology, and entrepreneurship to address practical challenges. My story begins on Nkombo Island, Rwanda, where growing up with limited resources shaped my curiosity, resilience, and commitment to learning.
+I am a Rwandan learner and emerging project builder from Nkombo Island, interested in science, technology, entrepreneurship, education and community service. I use independent learning and practical projects to explore how useful ideas can respond to real needs.
 
-I am currently on a gap year, continuing independent learning and preparing for my next educational opportunity. I previously studied online at the University of the People for one term. I am not currently enrolled at a university.
+I am currently on a gap year and preparing for my next educational opportunity. I previously studied online at the University of the People for one term, then paused when the cost became unsustainable. I am not currently enrolled at a university.
 
-[Visit my portfolio](https://ndatimanajeande-a11y.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/) · [Explore my GitHub projects](https://github.com/ndatimanajeande-a11y)
+[Personal website](https://ndatimanajeande-a11y.github.io/) · [LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/) · [GitHub profile](https://github.com/ndatimanajeande-a11y) · [Delphi](https://www.delphi.co/ndatimana-dieu)
 
 ---
 
-## What I care about
+## Focus areas
 
-- **Science and engineering:** chemistry, water quality, and practical problem-solving.
-- **Technology:** computer science, AI, cybersecurity, and useful digital products.
-- **Education:** widening access to learning and opportunities for students.
-- **Community:** entrepreneurship, youth leadership, mentoring, and service.
+- **Science and engineering:** chemistry, water quality, environmental challenges and practical experimentation.
+- **Technology:** web development, computer science, artificial intelligence and cybersecurity fundamentals.
+- **Education:** helping students discover learning pathways and opportunities.
+- **Community:** youth leadership, entrepreneurship, communication and service.
 
-## Projects
+## Selected projects
 
-### [GlobalPath](https://ndatimanajeande-a11y.github.io/globalpath/)
-An early-stage, free opportunity-discovery directory for students worldwide. It points learners toward scholarship databases, university resources, internships, research opportunities, and work platforms.
+### GlobalPath | Student opportunity discovery
+[Open GlobalPath](https://ndatimanajeande-a11y.github.io/globalpath/) · [Project documentation](globalpath/README.md)
 
-**Current limitations:** relevance is based on text matching, not admission or hiring probabilities. Saved information stays in the visitor's browser. There are no online accounts, cloud synchronization, live vacancy feeds, or application submissions.
+An early-stage, free directory intended to help students worldwide discover external scholarship, study, research, internship and work resources.
 
-### [Ripple Rwanda](https://ndatimanajeande-a11y.github.io/ripple-rwanda/)
-A concept demonstration exploring scheduled, fixed-price cargo delivery for market vendors and small businesses in Kigali.
+**Current status:** Static prototype. It provides links and browser-based organization tools. It does not provide verified admissions predictions, live vacancy feeds, online accounts, cloud synchronization or application submission. Provider eligibility, country support, deadlines and availability must always be checked on official websites.
 
-**Current status:** this is a prototype, not a live logistics service. Booking, dispatch, tracking, and payments are not connected to live systems.
+### Ripple Rwanda | Local delivery concept
+[Open the concept demo](https://ndatimanajeande-a11y.github.io/ripple-rwanda/) · [Project documentation](ripple-rwanda/README.md)
 
-### [Water-filtration exploration](https://ndatimanajeande-a11y.github.io/projects.html)
-A learning and community-focused exploration of affordable water filtration and water-quality challenges in Rwanda.
+A Kigali-focused concept exploring scheduled, fixed-price cargo delivery for market vendors and small businesses.
 
-**Important note:** project measurements are reported as exploratory work, not independent certification. A prototype alone does not establish that water is safe to drink; appropriate laboratory testing is essential.
+**Current status:** Prototype and workflow exploration, not a live logistics company. Booking, dispatch, tracking and payments should not be treated as operational unless independently confirmed.
 
-### [Personal story and articles](https://ndatimanajeande-a11y.github.io/blog.html)
-Reflections on my journey, education, technology, leadership, and lessons from building projects.
+### Affordable water filtration | Science exploration
+[Read the project case study](projects.html#water)
 
-## Learning
+A learning and community-focused exploration of affordable filtration concepts using locally accessible materials, including sand and activated charcoal, alongside a polymer membrane developed through school laboratory work.
 
-I am developing my knowledge in:
+**Evidence note:** Measurements and reach figures on this site are project-reported preliminary information, not independent certification. A prototype does not establish that water is safe to drink. Appropriate independent microbial and chemical testing is essential.
 
-- Computer science and web development
-- Artificial intelligence and digital innovation
-- Cybersecurity fundamentals
-- Chemistry, engineering, and water solutions
-- Entrepreneurship, communication, and leadership
+### AgriTrust | Post-harvest loss
+[Read the project overview](projects.html#agritrust)
 
-My portfolio currently uses **HTML, CSS, and JavaScript** for its static website. I aim to keep learning by building, testing, documenting, and improving practical projects.
+An initiative I co-founded to explore practical ways to reduce post-harvest losses and improve how smallholder farmers handle produce and connect with markets. The work is still developing; future claims will be added as pilots and outcomes are documented.
 
-## Experience and development
+### Beyond the Starting Point | Personal manuscript
+[Read the manuscript](book/) · [Book notes](book/README.md)
 
-My learning journey includes leadership development, community participation, peer learning, public speaking, and cybersecurity training. I document experiences in more detail on my [portfolio](https://ndatimanajeande-a11y.github.io/) and avoid presenting participation or early-stage work as qualifications I have not earned.
+A work-in-progress personal story about growing up in Rwanda, curiosity, education, setbacks, leadership and the ambition to build practical solutions. It is not yet a completed 50-page book.
 
-## My direction
+## Learning and experience
 
-I hope to deepen my education in science and technology, contribute to research and practical engineering, and help create solutions that serve communities with limited resources.
+I am continuing to develop skills in HTML, CSS, JavaScript, computer science, AI, cybersecurity fundamentals, chemistry, communication and project development. My learning also includes leadership development, youth activities, peer learning and community service.
 
-I believe progress comes from curiosity, consistent work, honest reflection, and using what we learn to help others.
+I aim to describe participation, team contributions, prototypes and measured outcomes accurately. I do not present an early-stage idea as a fully operating service or a preliminary experiment as a certified result.
 
-## Explore more
+## Repository guide
+
+| Path | What you will find |
+| --- | --- |
+| `index.html` | Main personal website |
+| `projects.html` | Project case studies |
+| `blog.html` | Articles and reflections |
+| `journey.html` | Personal and learning journey |
+| `faith-and-service.html` | Faith, worship and service portfolio |
+| `pais-missionary-portfolio.html` | PAIS Movement applicant portfolio |
+| `globalpath/` | GlobalPath prototype and documentation |
+| `ripple-rwanda/` | Ripple Rwanda concept and setup notes |
+| `book/` | Working manuscript and chapters |
+| `images/` | Website image assets |
+
+## Run the website locally
+
+This is a static website. No package installation or build step is required.
+
+1. Download or clone this repository.
+2. Open `index.html` in a browser, or serve the folder with any simple local static-file server.
+3. Open the project folders to explore their individual pages and documentation.
+
+The live site is published with GitHub Pages at [ndatimanajeande-a11y.github.io](https://ndatimanajeande-a11y.github.io/).
+
+## Development priorities
+
+- Improve project documentation with clear problem statements, roles, evidence and limitations.
+- Test pages on mobile devices and improve accessibility.
+- Add genuine screenshots, demonstrations and source links where available.
+- Continue developing GlobalPath and Ripple Rwanda without overstating unfinished functionality.
+- Expand the personal manuscript while preserving the accuracy of the story.
+
+## Contact and more
 
 - [Personal portfolio](https://ndatimanajeande-a11y.github.io/)
 - [Projects](https://ndatimanajeande-a11y.github.io/projects.html)
-- [Articles and personal story](https://ndatimanajeande-a11y.github.io/blog.html)
-- [PAIS Movement applicant portfolio](https://ndatimanajeande-a11y.github.io/pais-missionary-portfolio.html)
+- [Articles](https://ndatimanajeande-a11y.github.io/blog.html)
+- [PAIS Movement portfolio](https://ndatimanajeande-a11y.github.io/pais-missionary-portfolio.html)
 - [LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/)
 - [Delphi digital profile](https://www.delphi.co/ndatimana-dieu)
 
 ---
 
-*From Nkombo Island, Rwanda, with a commitment to keep learning and building for a better future.*
+*From Nkombo Island, Rwanda. Learning with purpose, building with care, and growing through service.*
