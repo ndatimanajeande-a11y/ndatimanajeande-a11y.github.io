@@ -1,13 +1,20 @@
 # GlobalPath
 
-GlobalPath is an independent opportunity discovery directory and application organizer for learners and early-career people worldwide.
+GlobalPath is an independent, country-aware opportunity navigation project for people worldwide. It connects education, skills, work, leadership, enterprise and the practical conditions needed to access them. The current public website remains an early static prototype.
 
 ## Live pages
 - Main platform: https://ndatimanajeande-a11y.github.io/globalpath/
 - About: https://ndatimanajeande-a11y.github.io/globalpath/about.html
+- Global ecosystem and product strategy: https://ndatimanajeande-a11y.github.io/globalpath/ecosystem.html
 - Pathway planner: https://ndatimanajeande-a11y.github.io/globalpath/pathways.html
 - Privacy: https://ndatimanajeande-a11y.github.io/globalpath/privacy.html
 - Terms: https://ndatimanajeande-a11y.github.io/globalpath/terms.html
+
+## Product direction
+
+GlobalPath is designed around the journey: Discover → Check fit → Prepare → Apply → Transition → Grow and contribute. It is not intended to compete only on the number of listings. Its focus is country-aware clarity, official-source transparency, readiness guidance and connected routes between learning and livelihoods.
+
+Six connected systems guide the product: education and financial aid; skills and proof of ability; work and livelihoods; leadership and networks; enterprise and innovation; and access and protection. Core discovery should remain free. GlobalPath is independent of any single school, employer, country programme or provider.
 
 ## What it includes
 - Search and filter external scholarship, study, research, internship, work and gig platforms.
