@@ -10,7 +10,7 @@ Echoes of Peace is a multilingual, QR-based peace education concept. The demonst
 ## Open the project
 
 - **QR demonstration:** https://ndatimanajeande-a11y.github.io/echoes-of-peace/
-- **Founder strategy and impact model:** https://ndatimanajeande-a11y.github.io/echoes-of-peace/strategy.html
+- **Partner presentation:** https://ndatimanajeande-a11y.github.io/echoes-of-peace/partner-brief.html\n- **Founder strategy and impact model:** https://ndatimanajeande-a11y.github.io/echoes-of-peace/strategy.html
 
 ## Final strategic direction
 
@@ -155,4 +155,4 @@ The project grows from a QR-based peace-message concept developed after particip
 
 ## Technology
 
-The existing demonstration uses static HTML, CSS and JavaScript and is hosted with GitHub Pages. The strategy page is a separate page so the original QR demonstration remains intact.
+The existing demonstration uses static HTML, CSS and JavaScript and is hosted with GitHub Pages. The partner brief and founder strategy are separate pages so the original QR demonstration remains intact.
