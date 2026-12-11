@@ -5,6 +5,7 @@ GlobalPath is an independent opportunity discovery directory and application org
 ## Live pages
 - Main platform: https://ndatimanajeande-a11y.github.io/globalpath/
 - About: https://ndatimanajeande-a11y.github.io/globalpath/about.html
+- Pathway planner: https://ndatimanajeande-a11y.github.io/globalpath/pathways.html
 - Privacy: https://ndatimanajeande-a11y.github.io/globalpath/privacy.html
 - Terms: https://ndatimanajeande-a11y.github.io/globalpath/terms.html
 
