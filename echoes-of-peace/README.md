@@ -1,40 +1,57 @@
-# Echoes of Peace (QR Peace Project)
+# Echoes of Peace
 
-**Status: Interactive concept demonstration / prototype**
+**Subtitle:** QR Peace Project  
+**Status:** Interactive concept demonstration / prototype  
+**Creator:** Ndatimana Jean de Dieu
 
-Created by **Ndatimana Jean de Dieu**.
-
-Echoes of Peace is a QR-code-based peace education concept. This demonstration presents 1,000 unique QR codes carrying original messages about forgiveness, hope, healing, unity, and reconciliation in English, French, and Kinyarwanda.
+Echoes of Peace is a multilingual, QR-based peace education concept. The demonstration presents 1,000 QR codes carrying original messages about hope, forgiveness, healing, unity and reconciliation in English, French and Kinyarwanda.
 
 ## Open the demonstration
 
 https://ndatimanajeande-a11y.github.io/echoes-of-peace/
 
-## How it is intended to work
+## Why this project matters
 
-1. Scan a QR code with an ordinary phone camera.
-2. Read the message.
-3. Keep or share the message.
+Young people increasingly learn, communicate and encounter information through phones and social media. Those spaces can expose them to genocide denial, historical distortion, hateful narratives and misinformation. They can also be used to encourage remembrance, historical understanding, critical thinking and responsible conversations about peace.
 
-The concept is intended for students, young people, schools, universities, and communities.
+Echoes of Peace aims to bring short messages of peace into everyday spaces and use them as a starting point for reflection and further learning. It encourages young people to seek credible historical and educational resources, recognise denial and misinformation, and share verified information responsibly.
 
-## Purpose
+## It complements remembrance
 
-The project expresses a commitment to a Rwanda and a world where genocide, hatred, and division are never repeated. It aims to complement remembrance and historical education, not replace memorial centres, survivor testimony, or established genocide-prevention education.
+Memorials preserve memory and support historical learning. Survivor testimony and formal education remain essential. Echoes of Peace does not replace memorials, survivors' voices, historical education or established genocide-prevention work. It offers an additional, accessible way to engage, especially for young people who may face distance, access barriers or personal reluctance about visiting memorial sites.
 
-**Motto:** We remember the past, take responsibility in the present, and protect the future.
+**Guiding idea:** Remember. Learn. Recognise denial. Share truth. Choose peace.
+
+## How the concept works
+
+1. Scan a QR code using an ordinary phone camera.
+2. Read a short message in English, French or Kinyarwanda.
+3. Reflect, share responsibly, or explore trusted educational resources.
+
+## Intended audience and settings
+
+- Students and young people.
+- Schools, universities and youth groups.
+- Communities and organisations working in peace education and reconciliation.
+- Digital and physical settings where a QR code can be shared with permission.
+
+## Safety and integrity
+
+The project should promote verified historical knowledge, critical thinking, dignity and respectful dialogue. It should not become an unmoderated argument space or encourage the resharing of harmful content. Messages and translations should be reviewed carefully, and links to educational resources should be checked before publication.
 
 ## Current status
 
-This is an interactive digital concept demonstration. It does not claim that physical QR codes have already been printed, distributed, or tested in institutions.
+This is an interactive digital concept demonstration. It does not claim that physical QR codes have already been printed, distributed or tested in institutions. The 1,000-message collection and translations should be reviewed before a public pilot.
 
 ## Next steps
 
-- Review and refine the messages, including personal reflections where appropriate.
-- Print a small pilot set and test it with a small group.
-- Seek feedback and permission before placing materials in schools or institutions.
+- Review all messages for originality, clarity and sensitivity.
+- Have English, French and Kinyarwanda content reviewed by fluent speakers.
+- Identify credible historical and genocide-prevention education resources to link.
+- Print a small pilot set and test usability with young people and educators.
+- Seek feedback, safeguarding advice and permission before placing materials in schools or institutions.
 - Explore partnerships with relevant peace-education and reconciliation organisations.
 
 ## Technology
 
-A static HTML demonstration hosted through GitHub Pages.
+Static HTML, CSS and JavaScript hosted with GitHub Pages.
