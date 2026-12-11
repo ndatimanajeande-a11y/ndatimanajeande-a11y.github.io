@@ -97,9 +97,9 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 <div class="notice"><strong>Directory status:</strong> These are starting points that link to external providers, not confirmed live vacancies or guaranteed paid work. Provider websites control current openings, eligibility, selection and payment. Country eligibility, age rules, language, screening and payout options vary. Check whether Rwanda is supported before spending time on an application. Never pay a recruiter to get a job or share passwords and one-time codes. Check each official provider for current openings, eligibility and deadlines.</div>
 </div></section>
 
-<section id="recommendations"><div class="wrap"><div class="section-head"><div><div class="kicker">Your next step, matched to your profile</div><h2>Global opportunity matcher</h2><p>Get a starting shortlist across education, jobs, leadership and skills using your background, interests and goals. You can change every field before matching.</p></div></div>
+<section id="recommendations"><div class="wrap"><div class="section-head"><div><div class="kicker">Your next step, matched to your profile</div><h2>Global opportunity matcher</h2><p>Find starting points across education, jobs, leadership, fellowships and skills using your qualifications, skills, experience and work preferences.</p></div></div>
 <div class="match-panel">
-<p><strong>Academic starting point</strong> <span style="color:#65778a;font-size:.86rem">Based on information previously shared. Please check and edit it.</span></p>
+<p><strong>Your global opportunity profile</strong> <span style="color:#65778a;font-size:.86rem">Academic, career and location details are optional. Edit before matching.</span></p>
 <div class="match-grid">
 <div class="match-field"><label for="matchBirth">Birthplace / home region</label><input id="matchBirth" value="Nkombo Island, Rusizi, Western Province, Rwanda"></div>
 <div class="match-field"><label for="matchCountry">Country of citizenship / residence</label><input id="matchCountry" value="Rwanda"></div>
@@ -113,9 +113,16 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 <div class="match-field"><label for="matchInterest">Main interest</label><select id="matchInterest"><option value="engineering" selected>Engineering and technology</option><option value="chemistry">Chemistry and sciences</option><option value="computer science">Computer science and IT</option><option value="entrepreneurship">Entrepreneurship and business</option><option value="leadership">Leadership and development</option><option value="any">Open to different fields</option></select></div>
 <div class="match-field"><label for="matchGoal">What do you want during your gap year?</label><select id="matchGoal"><option value="scholarship" selected>Undergraduate scholarships</option><option value="internship">Internships and fellowships</option><option value="research">Research and paid studies</option><option value="work">Remote work and freelance projects</option><option value="skills">Short courses and skills programmes</option><option value="leadership">Leadership programmes and fellowships</option><option value="all">A mix of opportunities</option></select></div>
 <div class="match-field"><label for="matchBudget">Funding need</label><select id="matchBudget"><option value="full" selected>Full funding / no application fees preferred</option><option value="partial">Partial funding possible</option><option value="paid">Paid opportunities preferred</option><option value="any">Any funding type</option></select></div>
+<div class="match-field"><label for="matchAge">Age (optional)</label><input id="matchAge" type="number" min="13" max="100" placeholder="Your age"></div>
+<div class="match-field"><label for="matchSkills">Skills (comma-separated)</label><input id="matchSkills" placeholder="e.g. Excel, coding, writing, customer service"></div>
+<div class="match-field"><label for="matchExperience">Work experience</label><select id="matchExperience"><option value="none">No formal work experience</option><option value="some">Some experience / volunteering</option><option value="professional">Professional experience</option></select></div>
+<div class="match-field"><label for="matchWorkMode">Preferred work arrangement</label><select id="matchWorkMode"><option value="any">Any arrangement</option><option value="remote">Remote</option><option value="onsite">On-site abroad</option><option value="hybrid">Hybrid</option></select></div>
+<div class="match-field"><label for="matchDestination">Preferred destination</label><input id="matchDestination" placeholder="Any country, or e.g. Germany"></div>
+<div class="match-field"><label for="matchVisa">Need employer visa sponsorship?</label><select id="matchVisa"><option value="unknown">Not sure / depends</option><option value="yes">Yes</option><option value="no">No</option></select></div>
+<div class="match-field"><label for="matchLanguages">Languages</label><input id="matchLanguages" placeholder="e.g. English, Kinyarwanda, French"></div>
 </div>
 <div class="match-actions"><button class="btn btn-primary" id="runMatcher" type="button">Find my matches</button><button class="btn btn-outline" id="resetMatcher" type="button">Reset to known details</button></div>
-<div id="matchOutput" aria-live="polite" class="match-note">Your profile is prefilled with some previously shared details. Edit them, add missing grades and choose Find my matches. Recommendations are starting points, not acceptance predictions.</div>
+<div id="matchOutput" aria-live="polite" class="match-note">Your profile is prefilled with some previously shared details. Edit them, add missing grades and choose Find my matches. Recommendations are profile relevance estimates, not eligibility decisions, live vacancy checks or acceptance predictions.</div>
 <p class="match-note">Privacy: this prototype processes these details in your browser only. It does not read Google Drive automatically or send your marks to a server. Birthplace helps surface regional opportunities, but citizenship, residence and each provider's rules determine eligibility. A match is a starting point, not an admission or funding guarantee.</p>
 </div></div></section>
 
@@ -211,18 +218,29 @@ function renderSaved(){const saved=getSaved();const statuses=JSON.parse(localSto
 function setStatus(id,status){let a=JSON.parse(localStorage.getItem("gp_status")||"{}");a[id]=status;localStorage.setItem("gp_status",JSON.stringify(a));toast("Application status updated.");}
 function removeSaved(id){localStorage.setItem("gp_saved",JSON.stringify(getSaved().filter(x=>x!==id)));renderSaved();toast("Removed from saved opportunities.");}
 
-const knownMatchDefaults={birth:"Nkombo Island, Rusizi, Western Province, Rwanda",country:"Rwanda",stage:"A-level graduate",chem:"A",math:"",physics:"",entre:"A",sat:"1090",satmath:"680",interest:"engineering",goal:"scholarship",budget:"full"};
+const knownMatchDefaults={birth:"Nkombo Island, Rusizi, Western Province, Rwanda",country:"Rwanda",stage:"A-level graduate",chem:"A",math:"",physics:"",entre:"A",sat:"1090",satmath:"680",interest:"engineering",goal:"scholarship",budget:"full",age:"",skills:"",experience:"none",workMode:"any",destination:"",visa:"unknown",languages:""};
 function resetMatcher(){Object.entries(knownMatchDefaults).forEach(([k,v])=>{const el=$("match"+k.charAt(0).toUpperCase()+k.slice(1));if(el)el.value=v;});$("matchOutput").textContent="Known details restored. Add your Mathematics and Physics grades for a more accurate match.";}
 function escapeHTML(value){return String(value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));}
 function gradeValue(v){const x=String(v||"").trim().toUpperCase();if(!x)return null;if(/^[A-E]$/.test(x))return ({A:5,B:4,C:3,D:2,E:1})[x];const n=parseFloat(x.replace("%",""));return Number.isFinite(n)?(n>=80?5:n>=70?4:n>=60?3:n>=50?2:1):null;}
 function runMatcher(){
- const p={birth:$("matchBirth").value.trim(),country:$("matchCountry").value.trim(),stage:$("matchStage").value,chem:$("matchChem").value,math:$("matchMath").value,physics:$("matchPhysics").value,entre:$("matchEntre").value,sat:Number($("matchSAT").value)||0,satmath:Number($("matchSATMath").value)||0,interest:$("matchInterest").value,goal:$("matchGoal").value,budget:$("matchBudget").value};
+ const p={birth:$("matchBirth").value.trim(),country:$("matchCountry").value.trim(),stage:$("matchStage").value,chem:$("matchChem").value,math:$("matchMath").value,physics:$("matchPhysics").value,entre:$("matchEntre").value,sat:Number($("matchSAT").value)||0,satmath:Number($("matchSATMath").value)||0,interest:$("matchInterest").value,goal:$("matchGoal").value,budget:$("matchBudget").value,age:Number($("matchAge").value)||0,skills:$("matchSkills").value.trim(),experience:$("matchExperience").value,workMode:$("matchWorkMode").value,destination:$("matchDestination").value.trim(),visa:$("matchVisa").value,languages:$("matchLanguages").value.trim()};
  const grades=[p.chem,p.math,p.physics,p.entre].map(gradeValue).filter(v=>v!==null);
  const average=grades.length?grades.reduce((a,b)=>a+b,0)/grades.length:0;
  const region=(p.birth+" "+p.country).toLowerCase();
  const isRwanda=region.includes("rwanda")||region.includes("rusizi")||region.includes("nkombo");
  const scored=listings.map(x=>{
    const hay=(x.title+" "+x.org+" "+x.field+" "+x.desc+" "+x.type).toLowerCase();let score=25, reasons=[];
+   const remote=/remote|online|global/.test(hay), workListing=/work|job|career|freelance|employment/.test(hay);
+   if(p.skills){const skillTerms=p.skills.toLowerCase().split(",").map(v=>v.trim()).filter(Boolean);const matched=skillTerms.filter(v=>hay.includes(v));if(matched.length){score+=Math.min(18,matched.length*6);reasons.push("mentions your skill(s): "+matched.join(", "));}}
+   if(p.experience==="none"&&/entry.level|early career|graduate|all levels|training|skills/.test(hay)){score+=5;reasons.push("may be worth exploring at an early-career stage");}
+   if(p.experience==="professional"&&/professional|expert|career|jobs|research/.test(hay)){score+=6;reasons.push("relevant to professional experience");}
+   if(p.workMode==="remote"&&remote){score+=12;reasons.push("described as remote, online or global; confirm location eligibility");}
+   if(p.workMode==="onsite"&&workListing&&!remote){score+=8;reasons.push("may include an on-site pathway; check the actual vacancy");}
+   if(p.destination&&hay.includes(p.destination.toLowerCase())){score+=12;reasons.push("mentions your preferred destination");}
+   if(p.age&&/age|young leader|18.29|18–29/.test(hay)){reasons.push("check the programme's specific age requirement");}
+   if(p.visa==="yes"&&workListing){reasons.push("visa sponsorship is not confirmed in this directory; ask the employer before applying");}
+   if(p.visa==="no"&&workListing){reasons.push("confirm whether you already have the right to work in the destination");}
+   if(p.languages&&/language|english|french|multilingual|communication/.test(hay)){score+=3;reasons.push("language skills may be relevant; check the vacancy requirements");}
    if(p.interest!=="any"&&hay.includes(p.interest)){score+=28;reasons.push("matches your "+p.interest+" interest");}
    if(p.interest==="engineering"&&/engineering|science|technology|research|data|coding/.test(hay)){score+=13;reasons.push("related to STEM skills");}
    if(p.interest==="chemistry"&&/science|research|chemistry|study/.test(hay)){score+=15;reasons.push("related to science");}
