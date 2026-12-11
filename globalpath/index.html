@@ -52,7 +52,7 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 .match-score{font-size:.78rem;font-weight:700;color:#12634f;background:#e6f5ef;border-radius:20px;padding:5px 9px;display:inline-block}
 .match-card h3{font-size:1.05rem;margin:12px 0 6px}
 .match-card p{font-size:.88rem;color:#5c6f82}
-.match-note{font-size:.82rem;color:#66788a;margin-top:12px}
+.match-note{font-size:.82rem;color:#66788a;margin-top:12px}.passport-panel{margin-top:14px;padding:16px;border:1px solid #dce6f0;border-radius:14px;background:#f6fafb}.passport-panel h3{margin:0 0 6px;color:#102a43}.passport-panel p{margin:0;color:#526779;font-size:.9rem}
 @media(max-width:700px){.match-grid{grid-template-columns:1fr 1fr}.match-panel{padding:18px}}
 @media(max-width:460px){.match-grid{grid-template-columns:1fr}}
 
@@ -131,7 +131,7 @@ footer{background:#0b2032;color:#d3e0e9;padding:35px 0;margin-top:65px}.foot{dis
 <div class="feature"><div class="feature-icon">💳</div><h3>Confirm how you get paid</h3><p>Before doing paid studies or freelance work, check whether the provider supports your country and a payout method you can actually use.</p></div>
 <div class="feature"><div class="feature-icon">🛡️</div><h3>Avoid recruitment scams</h3><p>Use official provider domains, never pay to unlock a job, and never send passwords, verification codes or banking login details.</p></div>
 </div></div></section>
-<section class="features" id="features"><div class="wrap"><div class="section-head"><div><div class="kicker">Built around your journey</div><h2>More than an opportunity directory</h2><p>Tools to help people move from discovery to preparation, applications and career development.</p></div></div>
+<section class="features" id="features"><div class="wrap"><div class="section-head"><div><div class="kicker">Built around your journey</div><h2>From discovery to a completed next step</h2><p>Use your Opportunity Passport to save a pathway, verify its requirements, prepare documents and record progress in your personal application tracker.</p></div></div>
 <div class="feature-grid">
 <div class="feature"><div class="feature-icon">🎓</div><h3>Student profile</h3><p>Keep your education background, interests and goals together in one place.</p></div>
 <div class="feature"><div class="feature-icon">🧭</div><h3>Opportunity matching</h3><p>Filter by country, field, level and opportunity type to narrow your search.</p></div>
@@ -263,7 +263,7 @@ function runMatcher(){
    return {...x,score:Math.min(score,98),reasons};
  }).sort((a,b)=>b.score-a.score).slice(0,6);
  const note=grades.length<3?" Add more subject grades to improve academic matching.":"";
- $("matchOutput").innerHTML='<p><strong>Recommended starting points for '+escapeHTML(p.birth||p.country||"your profile")+'</strong>. Your entered subject average is '+(average?average.toFixed(1)+" / 5":"not available")+"."+note+'</p><div class="match-results">'+scored.map(x=>'<article class="match-card"><span class="match-score">'+x.score+'% profile relevance</span><h3>'+x.title+'</h3><p><strong>'+x.org+'</strong> · '+x.type+'</p><p>'+x.desc+'</p><p><strong>Why it appeared:</strong> '+(x.reasons.slice(0,3).join("; ")||"Broad profile fit. Review the provider requirements.")+'</p><a class="text-btn" href="'+x.url+'" target="_blank" rel="noopener noreferrer">Check official eligibility ↗</a></article>').join("")+'</div><p class="match-note">Scores rank profile relevance only. They are not acceptance probabilities. Some directory listings may not currently accept applicants from your country, and deadlines must be checked with the provider.</p>';
+ $("matchOutput").innerHTML='<p><strong>Recommended starting points for '+escapeHTML(p.birth||p.country||"your profile")+'</strong>. Your entered subject average is '+(average?average.toFixed(1)+" / 5":"not available")+"."+note+'</p><div class="match-results">'+scored.map(x=>'<article class="match-card"><span class="match-score">'+x.score+'/100 profile relevance</span><h3>'+x.title+'</h3><p><strong>'+x.org+'</strong> · '+x.type+'</p><p>'+x.desc+'</p><p><strong>Why it appeared:</strong> '+(x.reasons.slice(0,3).join("; ")||"Broad profile fit. Review the provider requirements.")+'</p><a class="text-btn" href="'+x.url+'" target="_blank" rel="noopener noreferrer">Check official eligibility ↗</a></article>').join("")+'</div><p class="match-note">The relevance indicator is a simple heuristic based on your inputs and listing text. It is not an eligibility check, live vacancy check or acceptance probability. Confirm nationality, location, age, qualifications, experience, fees and deadlines with the official provider.</p>';
 }
 $("runMatcher").addEventListener("click",runMatcher);$("resetMatcher").addEventListener("click",resetMatcher);
 
