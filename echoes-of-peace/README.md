@@ -10,6 +10,19 @@ Echoes of Peace is a multilingual, QR-based peace education concept. The demonst
 
 https://ndatimanajeande-a11y.github.io/echoes-of-peace/
 
+## What makes the approach distinctive
+
+QR codes and digital peace education already exist in other initiatives. Echoes of Peace should not claim to be the first. Its proposed contribution is to connect four elements in one simple, phone-friendly experience:
+
+1. **A short multilingual message** that can be encountered in a school, youth space, community setting or online.
+2. **A reflection prompt** that invites a young person to connect the message to everyday choices without pressuring anyone to disclose personal or traumatic experiences.
+3. **A verification pathway** that points toward established peace-education and historical-learning resources rather than asking users to debate or repost unverified claims.
+4. **A practical next step** such as sharing a verified resource, speaking with a trusted educator, or helping create a youth-led message that is appropriately reviewed.
+
+The proposed pathway is: **Scan → Reflect → Verify → Act → Share responsibly.**
+
+This is a design direction and prototype feature, not a claim that youth co-creation, expert review or community deployment has already happened.
+
 ## Why this project matters
 
 Young people increasingly learn, communicate and encounter information through phones and social media. Those spaces can expose them to genocide denial, historical distortion, hateful narratives and misinformation. They can also be used to encourage remembrance, historical understanding, critical thinking and responsible conversations about peace.
@@ -22,11 +35,17 @@ Memorials preserve memory and support historical learning. Survivor testimony an
 
 **Guiding idea:** Remember. Learn. Recognise denial. Share truth. Choose peace.
 
-## How the concept works
+## Existing work and potential collaboration
 
-1. Scan a QR code using an ordinary phone camera.
-2. Read a short message in English, French or Kinyarwanda.
-3. Reflect, share responsibly, or explore trusted educational resources.
+The project has been reviewed against existing initiatives including Ubumuntu Digital, the Rwanda Peace Education Programme, Never Again Rwanda's youth digital engagement work, UNESCO's memorial education and dialogue work in Rwanda, and international QR-linked memory projects such as Murals of Memory and Dialogue.
+
+These initiatives already contribute important expertise. Echoes of Peace should complement them, link to credible resources, seek feedback and explore collaboration rather than duplicate established programmes or claim to replace them.
+
+Useful starting points:
+- Ubumuntu Digital: https://ubumuntu.rw/
+- UNESCO Rwanda memorial education and dialogue: https://www.unesco.org/en/interculturaldialogue/projects/country-profiles/rwanda?hub=74538
+- Never Again Rwanda on youth and digital platforms: https://neveragainrwanda.org/youth-can-use-digital-platforms-to-confront-genocide-deniers/
+- Murals of Memory and Dialogue: https://www.incite.columbia.edu/projects/murals-of-memory-and-dialogue
 
 ## Intended audience and settings
 
@@ -37,16 +56,20 @@ Memorials preserve memory and support historical learning. Survivor testimony an
 
 ## Safety and integrity
 
-The project should promote verified historical knowledge, critical thinking, dignity and respectful dialogue. It should not become an unmoderated argument space or encourage the resharing of harmful content. Messages and translations should be reviewed carefully, and links to educational resources should be checked before publication.
+The project should promote verified historical knowledge, critical thinking, dignity and respectful dialogue. It should not become an unmoderated argument space or encourage the resharing of harmful content. Reflection prompts must be optional and should never pressure users to disclose trauma or personal family histories. Messages, translations and any educational links should be reviewed by appropriate educators and fluent speakers before a public pilot.
 
-## Current status
+## Current status and technical checks
 
-This is an interactive digital concept demonstration. It does not claim that physical QR codes have already been printed, distributed or tested in institutions. The 1,000-message collection and translations should be reviewed before a public pilot.
+This is an interactive digital concept demonstration. It does not claim that physical QR codes have already been printed, distributed or tested in institutions.
+
+The in-page share links are configured to use the GitHub Pages project address. The pre-rendered QR patterns in the existing message collection still require a real-device scan test to confirm their encoded destinations. Do not print or distribute them until their destinations have been checked and, if necessary, regenerated to point to the intended GitHub Pages URLs.
 
 ## Next steps
 
 - Review all messages for originality, clarity and sensitivity.
 - Have English, French and Kinyarwanda content reviewed by fluent speakers.
+- Ask youth, educators and peacebuilding practitioners to review the reflection pathway.
+- Check every QR destination on more than one phone before printing.
 - Identify credible historical and genocide-prevention education resources to link.
 - Print a small pilot set and test usability with young people and educators.
 - Seek feedback, safeguarding advice and permission before placing materials in schools or institutions.
