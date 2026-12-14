@@ -21,3 +21,5 @@
 .shop-illustration{background:#fff8e9;border-color:#e6d7b5}
 @media(max-width:650px){.sector-visual{height:170px}}
 @media(prefers-reduced-data:reduce){.hero-art{box-shadow:none}.floating-note{box-shadow:none}}
+
+.brand-logo{display:block;width:42px;height:42px;object-fit:contain;flex:0 0 auto}.brand{gap:10px}.footer-brand .brand-logo{width:42px;height:42px}
