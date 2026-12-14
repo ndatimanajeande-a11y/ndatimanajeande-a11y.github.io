@@ -86,6 +86,40 @@
     }
   </style>
 
+
+  <style id="premium-finish">
+    /* Final visual polish: keep the compact layout while adding depth and clarity. */
+    html { scroll-padding-top: 5.5rem; }
+    body { overflow-x: hidden; }
+    header { box-shadow: 0 8px 28px rgba(15, 23, 42, .055); }
+    header nav a { position: relative; padding-block: .35rem; }
+    header nav a::after { content: ""; position: absolute; left: 0; right: 100%; bottom: 0; height: 2px; border-radius: 9px; background: #059669; transition: right .22s ease; }
+    header nav a:hover::after, header nav a:focus-visible::after { right: 0; }
+    .ripple-bg { isolation: isolate; }
+    .ripple-bg::before, .ripple-bg::after { content: ""; position: absolute; z-index: -1; border: 1px solid rgba(255,255,255,.10); border-radius: 999px; pointer-events: none; }
+    .ripple-bg::before { width: 34rem; height: 34rem; right: -13rem; top: -17rem; box-shadow: 0 0 0 42px rgba(255,255,255,.025), 0 0 0 84px rgba(255,255,255,.02); }
+    .ripple-bg::after { width: 22rem; height: 22rem; left: -13rem; bottom: -15rem; box-shadow: 0 0 0 34px rgba(255,255,255,.025); }
+    .glass-card { box-shadow: 0 24px 70px rgba(2, 6, 23, .24); border-color: rgba(255,255,255,.65); }
+    section:not(.ripple-bg) h2 { text-wrap: balance; }
+    section:not(.ripple-bg) .grid > article,
+    section:not(.ripple-bg) .grid > div.rounded-2xl { transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
+    section:not(.ripple-bg) .grid > article:hover,
+    section:not(.ripple-bg) .grid > div.rounded-2xl:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(15, 23, 42, .09); }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
+    #rwanda-network { background: linear-gradient(180deg, #f8fafc 0%, #eef6f2 100%); }
+    #rwanda-network article { background: rgba(255,255,255,.88); }
+    footer a { text-underline-offset: 4px; }
+    @media (max-width: 640px) {
+      .ripple-bg::before { width: 22rem; height: 22rem; right: -13rem; top: -8rem; }
+      .glass-card { border-radius: 1.35rem; }
+      #mobileMenu a { min-height: 44px; display: flex; align-items: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-700 selection:text-white">
 
