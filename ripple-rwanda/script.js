@@ -8,9 +8,6 @@ document.addEventListener("keydown",event=>{
 });
 function setLanguage(lang){document.documentElement.lang=lang;document.querySelectorAll("[data-en][data-rw]").forEach(el=>{el.textContent=el.dataset[lang];});document.querySelectorAll("[data-lang]").forEach(btn=>{const active=btn.dataset.lang===lang;btn.classList.toggle("active",active);btn.setAttribute("aria-pressed",String(active));});}
 document.querySelectorAll("[data-lang]").forEach(btn=>btn.addEventListener("click",()=>setLanguage(btn.dataset.lang)));
-document.querySelectorAll("[data-placeholder-en][data-placeholder-rw]").forEach(field=>{
- field.addEventListener("change",()=>{});
-});
 const originalSetLanguage=setLanguage;
 setLanguage=function(lang){
  originalSetLanguage(lang);
