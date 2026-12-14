@@ -9,15 +9,31 @@ partnerForm?.addEventListener("submit",event=>{
  event.preventDefault();
  if(!partnerForm.reportValidity())return;
  const data=new FormData(partnerForm);
+ const name=String(data.get("name")||"").trim();
+ const organisation=String(data.get("organisation")||"").trim();
+ const type=String(data.get("type")||"").trim();
+ const contact=String(data.get("contact")||"").trim();
+ const details=String(data.get("message")||"").trim();
+ if(!name||!type||!contact){
+  document.getElementById("formHelp").textContent="Please complete your name, partnership type and contact details.";
+  return;
+ }
  const message=[
  "Hello Ripple Rwanda. I would like to discuss a potential partnership.",
- "Name: "+data.get("name"),
- "Organisation: "+(data.get("organisation")||"Not provided"),
- "Partnership type: "+data.get("type"),
- "Email or phone: "+data.get("contact"),
- "How I would like to work together: "+(data.get("message")||"I would like to discuss this with the team.")
+ "Name: "+name,
+ "Organisation: "+(organisation||"Not provided"),
+ "Partnership type: "+type,
+ "Email or phone: "+contact,
+ "How I would like to work together: "+(details||"I would like to discuss this with the team.")
  ].join("\n");
- window.open(WA+encodeURIComponent(message),"_blank","noopener");
+ const whatsappUrl=WA+encodeURIComponent(message);
+ const opened=window.open(whatsappUrl,"_blank","noopener,noreferrer");
+ if(!opened){
+  document.getElementById("formHelp").textContent="Opening WhatsApp in this tab. Review your message and tap Send in WhatsApp.";
+  window.location.assign(whatsappUrl);
+  return;
+ }
+ document.getElementById("formHelp").textContent="WhatsApp opened with your details. Please review the message and tap Send to contact Ripple Rwanda.";
 });
 /* Ripple AI is a multilingual, rule-based FAQ preview. It is not a connected generative AI service. */
 (()=>{
