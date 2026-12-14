@@ -12,10 +12,16 @@ This is the working manuscript of a personal story about education, curiosity, l
 4. [The Lessons That Began at Home](chapters/04-the-lessons-that-began-at-home.md)
 5. [What Can We Truly Take With Us?](chapters/05-what-can-we-truly-take-with-us.md)
 6. [From the First Schoolbooks to Senior Six](chapters/06-from-primary-to-senior-six.md)
+7. [My Faith and the Values That Guide Me](chapters/07-faith-and-the-values-that-guide-me.md)
+8. [Discovering Chemistry, Science and Innovation](chapters/08-discovering-chemistry-science-and-innovation.md)
+9. [From Community Problems to Ripple Rwanda and AgriTrust](chapters/09-from-community-problems-to-ripple-rwanda-and-agritrust.md)
+10. [GlobalPath and My Vision for Education](chapters/10-globalpath-and-my-vision-for-education.md)
+11. [Echoes of Peace, Leadership and Social Impact](chapters/11-echoes-of-peace-leadership-and-social-impact.md)
+12. [Beyond Starting: The Future I Want to Build](chapters/12-beyond-starting-the-future-i-want-to-build.md)
 
 ## About this edition
 
-This is a work in progress, not yet the completed 50-page book. Six chapters are currently published. Further chapters will develop the story of family, faith, science, AgriTrust Rwanda, technology and artificial intelligence, leadership, community impact, and future ambitions.
+This is a work in progress, not yet the completed 50-page book. All twelve planned chapters now have an initial draft published. The twelve initial chapters cover family, faith, science, AgriTrust Rwanda, technology and artificial intelligence, leadership, community impact, and future ambitions.
 
 The fourth chapter draws on surviving school reports and a photographed contents page from a Christian teaching book given to the author by his father. The exact title and publisher of that book have not yet been identified. Academic positions and dates are described from the visible report cards; unclear marks are not reconstructed.
 
@@ -26,6 +32,6 @@ Personal admissions and scholarship details are presented as author-provided inf
 
 ## Remaining work and page target
 
-**Status:** Work in progress. Six of the planned twelve chapters are currently published. The manuscript has not yet reached the 50-page target, and an exact remaining-page count has not been measured.
+**Status:** All twelve planned chapters have initial drafts. The manuscript is still a work in progress and has not yet been edited into a final 50-page edition. The final page count has not been measured.
 
-**Next steps:** Draft and publish Chapters 7–12, then edit and format the complete manuscript to reach approximately 50 pages. Verify the final page count after the full manuscript is assembled. Keep all personal, admissions, scholarship, and programme details accurate; label user-reported information where original documents have not been verified.
+**Next steps:** Review the full manuscript for accuracy, add missing verified memories and supporting records where available, improve transitions and consistency, then format and measure the finished edition. Keep personal, admissions, scholarship, and programme details accurate; label user-reported information where original documents have not been verified.
