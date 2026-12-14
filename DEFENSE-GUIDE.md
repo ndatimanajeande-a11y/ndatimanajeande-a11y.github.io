@@ -269,3 +269,152 @@ I want to become stronger in chemistry, engineering, research methods, computer 
 - Manuscript: https://ndatimanajeande-a11y.github.io/book/
 
 *Update this guide whenever new evidence, test results, team roles or verified milestones become available.*
+
+
+# 10. A stronger, examiner-ready defense system
+
+This section turns the project summaries into a practical defense standard. A strong defense is not the loudest or most confident presentation. It is a clear explanation supported by traceable evidence, honest limits and a credible plan.
+
+## 10.1 The 10/10 standard
+
+Before presenting any project, check it against these ten criteria. Score each from 0 to 1. Do not award yourself a point because a feature is planned; award it only when you can show evidence.
+
+| Criterion | What a full point requires |
+|---|---|
+| Problem definition | A specific problem, affected group and context |
+| Personal contribution | A clear account of what I personally did |
+| Method | Steps another person could understand and repeat |
+| Evidence | Dated records, working demonstration, measurements or documented feedback |
+| Results | Accurate results with units, sample size and context |
+| Reasoning | Explanation of why the design or approach was chosen |
+| Limitations | Important weaknesses and unknowns stated openly |
+| Ethics and safety | Risks, consent, privacy and safeguards considered |
+| Feasibility | Realistic resources, costs, partners and constraints |
+| Next test | A measurable next step with a way to judge success |
+
+A score is a preparation tool, not an academic grade or external certification. If evidence is missing, mark it “not yet demonstrated” and build it.
+
+## 10.2 My 90-second portfolio introduction
+
+“My name is Ndatimana Jean de Dieu, and I am an independent learner and early-stage project builder from Rwanda. My work is connected by a practical question: how can science, technology and education help respond to problems that affect communities?
+
+My interest in science began with hands-on curiosity. While I was in primary school, I made a small lamp using reused batteries and torch parts after learning about electrical cells. Later, studying physics, chemistry and mathematics strengthened my interest in understanding how things work and how scientific ideas can be applied.
+
+My portfolio now includes a school-based water-filtration exploration, a delivery-service prototype called Ripple Rwanda, an education-opportunity navigation concept called GlobalPath, a peace-education concept called Echoes of Peace, and early agricultural and technology initiatives. These projects are at different stages. Some are concepts, some are prototypes, and some are team contributions. I do not present them as fully validated businesses or proven solutions.
+
+What I can defend is the work I have actually completed, the reasoning behind it, the evidence I have collected, what remains uncertain and how I plan to test it. My goal is to keep learning, work with qualified people and turn promising ideas into solutions that can be evaluated responsibly.”
+
+## 10.3 The evidence ladder
+
+Use the strongest evidence available, and name its level accurately:
+
+1. **Idea:** A written problem statement or concept. This proves that I developed an idea, not that it works.
+2. **Design:** A diagram, workflow, specification or planned method. This proves design work, not performance.
+3. **Demonstration:** A prototype that can be shown working in a controlled demonstration. This proves only the demonstrated function.
+4. **Test:** A documented test with a method, conditions, measurements and results. This supports a limited performance claim.
+5. **Independent verification:** Results checked by a qualified independent person or laboratory. This strengthens confidence within the scope of the test.
+6. **Pilot:** A documented real-world trial with consent, safeguards, defined participants and outcomes. This supports claims about that pilot, not universal impact.
+7. **Sustained operation:** Repeated, dated operational records over time. This can support carefully scoped reliability and service claims.
+
+Never describe level 1 or 2 as level 5, 6 or 7.
+
+## 10.4 Project-by-project evidence to bring
+
+### Water filtration
+Bring the actual prototype or clear photographs; labelled design diagram; material specifications; dated sample log; source-water description; test protocol; instrument details and calibration records; raw before-and-after readings; repeat trials; control samples; qualified laboratory reports if available; flow-rate and filter-life records; maintenance and disposal plan; cost breakdown with date and currency.
+
+Do not drink or distribute prototype-filtered water on the basis of appearance or turbidity alone. Do not claim pathogen removal, chemical safety or potability without suitable testing. A good defense says exactly which parameters were tested and which were not.
+
+### Ripple Rwanda
+Bring the live prototype on a phone; screenshots or a screen recording; a one-page workflow; clearly labelled proposed versus confirmed prices; interview notes with dates and consent; a simple competitor comparison based on verified information; a sample booking record clearly marked as a demonstration; risk and incident-handling plan; and a pilot design.
+
+Do not invent completed deliveries, riders, partnerships, customer numbers, revenue or savings. If a booking flow is only a demo, show it as a demo.
+
+### GlobalPath
+Bring the live mobile website; a small audit of opportunity links with official source URLs and last-checked dates; examples of how eligibility is displayed; test cases for search and filters; known broken or unfinished features; privacy explanation; and feedback from student usability tests if collected.
+
+Do not claim automatic admission matching, guaranteed scholarships, live provider feeds or secure accounts unless those functions genuinely exist and have been tested.
+
+### Echoes of Peace
+Bring the working demonstration; sample messages with source references; translation review records; QR scan tests on different phones; content-review and safeguarding process; accessibility checks; and a pilot proposal developed with qualified educators and relevant experts.
+
+Do not claim institutional adoption, physical deployment or measured changes in knowledge or attitudes without documented evidence. Explain how the project avoids replacing memorials, survivor testimony and established educational work.
+
+### AgriTrust
+Bring a clearly described problem statement; documented observations of handling or market challenges; interviews or survey records if they exist; a simple process map; proposed intervention; and a pilot measurement plan. Measure losses using a defined method, such as quantity and value lost over a stated period. Do not claim reduced post-harvest loss until a comparable baseline and follow-up support it.
+
+### DukaAI
+State that this was a team contribution. Bring the actual demonstration, a precise description of my own tasks, the team's documented result and any available event record. Explain how handwritten records are converted into structured information, what errors can occur and how a shop owner would verify the output. Do not present a team achievement as a solo invention or claim second place without a reliable record.
+
+## 10.5 Difficult questions and disciplined answers
+
+**“Which of these projects is successful?”**  
+“Success depends on the criterion. I have built and documented early prototypes and concepts, and I have contributed to a team project. I do not yet have enough independently verified evidence to claim that all of them are successful in real-world operation. I can show what exists and identify the next validation milestone for each.”
+
+**“Why are there so many projects? Are you unfocused?”**  
+“They explore connected interests: science, access to opportunity, community services, agriculture and responsible technology. I recognise that spreading effort across many ideas can slow execution. My response is to prioritise one project at a time, define a small test and publish evidence before expanding.”
+
+**“What did you personally do?”**  
+“I separate my own work from team work. For each project I can identify the tasks I completed, the decisions I made, the files or prototype I produced and the contributions made by others. Where I cannot verify a detail, I will not claim it.”
+
+**“Where is your proof?”**  
+“I would like to show the original record rather than rely on memory: the dated file, test log, screenshot, source, feedback record or demonstration. If I do not have that record, I will identify the claim as unverified and explain how I would document it next time.”
+
+**“What failed?”**  
+“I treat an unsuccessful test or unfinished feature as information. I would describe the expected result, what actually happened, possible reasons, what I changed and what evidence is still needed. I would not hide a negative result.”
+
+**“What makes your idea different?”**  
+“I would avoid claiming that no one has done it before without a proper comparison. I can explain the specific users, context and workflow I am exploring, compare existing alternatives and identify the part that still needs validation.”
+
+**“How will you know whether your work helps people?”**  
+“I would define an outcome before the pilot, collect only necessary information with consent, establish a baseline where appropriate, and compare results using a transparent method. I would report the sample size and limitations, not just positive stories.”
+
+**“What would you do with more resources?”**  
+“I would not begin by scaling. I would first fund the most important validation step: qualified water testing for the filtration work, or a small safeguarded user pilot for a digital or service concept. I would use milestones and publish results before committing to expansion.”
+
+## 10.6 A project defense worksheet
+
+Complete this page separately for every project before an interview or presentation:
+
+- Project name:
+- Stage today: idea / design / demonstration / tested prototype / pilot / sustained operation
+- Problem and intended users:
+- My exact contribution:
+- What I can demonstrate today:
+- Strongest evidence and where it is stored:
+- Method and conditions:
+- Results, including units and sample size:
+- What the results do not prove:
+- Safety, privacy and ethical considerations:
+- Three biggest risks:
+- Next test:
+- Success measure and target:
+- What support or expertise is needed:
+
+## 10.7 Presentation and questioning technique
+
+- Start with the direct answer, then give the reason and evidence.
+- Use “I” only for work I personally completed; use “we” for genuine team work.
+- Distinguish fact, observation, estimate, assumption and future plan.
+- Give units, dates, sample sizes and sources whenever relevant.
+- If a question is unclear, ask the examiner to clarify one part.
+- If I do not know, say: “I do not know that yet. I would investigate it by…”
+- Never argue with a valid limitation. Explain how I would address it.
+- Keep slides readable. One main message per slide; use diagrams and real evidence rather than decorative claims.
+- Rehearse aloud and time the presentation. Practise explaining the project without reading.
+
+## 10.8 Final readiness checklist
+
+I am ready to defend a project when I can:
+- explain it clearly in 30 seconds and in three minutes;
+- show the working artifact or original evidence;
+- identify my contribution without exaggeration;
+- explain the method and why I chose it;
+- state the strongest result and its limitations;
+- answer what could go wrong and how people are protected;
+- name the next test and how success will be measured;
+- answer difficult questions calmly and honestly.
+
+## 10.9 My commitment
+
+I want my GitHub portfolio to be more than a collection of attractive project pages. It should become a traceable record of learning and responsible work. I will improve it by attaching evidence, dates, methods, acknowledgements, limitations and version history. I will correct claims when better evidence becomes available. My strongest defense is not that every idea is already complete; it is that I understand what I have built, what I have not yet proved and what responsible progress requires.
