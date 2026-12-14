@@ -48,7 +48,7 @@ An initiative I co-founded to explore practical ways to reduce post-harvest loss
 ### Beyond the Starting Point | Personal manuscript
 [Read the manuscript](book/) · [Book notes](book/README.md)
 
-A work-in-progress personal story about growing up in Rwanda, curiosity, education, setbacks, leadership and the ambition to build practical solutions. It is not yet a completed 50-page book.
+A work-in-progress personal story about growing up in Rwanda, curiosity, education, family influences, setbacks, leadership and the ambition to build practical solutions. The manuscript now includes a chapter based on the author's Primary Six report cards and books given by his father. It is not yet a completed 50-page book.
 
 ## Learning and experience
 
