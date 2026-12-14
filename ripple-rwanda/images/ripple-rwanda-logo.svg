@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+<title id="title">Ripple Rwanda logo</title><desc id="desc">A modern blue bus moving over green and blue ripple waves, with a yellow sun and subtle signal arcs.</desc>
+<defs><linearGradient id="bus" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1688d8"/><stop offset="1" stop-color="#073b83"/></linearGradient></defs>
+<circle cx="120" cy="111" r="94" fill="#f5f8f2"/>
+<path d="M36 154c28-17 51-17 78 0s52 17 90-1" fill="none" stroke="#1479c8" stroke-width="10" stroke-linecap="round"/>
+<path d="M43 173c27-12 49-12 72 1s48 14 81-1" fill="none" stroke="#1a9b63" stroke-width="8" stroke-linecap="round"/>
+<path d="M62 124V91c0-10 8-18 18-18h82c12 0 21 8 23 19l8 32v17H62z" fill="url(#bus)" stroke="#0c326b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M79 85h27v32H79zM114 85h25v32h-25zM146 85h14c7 0 12 5 14 12l5 20h-33z" fill="#eaf6ff"/>
+<path d="M65 126h143v14H65z" fill="#092e68"/>
+<circle cx="91" cy="145" r="14" fill="#102f55" stroke="#fff" stroke-width="5"/><circle cx="174" cy="145" r="14" fill="#102f55" stroke="#fff" stroke-width="5"/>
+<circle cx="174" cy="43" r="12" fill="#f4ca42"/><path d="M174 20v-9M174 75v-9M151 43h-9M206 43h-9M158 27l-7-7M197 66l-7-7" stroke="#e5b82e" stroke-width="4" stroke-linecap="round"/>
+<path d="M194 20q20 7 25 27M202 8q29 10 36 39" fill="none" stroke="#1a9b63" stroke-width="5" stroke-linecap="round"/>
+</svg>
