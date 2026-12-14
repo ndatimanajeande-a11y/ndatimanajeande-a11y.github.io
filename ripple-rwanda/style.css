@@ -60,3 +60,18 @@ html[data-theme="dark"] .bubble.outgoing{background:#35513d;color:#edf3ed}
 html[data-theme="dark"] .chat-date,html[data-theme="dark"] .preview-label{color:#aebcaf}
 html[data-theme="dark"] .language-switch{border-color:#45584a}
 @media(max-width:650px){.theme-toggle{padding:7px 8px}.theme-label{display:none}.nav-actions{gap:6px}}
+
+
+/* Floating Ripple AI website helper, not a standalone product section. */
+.site-chat-launcher{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:9px;border:0;border-radius:999px;background:var(--green);color:#fff;padding:13px 18px;box-shadow:0 10px 30px #071c1440;font:800 .82rem Arial,sans-serif;cursor:pointer}
+.site-chat-launcher>span:first-child{display:grid;place-items:center;width:25px;height:25px;border-radius:9px;background:var(--yellow);color:var(--green);font-size:1.1rem}
+.site-chat-panel{position:fixed;right:22px;bottom:82px;z-index:61;width:min(370px,calc(100vw - 28px));padding:14px;background:var(--cream);color:var(--ink);border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 60px #071c1450}
+.site-chat-panel[hidden]{display:none}
+.site-chat-panel .chat-head{border-color:var(--line)}
+.site-chat-close{margin-left:auto;width:32px;height:32px;border:0;border-radius:50%;background:var(--paper);color:var(--ink);font-size:1.35rem;cursor:pointer}
+.site-chat-panel .chat-messages{height:220px}
+.site-chat-panel .chat-disclaimer{color:var(--muted)}
+.site-chat-panel .chat-input-row button{min-width:42px;font-size:1rem}
+html[data-theme="dark"] .site-chat-panel{background:var(--cream);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .site-chat-panel .chat-head{border-color:var(--line)}
+@media(max-width:650px){.site-chat-launcher{right:14px;bottom:14px;padding:11px 15px}.site-chat-panel{right:14px;bottom:72px}}
