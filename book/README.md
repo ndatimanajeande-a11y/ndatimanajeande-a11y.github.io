@@ -10,6 +10,7 @@ This is the working manuscript of a personal story about education, curiosity, l
 2. [The Weight of Doors That Did Not Open](chapters/02-the-weight-of-doors-that-did-not-open.md)
 3. [Opportunities, Uncertainty and the Responsibility to Continue](chapters/03-opportunities-and-continued-learning.md)
 4. [The Lessons That Began at Home](chapters/04-the-lessons-that-began-at-home.md)
+5. [What Can We Truly Take With Us?](chapters/05-what-can-we-truly-take-with-us.md)
 
 ## About this edition
 
@@ -24,6 +25,6 @@ Personal admissions and scholarship details are presented as author-provided inf
 
 ## Remaining work and page target
 
-**Status:** Work in progress. Four of the planned twelve chapters are currently published. The manuscript has not yet reached the 50-page target, and an exact remaining-page count has not been measured.
+**Status:** Work in progress. Five of the planned twelve chapters are currently published. The manuscript has not yet reached the 50-page target, and an exact remaining-page count has not been measured.
 
 **Next steps:** Draft and publish Chapters 5–12, then edit and format the complete manuscript to reach approximately 50 pages. Verify the final page count after the full manuscript is assembled. Keep all personal, admissions, scholarship, and programme details accurate; label user-reported information where original documents have not been verified.
