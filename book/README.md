@@ -9,10 +9,13 @@ This is the working manuscript of a personal story about education, curiosity, l
 1. [Where My Story Begins](chapters/01-where-my-story-begins.md)
 2. [The Weight of Doors That Did Not Open](chapters/02-the-weight-of-doors-that-did-not-open.md)
 3. [Opportunities, Uncertainty and the Responsibility to Continue](chapters/03-opportunities-and-continued-learning.md)
+4. [The Lessons That Began at Home](chapters/04-the-lessons-that-began-at-home.md)
 
 ## About this edition
 
 This is a work in progress, not yet the completed 50-page book. Further chapters will develop the story of childhood and family, AgriTrust Rwanda, technology and artificial intelligence, leadership, community impact, and future ambitions.
+
+The fourth chapter draws on surviving school reports and a photographed contents page from a Christian teaching book given to the author by his father. The exact title and publisher of that book have not yet been identified. Academic positions and dates are described from the visible report cards; unclear marks are not reconstructed.
 
 Personal admissions and scholarship details are presented as author-provided information unless explicitly described as confirmed by correspondence. Pending decisions, administrative issues and financial barriers are not presented as completed achievements.
 
@@ -21,6 +24,6 @@ Personal admissions and scholarship details are presented as author-provided inf
 
 ## Remaining work and page target
 
-**Status:** Work in progress. Three of the planned twelve chapters are currently published. The manuscript has not yet reached the 50-page target, and an exact remaining-page count has not been measured.
+**Status:** Work in progress. Four of the planned twelve chapters are currently published. The manuscript has not yet reached the 50-page target, and an exact remaining-page count has not been measured.
 
-**Next steps:** Draft and publish Chapters 4–12, then edit and format the complete manuscript to reach approximately 50 pages. Verify the final page count after the full manuscript is assembled. Keep all personal, admissions, scholarship, and programme details accurate; label user-reported information where original documents have not been verified.
+**Next steps:** Draft and publish Chapters 5–12, then edit and format the complete manuscript to reach approximately 50 pages. Verify the final page count after the full manuscript is assembled. Keep all personal, admissions, scholarship, and programme details accurate; label user-reported information where original documents have not been verified.
