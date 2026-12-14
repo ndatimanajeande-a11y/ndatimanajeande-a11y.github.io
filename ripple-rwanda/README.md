@@ -23,6 +23,14 @@ Unless separately tested and confirmed:
 - Payments are not processed by the prototype.
 - A displayed price or service area is a concept assumption and must be confirmed before real-world use.
 
+
+## Brand identity
+
+- Public-facing project name: **Ripple Rwanda**.
+- The visual identity uses a blue bus, flowing blue and green route waves, and a yellow sun accent to connect transport, movement and Rwanda.
+- The SVG logo is stored at `images/ripple-rwanda-logo.svg` and is used in the website header, footer and browser tab.
+- “Ripple AI” may be explored as a future product identity, but the current public site remains Ripple Rwanda. Do not claim AI-powered dispatch, live tracking or automated routing until those capabilities are built and tested.
+
 ## Technology
 
 - HTML, CSS and JavaScript for the customer-facing prototype.
