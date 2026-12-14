@@ -5,3 +5,10 @@
 @media(max-width:680px){.container{width:calc(100% - 30px)}.section{padding:57px 0}.hero{padding:56px 0}.hero-grid,.intro-grid,.evidence-grid,.partner-form-wrap,.faq-layout{grid-template-columns:1fr;gap:26px}.hero-panel{padding:20px}.three-cards,.steps-grid,.price-cards,.roadmap{grid-template-columns:1fr}.model-grid{grid-template-columns:1fr 1fr}.partner-grid{grid-template-columns:1fr 1fr}.team-grid{grid-template-columns:1fr 1fr}.partner-form-wrap{padding:22px}.footer-main,.footer-bottom{flex-direction:column}.footer-contact{text-align:left}.footer-bottom{gap:8px}.route-visual{padding:25px 0 20px}.price-cards strong{font-size:2.15rem}.ripple-chat{right:12px;bottom:12px}.chat-panel{right:-2px}}
 @media(max-width:390px){.model-grid,.partner-grid,.team-grid{grid-template-columns:1fr}.hero-actions .button{width:100%}.top-note{font-size:.65rem}.metric{grid-template-columns:75px 1fr}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Accessibility finishing touches */
+.skip-link{position:fixed;left:12px;top:10px;z-index:1000;transform:translateY(-160%);padding:11px 15px;border-radius:9px;background:var(--yellow);color:var(--green);font-weight:900;text-decoration:none;box-shadow:0 5px 18px #0003}
+.skip-link:focus{transform:translateY(0)}
+:focus-visible{outline:3px solid #d6a900;outline-offset:3px}
+.chat-languages button:focus-visible,.chat-prompts button:focus-visible,.chat-form button:focus-visible{outline-color:var(--green2)}
+@media(max-width:680px){.partner-form input,.partner-form select,.partner-form textarea{font-size:16px}.chat-form input{font-size:16px}}
