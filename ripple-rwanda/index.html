@@ -61,6 +61,31 @@
     :focus-visible { outline: 3px solid #F59E0B; outline-offset: 3px; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
   </style>
+
+  <style id="compact-layout">
+    /* Compact layout: reduce oversized vertical gaps, especially on mobile. */
+    body > section {
+      padding-top: clamp(2rem, 4vw, 3rem) !important;
+      padding-bottom: clamp(2rem, 4vw, 3rem) !important;
+    }
+    body > section:first-of-type {
+      padding-top: clamp(2.25rem, 5vw, 3.75rem) !important;
+      padding-bottom: clamp(2.75rem, 6vw, 4rem) !important;
+    }
+    body > section .max-w-7xl,
+    body > section .max-w-5xl {
+      scroll-margin-top: 5.5rem;
+    }
+    body > section .text-center.max-w-3xl {
+      margin-bottom: 1.75rem !important;
+    }
+    @media (max-width: 640px) {
+      body > section { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+      body > section:first-of-type { padding-top: 2rem !important; padding-bottom: 2.5rem !important; }
+      body > section .grid { row-gap: 1rem; }
+    }
+  </style>
+
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-700 selection:text-white">
 
