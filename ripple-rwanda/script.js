@@ -47,3 +47,11 @@ function rippleAnswer(question){const q=question.toLowerCase();const rw=document
 function sendAiQuestion(value){const question=value.trim();if(!question)return;addChatMessage(question,"user");addChatMessage(rippleAnswer(question),"ai");}
 aiForm?.addEventListener("submit",event=>{event.preventDefault();sendAiQuestion(aiInput.value);aiInput.value="";aiInput.focus();});
 document.querySelectorAll("[data-ai-question]").forEach(button=>button.addEventListener("click",()=>sendAiQuestion(button.dataset.aiQuestion)));
+
+/* User-controlled theme preference. */
+const themeToggle=document.getElementById("themeToggle");
+const themeLabel=themeToggle?.querySelector(".theme-label");
+function applyTheme(theme){const dark=theme==="dark";document.documentElement.dataset.theme=dark?"dark":"light";if(themeToggle){themeToggle.setAttribute("aria-pressed",String(dark));themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");if(themeLabel)themeLabel.textContent=dark?"Light":"Dark";}}
+let savedTheme="light";try{savedTheme=localStorage.getItem("ripple-theme")||"light";}catch(error){}
+applyTheme(savedTheme);
+themeToggle?.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);try{localStorage.setItem("ripple-theme",next);}catch(error){}});
