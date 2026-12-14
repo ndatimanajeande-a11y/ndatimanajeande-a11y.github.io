@@ -44,6 +44,42 @@ partnerForm?.addEventListener("submit",event=>{
  fallback.textContent="Open your WhatsApp message";
  help.appendChild(fallback);
 });
+
+const bookingForm=document.getElementById("bookingForm");
+bookingForm?.addEventListener("submit",event=>{
+ event.preventDefault();
+ if(!bookingForm.reportValidity())return;
+ const data=new FormData(bookingForm);
+ const get=name=>String(data.get(name)||"").trim();
+ const fields={name:get("name"),phone:get("phone"),pickup:get("pickup"),destination:get("destination"),parcel:get("parcel"),date:get("date"),window:get("window"),notes:get("notes")};
+ if(Object.entries(fields).some(([key,value])=>key!=="notes"&&!value)){
+  document.getElementById("bookingHelp").textContent="Please complete all required delivery details before continuing.";
+  return;
+ }
+ const message=[
+ "Hello Ripple Rwanda. I would like to enquire about a possible delivery. I understand this is NOT a confirmed booking.",
+ "Name: "+fields.name,
+ "Phone: "+fields.phone,
+ "Pickup: "+fields.pickup,
+ "Destination: "+fields.destination,
+ "Parcel: "+fields.parcel,
+ "Preferred date: "+fields.date,
+ "Preferred time: "+fields.window,
+ "Extra instructions: "+(fields.notes||"None"),
+ "Please confirm whether this request can be supported, including availability and final price. I understand the pilot is still being prepared."
+ ].join("\n");
+ const whatsappUrl=WA+encodeURIComponent(message);
+ const link=document.createElement("a");
+ link.href=whatsappUrl;link.target="_blank";link.rel="noopener noreferrer";link.hidden=true;
+ document.body.appendChild(link);link.click();link.remove();
+ const help=document.getElementById("bookingHelp");
+ help.textContent="WhatsApp should open with your delivery enquiry. Review it and tap Send. If it does not open, use this link: ";
+ const fallback=document.createElement("a");
+ fallback.href=whatsappUrl;fallback.target="_blank";fallback.rel="noopener noreferrer";
+ fallback.textContent="Open your WhatsApp delivery enquiry";
+ help.appendChild(fallback);
+});
+
 /* Ripple AI is a multilingual, rule-based FAQ preview. It is not a connected generative AI service. */
 (()=>{
  const launch=document.getElementById("chatLaunch"),panel=document.getElementById("chatPanel");if(!launch||!panel)return;
