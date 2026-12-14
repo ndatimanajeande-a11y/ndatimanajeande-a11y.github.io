@@ -55,3 +55,13 @@ function applyTheme(theme){const dark=theme==="dark";document.documentElement.da
 let savedTheme="light";try{savedTheme=localStorage.getItem("ripple-theme")||"light";}catch(error){}
 applyTheme(savedTheme);
 themeToggle?.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);try{localStorage.setItem("ripple-theme",next);}catch(error){}});
+
+
+/* Floating website-help chat: opens only when a visitor asks for help. */
+const chatLauncher=document.getElementById("siteChatLauncher");
+const chatPanel=document.getElementById("siteChatPanel");
+const chatClose=document.getElementById("siteChatClose");
+function setChatOpen(open){if(!chatPanel||!chatLauncher)return;chatPanel.hidden=!open;chatLauncher.setAttribute("aria-expanded",String(open));if(open)document.getElementById("aiChatInput")?.focus();else chatLauncher.focus();}
+chatLauncher?.addEventListener("click",()=>setChatOpen(chatPanel?.hidden));
+chatClose?.addEventListener("click",()=>setChatOpen(false));
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&chatPanel&&!chatPanel.hidden)setChatOpen(false);});
