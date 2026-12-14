@@ -228,7 +228,7 @@
               <div class="grid grid-cols-2 gap-3">
                 <div>
                   <label class="block text-xs font-semibold text-slate-600 mb-1">Delivery Distance</label>
-                  <select id="heroSize" onchange="syncHeroToMain()" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-3 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-700">
+                  <select id="heroSize" onchange="syncHeroToWhatsApp()" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-3 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-700">
                     <option value="2000" selected>Up to 5 km • 2,000 RWF</option>
                     <option value="3000">5–11 km • 3,000 RWF</option>
                     <option value="4500">11 km+ • 4,500 RWF</option>
@@ -236,7 +236,7 @@
                 </div>
                 <div>
                   <label class="block text-xs font-semibold text-slate-600 mb-1">Departure Slot</label>
-                  <select id="heroSlot" onchange="syncHeroToMain()" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-3 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-700">
+                  <select id="heroSlot" onchange="syncHeroToWhatsApp()" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-3 text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-700">
                     <option value="10:00 AM">10:00 AM Run</option>
                     <option value="1:00 PM">1:00 PM Run</option>
                     <option value="4:00 PM">4:00 PM Run</option>
@@ -401,9 +401,7 @@
         </div>
 
         <div class="flex flex-wrap gap-5 text-sm">
-          <a href="https://script.google.com/macros/s/AKfycbwZRPSoIpqqS4Sty8fnTBXmKM9D4wfNKWrgV7lDRCOv6WK_S08FwD2duLHI5jiPQtleXg/exec?view=whatsapp" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1.5">
-            <i class="fa-solid fa-clipboard-list text-amber-400"></i> Staff WhatsApp Intake
-          </a>
+          
           <a href="https://wa.me/250726591807" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1.5">
             <i class="fa-brands fa-whatsapp text-emerald-400"></i> +250 726 591 807
           </a>
@@ -418,7 +416,7 @@
 
       <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs gap-3">
         <p>© 2026 Ripple Rwanda. All rights reserved. Kigali, Rwanda.</p>
-        <p class="text-slate-500">Scheduled Runs: 10:00 AM • 1:00 PM • 4:00 PM | Kimironko Pilot Hub (KG 145 St)</p>
+        <p class="text-slate-500">Kigali, Rwanda</p>
       </div>
     </div>
   <div class="max-w-7xl mx-auto px-4 text-xs text-slate-500 mt-3">Ripple Rwanda is shown as a concept prototype. Prices, routes, dates and partners are proposed and must be confirmed. This website does not provide live dispatch, payment processing, parcel tracking or QR verification. WhatsApp enquiries must be confirmed by the team. No booking is confirmed until the team replies.</div>
@@ -436,35 +434,7 @@
     <span id="toastMessage">Action completed</span>
   </div>
 
-  <!-- Kimironko Market Station Pass Modal -->
-  <div id="stationPassModal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl relative">
-      <button onclick="closeStationPassModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-
-      <div class="text-center">
-        <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
-          Kimironko Market Location Concept
-        </span>
-        <h3 class="font-display text-xl font-extrabold text-slate-900">Station Location Demo</h3>
-        <p class="text-xs text-slate-500 mt-1">KG 145 St Consolidation Point • Departures: 10:00, 13:00, 16:00</p>
-
-        <div class="my-5 bg-slate-50 border-2 border-dashed border-emerald-600/50 rounded-2xl p-5 flex flex-col items-center">
-          <div id="stationQrCanvas" role="img" aria-label="Scannable sample hub QR code"></div>
-          <span class="font-mono font-bold text-sm text-emerald-900 mt-3">HUB: KGL-KIMIRONKO-01</span>
-          <span class="text-[11px] text-slate-500">USSD: proposed feature only, not active</span>
-        </div>
-
-        <div class="grid grid-cols-2 gap-3">
-          <a href="#book-run" onclick="closeStationPassModal()" class="bg-emerald-800 hover:bg-emerald-700 text-white font-bold py-3 px-4 rounded-xl text-xs sm:text-sm transition">
-            Try Demo Booking
-          </a>
-          <a href="https://wa.me/250726591807?text=Hi%20Ripple%2C%20I%20am%20at%20Kimironko%20Market%20Gate%20(KG%20145%20St)%20and%20want%20to%20book%20a%20parcel%20run." target="_blank" rel="noopener noreferrer" class="bg-[#25D366] text-slate-950 font-bold py-3 px-4 rounded-xl text-xs sm:text-sm transition">
-            WhatsApp the Team
-          </a>
-        </div>
-      </div>
+  
     </div>
   </div>
 
@@ -637,14 +607,9 @@
     }
 
     // Station Pass Modal Controls
-    function openStationPassModal() {
-      renderQRCode('stationQrCanvas', 'KGL-KIMIRONKO-01');
-      document.getElementById('stationPassModal').classList.remove('hidden');
-    }
+    function openStationPassModal() { window.open("https://wa.me/250726591807?text=Hello%20Ripple%20Rwanda.%20Please%20send%20me%20the%20QR%20booking%20link.", "_blank", "noopener"); }
 
-    function closeStationPassModal() {
-      document.getElementById('stationPassModal').classList.add('hidden');
-    }
+    function closeStationPassModal() {}
 
     // Custom Toast Message
     function showToast(msg) {
