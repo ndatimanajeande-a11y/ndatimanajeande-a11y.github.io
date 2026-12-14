@@ -12,3 +12,16 @@
 :focus-visible{outline:3px solid #d6a900;outline-offset:3px}
 .chat-languages button:focus-visible,.chat-prompts button:focus-visible,.chat-form button:focus-visible{outline-color:var(--green2)}
 @media(max-width:680px){.partner-form input,.partner-form select,.partner-form textarea{font-size:16px}.chat-form input{font-size:16px}}
+
+/* Delivery request form */
+.booking-wrap{display:grid;grid-template-columns:.78fr 1.22fr;gap:34px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 12px 35px #123b2d0a}
+.booking-intro h3{font-size:1.65rem;line-height:1.1;letter-spacing:-.04em;margin:14px 0}
+.booking-intro p{font-size:.9rem;color:var(--muted)}
+.booking-tag{display:inline-flex;padding:7px 10px;border-radius:999px;background:#fff3b9;color:var(--green);font-size:.68rem;font-weight:900;letter-spacing:.08em}
+.booking-form{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.booking-form label{font-size:.77rem;font-weight:800;align-self:end}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;min-height:45px;padding:10px 12px;border:1px solid #d6ded4;border-radius:10px;background:white;color:var(--ink);grid-column:span 2;font:inherit}
+.booking-form textarea{resize:vertical}
+.booking-form button,.booking-form .form-help{grid-column:span 2}
+.booking-form .form-help{font-size:.72rem;color:var(--muted);margin:0}
+@media(max-width:680px){.booking-wrap{grid-template-columns:1fr;gap:22px;padding:21px}.booking-form input,.booking-form select,.booking-form textarea{font-size:16px}}
