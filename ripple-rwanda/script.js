@@ -27,13 +27,22 @@ partnerForm?.addEventListener("submit",event=>{
  "How I would like to work together: "+(details||"I would like to discuss this with the team.")
  ].join("\n");
  const whatsappUrl=WA+encodeURIComponent(message);
- const opened=window.open(whatsappUrl,"_blank","noopener,noreferrer");
- if(!opened){
-  document.getElementById("formHelp").textContent="Opening WhatsApp in this tab. Review your message and tap Send in WhatsApp.";
-  window.location.assign(whatsappUrl);
-  return;
- }
- document.getElementById("formHelp").textContent="WhatsApp opened with your details. Please review the message and tap Send to contact Ripple Rwanda.";
+ const link=document.createElement("a");
+ link.href=whatsappUrl;
+ link.target="_blank";
+ link.rel="noopener noreferrer";
+ link.hidden=true;
+ document.body.appendChild(link);
+ link.click();
+ link.remove();
+ const help=document.getElementById("formHelp");
+ help.textContent="WhatsApp should open with your details. Review the message and tap Send. If it does not open, use this link: ";
+ const fallback=document.createElement("a");
+ fallback.href=whatsappUrl;
+ fallback.target="_blank";
+ fallback.rel="noopener noreferrer";
+ fallback.textContent="Open your WhatsApp message";
+ help.appendChild(fallback);
 });
 /* Ripple AI is a multilingual, rule-based FAQ preview. It is not a connected generative AI service. */
 (()=>{
@@ -48,7 +57,7 @@ partnerForm?.addEventListener("submit",event=>{
  function add(text,who){const el=document.createElement("div");el.className="chat-message "+who;el.textContent=text;log.appendChild(el);log.scrollTop=log.scrollHeight;}
  function answer(key,label){if(label)add(label,"user");add(copy[lang][key]||copy[lang].unknown,"bot");}
  function renderPrompts(){prompts.replaceChildren();const keys=["work","price","live","partner","contact"];copy[lang].prompts.forEach((label,i)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.addEventListener("click",()=>answer(keys[i],label));prompts.appendChild(b);});}
- function setLang(next){lang=next;document.documentElement.lang=next;document.querySelectorAll("[data-chat-lang]").forEach(b=>{const active=b.dataset.chatLang===lang;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});subtitle.textContent=copy[lang].subtitle;input.placeholder=copy[lang].placeholder;form.querySelector("button").textContent=copy[lang].send;note.textContent=copy[lang].note;log.replaceChildren();add(copy[lang].welcome,"bot");renderPrompts();}
+ function setLang(next){lang=next;document.querySelectorAll("[data-chat-lang]").forEach(b=>{const active=b.dataset.chatLang===lang;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});panel.lang=lang;subtitle.textContent=copy[lang].subtitle;input.placeholder=copy[lang].placeholder;form.querySelector("button").textContent=copy[lang].send;note.textContent=copy[lang].note;log.replaceChildren();add(copy[lang].welcome,"bot");renderPrompts();}
  function detect(q){const s=q.toLowerCase();if(/price|cost|tarif|prix|igiciro|amafaranga|km/.test(s))return"price";if(/live|operat|book|booking|started|start|yatangiye|akazi|fonctionne|actif|livraison/.test(s))return"live";if(/safe|damage|seal|security|umutekano|yangirit|kashe|assurance|sécur|endommag/.test(s))return"safety";if(/partner|cooperat|market|invest|fund|ngo|fatanya|ubufatanye|partenaire/.test(s))return"partner";if(/contact|whatsapp|email|instagram|vugisha|wandikira|joindre/.test(s))return"contact";if(/how|work|process|ikora|uko|fonction|comment/.test(s))return"work";return"unknown";}
  form.addEventListener("submit",e=>{e.preventDefault();const q=input.value.trim();if(!q)return;answer(detect(q),q);input.value="";});
  document.querySelectorAll("[data-chat-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.chatLang)));
