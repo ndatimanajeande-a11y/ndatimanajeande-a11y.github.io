@@ -81,3 +81,36 @@ html[data-theme="dark"] .site-chat-panel .chat-head{border-color:var(--line)}
 .pilot-card .vision-line{display:block;padding:18px 0;border-bottom:1px solid #ffffff25}
 .pilot-card .vision-line strong{display:block;font-size:1.12rem;letter-spacing:-.025em;color:var(--yellow)}
 .pilot-card .vision-line span{display:block;margin-top:5px;font-size:.8rem;color:#e2ece4}
+
+
+/* Official Ripple Rwanda identity: orange, warm cream, black and white. */
+:root{--green:#f13a00;--green2:#c92f00;--yellow:#f7f1e4;--cream:#f7f1e4;--paper:#fffaf0;--ink:#111111;--muted:#68645b;--line:#e7dfd1;--white:#ffffff}
+.announcement{background:#f13a00;color:#fff}
+.live-dot,.kicker span:first-child{background:#fff}
+.header{background:#f7f1e4ed}
+.brand{color:#111}
+.brand small{color:#f13a00}
+.brand-logo{width:46px;height:46px;border-radius:50%;background:#f13a00;padding:4px}
+.btn,.lang.active,.chat-input-row button,.site-chat-launcher{background:#f13a00;color:#fff}
+.btn-yellow{background:#f13a00;color:#fff}
+.btn-ghost{border-color:#f13a00;color:#111}
+.btn:hover,.chat-input-row button:hover{background:#c92f00}
+.kicker,.eyebrow,.step-no,.trust-grid article>span{color:#f13a00}
+.hero-art,.pilot-card,.partner-callout,.final-cta{background:#f13a00}
+.art-pill{background:#fff;color:#f13a00}
+.point-icon{background:#f7f1e4;color:#f13a00}
+.floating-note{border-color:#f13a00}
+.site-chat-launcher>span:first-child{background:#fff;color:#f13a00}
+.partner-callout{color:#fff}
+.partner-callout p{color:#fff0e8}
+.chat-bot-icon{background:#f13a00;color:#fff}
+.chat-suggestions button{color:#c92f00}
+html[data-theme="dark"]{--green:#f13a00;--green2:#ff5a27;--yellow:#f7f1e4}
+html[data-theme="dark"] .announcement{background:#c92f00}
+html[data-theme="dark"] .header{background:#171411ed}
+html[data-theme="dark"] .brand{color:#fff}
+html[data-theme="dark"] .brand small{color:#ff9a78}
+html[data-theme="dark"] .brand-logo{background:#f13a00}
+html[data-theme="dark"] .hero-art,html[data-theme="dark"] .pilot-card,html[data-theme="dark"] .partner-callout,html[data-theme="dark"] .final-cta{background:#c92f00}
+html[data-theme="dark"] .btn-ghost{color:#fff;border-color:#ff8b68}
+@media(max-width:650px){.brand-logo{width:40px;height:40px}}
