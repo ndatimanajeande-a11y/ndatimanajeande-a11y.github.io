@@ -36,9 +36,9 @@ When I returned to GS Saint Pierre Nkombo for Senior Six, I sought additional gu
 
 ## Turning classroom knowledge into community practice
 
-During our weekly Science Hour, I led classmates in exploring applications of esterification and saponification. We used vegetable oils, esters and formulas from library resources to experiment with making liquid soap and hand sanitiser for neighbouring families on Nkombo Island.
+During Science Hour, I led a group of 21 students in a soap-making activity during the COVID period. Our first bar was hard as stone and did not produce foam. We had to look again at how we had mixed the materials and how we were stirring. We realised that careless mixing and changing the stirring direction had affected our work.
 
-Our first attempts were not perfect. The hard soap we produced was weak after three days. Instead of giving up, we reviewed the cold-process method, temperature control and reactant ratios. We adjusted our approach and refined the process.
+We tried again, stirring steadily in one direction for nearly an hour, and then left the soap to cure. When we tested it on Saturday, it produced foam. We used it to wash our classroom, and we shared soap bars with members of Byeru Presbyterian Church. In total, we shared with 199 church members. The experience showed me that a practical science activity can involve leadership, patience, teamwork and learning from an unsuccessful first attempt.
 
 That experience helped me understand that science is not only about obtaining the right answer in an examination. It is also about observing results, identifying problems, testing explanations and improving a process. Even a small experiment can teach patience, responsibility and the value of careful measurement.
 
