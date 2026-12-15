@@ -75,3 +75,9 @@ html[data-theme="dark"] .language-switch{border-color:#45584a}
 html[data-theme="dark"] .site-chat-panel{background:var(--cream);border-color:var(--line);color:var(--ink)}
 html[data-theme="dark"] .site-chat-panel .chat-head{border-color:var(--line)}
 @media(max-width:650px){.site-chat-launcher{right:14px;bottom:14px;padding:11px 15px}.site-chat-panel{right:14px;bottom:72px}}
+
+
+/* Future vision card typography */
+.pilot-card .vision-line{display:block;padding:18px 0;border-bottom:1px solid #ffffff25}
+.pilot-card .vision-line strong{display:block;font-size:1.12rem;letter-spacing:-.025em;color:var(--yellow)}
+.pilot-card .vision-line span{display:block;margin-top:5px;font-size:.8rem;color:#e2ece4}
