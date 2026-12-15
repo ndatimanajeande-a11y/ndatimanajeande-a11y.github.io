@@ -4,7 +4,15 @@ My interest in science began with curiosity about how ordinary things work. As a
 
 As I moved through secondary school, science became more demanding. Chemistry was not always easy. Some topics required patience and a different way of thinking. During Senior Four, a classmate, Krispin, helped me work through organic chemistry by reasoning about the concepts instead of only trying to memorise answers. That experience changed how I approached difficult subjects: asking for help and understanding the process were signs of learning, not weakness.
 
-Practical activities made science more tangible. During Science Hour, I explored applications of esterification and saponification with classmates. Our early attempts at making soap did not work as expected. We had to review what we were doing and think about how to improve the process. I learned that an unsuccessful experiment is not automatically wasted effort. It can reveal what we have not understood yet.
+## Science Hour: learning through a failed batch
+
+During the COVID period, I led 21 students in a Science Hour soap-making activity. We wanted to put practical science into action, but our first bar did not turn out as we hoped. It became hard as stone and did not produce foam.
+
+We had to examine our process rather than pretend the first attempt had succeeded. We identified careless mixing and the direction of stirring as problems. On the next attempt, we stirred steadily in one direction for nearly an hour and left the soap to cure.
+
+We tested it on Saturday. This time, the soap produced foam. We used it to wash our classroom, then shared bars with 199 members of Byeru Presbyterian Church. The materials we had were not enough to meet every later request from people in the villages, so the activity did not become a continuing supply. Still, the response helped me see that a small school project could connect learning with a practical need.
+
+I remember this activity not because everything worked the first time, but because we had to observe, identify what had gone wrong, change our method and test again. Leading the group also taught me that practical work depends on more than a formula. It requires people to cooperate, take responsibility and keep careful attention on the process.
 
 I also had opportunities to explore making and engineering beyond chemistry lessons. Maker-space activities and Techrise STEM training at the American Center in Kigali exposed me to hands-on projects such as an FM radio, a model engine and a team traffic-light project. Each activity showed a different connection between scientific principles, design and the patience required to build something that works.
 
