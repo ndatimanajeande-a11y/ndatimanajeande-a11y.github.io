@@ -357,3 +357,12 @@ html[data-theme="dark"] .chat-date,html[data-theme="dark"] .preview-label{color:
  html{scroll-behavior:auto}
  *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+
+/* Real reference photography for delivery network and rider cooperative cards only. */
+.sector-visual.photo-visual{position:relative;overflow:hidden;min-height:230px;border-radius:16px;background:#241b16}
+.sector-visual.photo-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.sector-visual.photo-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#100b0870 0%,transparent 38%,#100b08b8 100%);pointer-events:none}
+.sector-visual.photo-visual .visual-tag{position:absolute;z-index:1;top:16px;left:16px;background:#f13a00;color:#fff;padding:7px 10px;border-radius:30px;font-size:.62rem;font-weight:900;letter-spacing:.07em}
+.sector-visual.photo-visual strong{position:absolute;z-index:1;left:18px;bottom:17px;color:#fff;font-size:1.08rem;text-shadow:0 2px 8px #0008}
+@media(max-width:650px){.sector-visual.photo-visual{min-height:215px}}
