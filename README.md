@@ -2,6 +2,20 @@
 
 **Building knowledge. Creating practical solutions. Serving people.**
 
+> **My long-term technology vision: EJORIQ | Intelligence for Tomorrow.** EJORIQ is the emerging parent identity connecting my early-stage initiatives across logistics, education, agriculture, water and digital peace education. It is a strategic direction, not yet a registered company or a single operating platform. Existing project names and prototype links are retained while the products are validated.
+
+| EJORIQ direction | Existing initiative | Purpose |
+| --- | --- | --- |
+| **EJORIQ Move** | Ripple Rwanda | Explore clearer local delivery and logistics connections. |
+| **EJORIQ Learn** | GlobalPath | Help students discover global education and work opportunities. |
+| **EJORIQ Grow** | AgriTrust | Explore better produce handling and market connections for farmers. |
+| **EJORIQ Remember** | Echoes of Peace | Support digital remembrance, historical learning and peace education. |
+| **EJORIQ Water** | Affordable water filtration research | Explore accessible water-quality solutions and responsible validation. |
+| **EJORIQ Foresight** | Future research direction | Explore predictive intelligence for better decisions. This is not yet a product. |
+
+[Explore the EJORIQ vision](https://ndatimanajeande-a11y.github.io/ejoriq/) · [View all project case studies](https://ndatimanajeande-a11y.github.io/projects.html)
+
+
 I am a Rwandan learner and emerging project builder from Nkombo Island. My interests connect science, chemistry, technology, entrepreneurship, education and community service. I enjoy starting with a real problem, learning what is needed, building a practical first version and improving it through feedback.
 
 I am currently on a gap year and preparing for my next educational opportunity. I previously studied online at the University of the People for one term, then paused when the cost became unsustainable. I am not currently enrolled at a university.
