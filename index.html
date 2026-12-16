@@ -176,4 +176,4 @@ function loadGoogleTranslate(){
   document.head.appendChild(script);
  }
 }
-</script></body></html>
+</script><script>fetch("images/ndatimana-profile.jpg.b64").then(r=>r.text()).then(s=>{const img=document.querySelector(".profile-photo");if(img)img.src="data:image/jpeg;base64,"+s.trim();}).catch(()=>{});</script></body></html>
