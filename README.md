@@ -89,6 +89,11 @@ I aim to describe participation, team contributions, prototypes and measured out
 
 ## Writing
 
+### My Roots, My World, My Future
+
+A personal reflection inspired by a visit to Nyabihu, celebrating Rwandan heritage, pride in my community, global education and a long-term commitment to contribute to Rwanda. [Read the reflection](https://ndatimanajeande-a11y.github.io/blog.html#roots-world-future).
+
+
 - [Clean Water, Limited Resources: A Rwandan Student’s Journey Toward Affordable Water Solutions](https://ndatimanajeande-a11y.github.io/blog.html#clean-water-rwanda)
 - [The Future of Leadership in an AI-Driven Africa](https://ndatimanajeande-a11y.github.io/blog.html#ai-leadership)
 - [Building Technology Around Real Problems](https://ndatimanajeande-a11y.github.io/blog.html#real-problems)
