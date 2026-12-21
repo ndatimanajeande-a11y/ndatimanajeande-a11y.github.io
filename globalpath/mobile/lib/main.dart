@@ -718,30 +718,40 @@ class _SimplePage extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.child,
+    this.action,
   });
 
   final String title;
   final String subtitle;
   final Widget child;
+  final Widget? action;
 
   @override
   Widget build(BuildContext context) {
     return CustomScrollView(
       slivers: [
         SliverPadding(
-          padding: const EdgeInsets.fromLTRB(20, 28, 20, 16),
+          padding: const EdgeInsets.fromLTRB(20, 28, 12, 16),
           sliver: SliverToBoxAdapter(
-            child: Column(
+            child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  title,
-                  style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                        fontWeight: FontWeight.w800,
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                              fontWeight: FontWeight.w800,
+                            ),
                       ),
+                      const SizedBox(height: 8),
+                      Text(subtitle, style: const TextStyle(color: Colors.black54, height: 1.4)),
+                    ],
+                  ),
                 ),
-                const SizedBox(height: 8),
-                Text(subtitle, style: const TextStyle(color: Colors.black54, height: 1.4)),
+                if (action != null) action!,
               ],
             ),
           ),
