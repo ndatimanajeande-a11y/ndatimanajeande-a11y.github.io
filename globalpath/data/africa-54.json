@@ -1,0 +1,2372 @@
+{
+  "datasetName": "GlobalPath Africa 54 Country Intelligence Directory",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-21",
+  "coverageDefinition": "54 African states that are members of the United Nations. The African Union has 55 members; the Sahrawi Arab Democratic Republic is an AU member and is documented separately rather than silently included in this 54-state UN list.",
+  "coverageStatus": "country framework and national government portal starting points; sector-level official sources and opportunity records are not yet verified for every country",
+  "verificationPolicy": {
+    "statuses": [
+      "government_portal_directory",
+      "official_sector_source_verified",
+      "opportunity_verified",
+      "needs_review",
+      "not_found"
+    ],
+    "requiredFieldsForOpportunity": [
+      "title",
+      "provider",
+      "officialSourceUrl",
+      "applicationUrl",
+      "eligibleCitizenships",
+      "eligibleResidenceCountries",
+      "educationOrExperienceRequirements",
+      "fundingAndCosts",
+      "deadline",
+      "deadlineTimezone",
+      "lastVerified",
+      "verificationStatus"
+    ],
+    "rules": [
+      "Do not label an opportunity open unless its official provider page confirms the current call and deadline.",
+      "Keep citizenship, legal residence and current physical location separate.",
+      "Visa, work-rights and regulated-profession guidance must link to the competent authority and include a last-checked date.",
+      "A national government homepage is a discovery source, not proof of a particular visa, scholarship, job or university rule.",
+      "Use needs_review or not_found rather than inventing a URL."
+    ]
+  },
+  "regionalAndInternationalSources": {
+    "africanUnion": "https://au.int/en/member_states",
+    "unitedNationsAfricanGroup": "https://ask.un.org/faq/22882",
+    "unEgovernmentCountryPortals": "https://ekap.desa.un.org/Resources",
+    "unescoEducation": "https://www.unesco.org/en/education",
+    "worldBankCountryData": "https://data.worldbank.org/country",
+    "worldBankIndicatorsApiDocs": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api",
+    "internationalLabourOrganization": "https://www.ilo.org/",
+    "internationalOrganizationForMigration": "https://www.iom.int/",
+    "unhcr": "https://www.unhcr.org/"
+  },
+  "countries": [
+    {
+      "iso3": "DZA",
+      "name": "Algeria",
+      "region": "North Africa",
+      "governmentPortal": "https://www.el-mouradia.dz",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "AGO",
+      "name": "Angola",
+      "region": "Southern Africa",
+      "governmentPortal": "https://governo.gov.ao",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "BEN",
+      "name": "Benin",
+      "region": "West Africa",
+      "governmentPortal": "https://www.gouv.bj",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "BWA",
+      "name": "Botswana",
+      "region": "Southern Africa",
+      "governmentPortal": "https://www.gov.bw",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "BFA",
+      "name": "Burkina Faso",
+      "region": "West Africa",
+      "governmentPortal": "https://www.presidencedufaso.bf",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "BDI",
+      "name": "Burundi",
+      "region": "East Africa",
+      "governmentPortal": "https://presidence.gov.bi",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "CPV",
+      "name": "Cabo Verde",
+      "region": "West Africa",
+      "governmentPortal": "https://www.governo.cv",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "CMR",
+      "name": "Cameroon",
+      "region": "Central Africa",
+      "governmentPortal": "https://www.prc.cm",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "CAF",
+      "name": "Central African Republic",
+      "region": "Central Africa",
+      "governmentPortal": "https://www.gouv.cf",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "TCD",
+      "name": "Chad",
+      "region": "Central Africa",
+      "governmentPortal": "https://www.presidence-tchad.org",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "COM",
+      "name": "Comoros",
+      "region": "East Africa",
+      "governmentPortal": "https://beit-salam.km",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "COG",
+      "name": "Republic of the Congo",
+      "region": "Central Africa",
+      "governmentPortal": "https://gouvernement.cg",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "CIV",
+      "name": "Côte d’Ivoire",
+      "region": "West Africa",
+      "governmentPortal": "https://www.presidence.ci",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "COD",
+      "name": "Democratic Republic of the Congo",
+      "region": "Central Africa",
+      "governmentPortal": "https://presidence.cd",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "DJI",
+      "name": "Djibouti",
+      "region": "East Africa",
+      "governmentPortal": "https://www.presidence.dj",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "EGY",
+      "name": "Egypt",
+      "region": "North Africa",
+      "governmentPortal": "https://www.presidency.eg",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "GNQ",
+      "name": "Equatorial Guinea",
+      "region": "Central Africa",
+      "governmentPortal": "https://www.guineaecuatorialpress.com",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "ERI",
+      "name": "Eritrea",
+      "region": "East Africa",
+      "governmentPortal": "http://www.shabait.com",
+      "governmentPortalEvidence": "COMESA country profile identifies Ministry of Information site",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "SWZ",
+      "name": "Eswatini",
+      "region": "Southern Africa",
+      "governmentPortal": "https://www.gov.sz",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "ETH",
+      "name": "Ethiopia",
+      "region": "East Africa",
+      "governmentPortal": "https://www.pmo.gov.et",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "GAB",
+      "name": "Gabon",
+      "region": "Central Africa",
+      "governmentPortal": "https://gouvernement.ga",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "GMB",
+      "name": "The Gambia",
+      "region": "West Africa",
+      "governmentPortal": "https://gambia.gov.gm",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "GHA",
+      "name": "Ghana",
+      "region": "West Africa",
+      "governmentPortal": "https://presidency.gov.gh",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "GIN",
+      "name": "Guinea",
+      "region": "West Africa",
+      "governmentPortal": "https://presidence.gov.gn",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "GNB",
+      "name": "Guinea-Bissau",
+      "region": "West Africa",
+      "governmentPortal": "https://bissaugov.com/",
+      "governmentPortalEvidence": "Official Government of Guinea-Bissau portal",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "KEN",
+      "name": "Kenya",
+      "region": "East Africa",
+      "governmentPortal": "https://www.president.go.ke",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "LSO",
+      "name": "Lesotho",
+      "region": "Southern Africa",
+      "governmentPortal": "https://www.gov.ls",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "LBR",
+      "name": "Liberia",
+      "region": "West Africa",
+      "governmentPortal": "https://www.emansion.gov.lr",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "LBY",
+      "name": "Libya",
+      "region": "North Africa",
+      "governmentPortal": "https://gnu.gov.ly",
+      "governmentPortalEvidence": "Official Government of National Unity; linked by official Libyan ministry portal",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "MDG",
+      "name": "Madagascar",
+      "region": "East Africa",
+      "governmentPortal": "https://www.presidence.gov.mg",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "MWI",
+      "name": "Malawi",
+      "region": "Southern Africa",
+      "governmentPortal": "https://malawi.gov.mw",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "MLI",
+      "name": "Mali",
+      "region": "West Africa",
+      "governmentPortal": "https://primature.ml",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "MRT",
+      "name": "Mauritania",
+      "region": "North Africa",
+      "governmentPortal": "https://www.presidence.mr",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "MUS",
+      "name": "Mauritius",
+      "region": "East Africa",
+      "governmentPortal": "https://govmu.org",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "MAR",
+      "name": "Morocco",
+      "region": "North Africa",
+      "governmentPortal": "https://www.maroc.ma",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "MOZ",
+      "name": "Mozambique",
+      "region": "Southern Africa",
+      "governmentPortal": "https://portaldogoverno.gov.mz",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "NAM",
+      "name": "Namibia",
+      "region": "Southern Africa",
+      "governmentPortal": "https://www.gov.na",
+      "governmentPortalEvidence": "Yale Library / SADC official links",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "NER",
+      "name": "Niger",
+      "region": "West Africa",
+      "governmentPortal": "https://www.gouv.ne",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "NGA",
+      "name": "Nigeria",
+      "region": "West Africa",
+      "governmentPortal": "https://statehouse.gov.ng",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "RWA",
+      "name": "Rwanda",
+      "region": "East Africa",
+      "governmentPortal": "https://www.gov.rw",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "STP",
+      "name": "São Tomé and Príncipe",
+      "region": "Central Africa",
+      "governmentPortal": "https://gov.st/",
+      "governmentPortalEvidence": "Official national citizen portal",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "SEN",
+      "name": "Senegal",
+      "region": "West Africa",
+      "governmentPortal": "https://primature.sn",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "SYC",
+      "name": "Seychelles",
+      "region": "East Africa",
+      "governmentPortal": "https://www.egov.sc",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "SLE",
+      "name": "Sierra Leone",
+      "region": "West Africa",
+      "governmentPortal": "https://statehouse.gov.sl",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "SOM",
+      "name": "Somalia",
+      "region": "East Africa",
+      "governmentPortal": "https://www.somalia.gov.so",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "region": "Southern Africa",
+      "governmentPortal": "https://www.gov.za",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "SSD",
+      "name": "South Sudan",
+      "region": "East Africa",
+      "governmentPortal": "https://op.gov.ss",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "SDN",
+      "name": "Sudan",
+      "region": "East Africa",
+      "governmentPortal": "https://sudan.gov.sd",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "TZA",
+      "name": "Tanzania",
+      "region": "East Africa",
+      "governmentPortal": "https://www.foreign.go.tz",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "TGO",
+      "name": "Togo",
+      "region": "West Africa",
+      "governmentPortal": "https://togo.gouv.tg",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "TUN",
+      "name": "Tunisia",
+      "region": "North Africa",
+      "governmentPortal": "https://pm.gov.tn",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "UGA",
+      "name": "Uganda",
+      "region": "East Africa",
+      "governmentPortal": "https://statehouse.go.ug",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "ZMB",
+      "name": "Zambia",
+      "region": "Southern Africa",
+      "governmentPortal": "https://zamportal.gov.zm",
+      "governmentPortalEvidence": "Yale University Library directory",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    },
+    {
+      "iso3": "ZWE",
+      "name": "Zimbabwe",
+      "region": "Southern Africa",
+      "governmentPortal": "https://www.zim.gov.zw",
+      "governmentPortalEvidence": "Official Government of Zimbabwe portal",
+      "sourceStatus": "government_portal_directory",
+      "education": {
+        "authorityUrl": null,
+        "universitiesUrl": null,
+        "accreditationUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "funding": {
+        "scholarshipsUrl": null,
+        "studentFinanceUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "work": {
+        "labourAuthorityUrl": null,
+        "publicJobsUrl": null,
+        "workPermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "mobility": {
+        "immigrationAuthorityUrl": null,
+        "visaUrl": null,
+        "residencePermitUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "enterprise": {
+        "businessRegistrationUrl": null,
+        "investmentAuthorityUrl": null,
+        "grantsUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "living": {
+        "statisticsUrl": null,
+        "healthAuthorityUrl": null,
+        "status": "needs_country_level_research"
+      },
+      "lastReviewed": "2026-12-21"
+    }
+  ]
+}
