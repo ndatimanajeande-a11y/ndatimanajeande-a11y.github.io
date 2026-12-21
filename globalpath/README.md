@@ -75,3 +75,13 @@ The planner accepts open-text origin, destination and citizenship countries, plu
 The web planner includes research shortcuts to help users locate official destination-country sources. Those links are search starting points, not verified listings. The planner does not yet query a live global opportunity database, calculate legal eligibility, or provide legal advice. The Android planner currently creates an on-device checklist and is also a prototype.
 
 The worldwide product scope is not restricted to a predefined set of destination countries. Actual country information and opportunities must be added progressively with official sources, source URLs, verification status and last-checked dates. Citizenship, legal residence and current location must remain distinct data points.
+
+
+## Africa 54 country pathway explorer
+
+- Africa directory: https://ndatimanajeande-a11y.github.io/globalpath/africa-54.html
+- Includes all 54 UN member states in Africa as selectable origin, destination and citizenship countries.
+- Supports country-to-country planning across study, scholarships, work, internships, research, skills, leadership and entrepreneurship.
+- Provides a shared research framework for education, funding, immigration, labour, enterprise and living information.
+
+**Coverage status:** the 54-country selector and pathway-research prototype are implemented. This is not yet 54 fully researched country guides or a live verified opportunities database. Country-specific providers, rules, costs, calls and deadlines must be researched and verified progressively from official sources.
