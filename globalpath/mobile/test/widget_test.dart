@@ -5,9 +5,9 @@ void main() {
   testWidgets('GlobalPath opens Discover and navigates between sections', (tester) async {
     await tester.pumpWidget(const GlobalPathApp());
 
-    expect(find.text('Your next possibility starts here.'), findsOneWidget);
+    expect(find.text('Find your next\npossibility.'), findsOneWidget);
     expect(find.text('Explore opportunities'), findsOneWidget);
-    expect(find.textContaining('Prototype preview:'), findsOneWidget);
+    expect(find.textContaining('Preview mode:'), findsOneWidget);
 
     await tester.tap(find.text('Saved').last);
     await tester.pumpAndSettle();
