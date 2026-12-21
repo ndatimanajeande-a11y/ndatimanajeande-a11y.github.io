@@ -6,7 +6,6 @@
 build/
 .flutter-plugins
 .flutter-plugins-dependencies
-.metadata
 
 # IDE files
 .idea/
@@ -18,5 +17,3 @@ android/local.properties
 android/key.properties
 android/app/*.jks
 android/app/*.keystore
-
-# Generated platform files may be committed selectively after setup.
