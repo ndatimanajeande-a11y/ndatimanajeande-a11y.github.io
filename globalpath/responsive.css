@@ -1,0 +1,30 @@
+/* GlobalPath responsive layer for phone, tablet and desktop */
+html{overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:5rem}
+body{min-width:320px;overflow-wrap:anywhere}
+img,svg,video,iframe{max-width:100%;height:auto}
+input,select,textarea,button{max-width:100%;font:inherit}
+a,button,[role=button]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #e3a72f;outline-offset:3px}
+table{max-width:100%}
+pre,code{overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:760px){
+ .wrap,.container{width:calc(100% - 28px);max-width:100%}
+ .table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .table-wrap table{min-width:620px}
+ input,select,textarea{min-width:0}
+ .btn,button{min-height:42px}
+}
+@media(max-width:520px){
+ .wrap,.container{width:calc(100% - 28px)}
+ .grid,.cards,.feature-grid,.how-grid,.match-grid,.match-results{grid-template-columns:minmax(0,1fr)}
+ h1{font-size:clamp(1.9rem,9vw,2.8rem);line-height:1.12}
+ h2{font-size:clamp(1.45rem,6vw,2rem)}
+ .hero{padding-top:38px;padding-bottom:38px}
+ .card,.feature,.panel{min-width:0}
+ .modal,.cookie-settings-card{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);overflow:auto}
+ .cookie-banner{max-height:calc(100dvh - 20px);overflow:auto}
+ .btn,button{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
