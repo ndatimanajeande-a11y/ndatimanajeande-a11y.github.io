@@ -136,6 +136,7 @@ class _GlobalPathHomeState extends State<GlobalPathHome> {
         profile: _profile,
         onSave: (values) => setState(() => _profile.addAll(values)),
       ),
+      const GlobalPathwayPage(),
     ];
 
     return Scaffold(
@@ -165,6 +166,11 @@ class _GlobalPathHomeState extends State<GlobalPathHome> {
             icon: Icon(Icons.person_outline),
             selectedIcon: Icon(Icons.person),
             label: 'Profile',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.route_outlined),
+            selectedIcon: Icon(Icons.route),
+            label: 'Pathway',
           ),
         ],
       ),
@@ -804,6 +810,170 @@ class _EmptyState extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+
+class GlobalPathwayPage extends StatefulWidget {
+  const GlobalPathwayPage({super.key});
+
+  @override
+  State<GlobalPathwayPage> createState() => _GlobalPathwayPageState();
+}
+
+class _GlobalPathwayPageState extends State<GlobalPathwayPage> {
+  final _origin = TextEditingController();
+  final _destination = TextEditingController();
+  final _citizenship = TextEditingController();
+  String _category = 'Study';
+  String _stage = 'Secondary school graduate';
+  String _funding = 'Full funding needed';
+  bool _built = false;
+
+  @override
+  void dispose() {
+    _origin.dispose();
+    _destination.dispose();
+    _citizenship.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final isStudy = _category == 'Study' || _category == 'Scholarships' || _category == 'Research';
+    final tasks = isStudy
+        ? const [
+            'Find recognised universities and programmes in your destination.',
+            'Check entry qualifications, teaching language and application deadlines.',
+            'Compare government, university and foundation scholarships. Confirm exactly what each award covers.',
+            'Check the correct student visa, financial evidence, insurance and accommodation requirements.',
+            'Verify student work-hour limits and post-study options under current official rules.',
+          ]
+        : _category == 'Work' || _category == 'Internships'
+            ? const [
+                'Find employers and opportunities that accept applicants from abroad.',
+                'Check occupation, language, qualification and experience requirements.',
+                'Confirm the correct work permit and whether employer sponsorship is required.',
+                'Compare salary after tax, housing, insurance, relocation costs and worker protections.',
+                'Check permit duration, renewal conditions and whether changing employers is allowed.',
+              ]
+            : const [
+                'Find official programme providers and current calls in your destination.',
+                'Check citizenship, residence, age, education and experience restrictions.',
+                'Confirm stipend, grant, travel, accommodation and participation costs.',
+                'Check visa or activity authorisation requirements before travelling.',
+                'Prepare your CV, statement, references and a deadline checklist.',
+              ];
+
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(20, 24, 20, 28),
+      children: [
+        const Text('GLOBAL EXPLORER',
+            style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: 1.4, color: Color(0xFF1769AA))),
+        const SizedBox(height: 8),
+        Text('Build your pathway across borders',
+            style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800)),
+        const SizedBox(height: 8),
+        const Text(
+          'Choose any starting country and any destination. GlobalPath helps you map the questions and steps to investigate.',
+          style: TextStyle(color: Colors.black54, height: 1.45),
+        ),
+        const SizedBox(height: 20),
+        _pathField('Where are you living now?', _origin, 'e.g. Rwanda'),
+        const SizedBox(height: 12),
+        _pathField('Where do you want to go?', _destination, 'e.g. Burundi, Italy, Japan or worldwide'),
+        const SizedBox(height: 12),
+        _pathField('Citizenship / passport country', _citizenship, 'e.g. Rwanda'),
+        const SizedBox(height: 12),
+        DropdownButtonFormField<String>(
+          value: _category,
+          decoration: const InputDecoration(labelText: 'What do you want to do?', border: OutlineInputBorder()),
+          items: const ['Study', 'Scholarships', 'Work', 'Internships', 'Research', 'Skills', 'Leadership', 'Entrepreneurship']
+              .map((value) => DropdownMenuItem(value: value, child: Text(value))).toList(),
+          onChanged: (value) => setState(() { _category = value ?? 'Study'; _built = false; }),
+        ),
+        const SizedBox(height: 12),
+        DropdownButtonFormField<String>(
+          value: _stage,
+          decoration: const InputDecoration(labelText: 'Your current stage', border: OutlineInputBorder()),
+          items: const ['Secondary school graduate', 'Undergraduate student', 'Graduate / bachelor degree holder', 'Master degree holder', 'PhD / researcher', 'Early-career professional', 'Experienced professional', 'Entrepreneur']
+              .map((value) => DropdownMenuItem(value: value, child: Text(value))).toList(),
+          onChanged: (value) => setState(() { _stage = value ?? _stage; _built = false; }),
+        ),
+        const SizedBox(height: 12),
+        DropdownButtonFormField<String>(
+          value: _funding,
+          decoration: const InputDecoration(labelText: 'Funding situation', border: OutlineInputBorder()),
+          items: const ['Full funding needed', 'Partial funding needed', 'Can self-fund some costs', 'Employer-sponsored / funded', 'Exploring options']
+              .map((value) => DropdownMenuItem(value: value, child: Text(value))).toList(),
+          onChanged: (value) => setState(() { _funding = value ?? _funding; _built = false; }),
+        ),
+        const SizedBox(height: 16),
+        FilledButton.icon(
+          onPressed: () {
+            if (_origin.text.trim().isEmpty || _destination.text.trim().isEmpty) {
+              ScaffoldMessenger.of(context).showSnackBar(
+                const SnackBar(content: Text('Enter your current country and destination first.')),
+              );
+              return;
+            }
+            setState(() => _built = true);
+          },
+          icon: const Icon(Icons.route),
+          label: const Text('Build my pathway'),
+        ),
+        if (_built) ...[
+          const SizedBox(height: 20),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text('${_origin.text.trim()} → ${_destination.text.trim()}',
+                    style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 19, color: Color(0xFF173B67))),
+                const SizedBox(height: 6),
+                Text('$_category · $_stage · $_funding', style: const TextStyle(color: Colors.black54)),
+                const Divider(height: 24),
+                const Text('Your pathway checklist', style: TextStyle(fontWeight: FontWeight.w800)),
+                const SizedBox(height: 10),
+                for (var i = 0; i < tasks.length; i++)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 12),
+                    child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      CircleAvatar(radius: 13, child: Text('${i + 1}', style: const TextStyle(fontSize: 12))),
+                      const SizedBox(width: 10),
+                      Expanded(child: Text(tasks[i], style: const TextStyle(height: 1.4))),
+                    ]),
+                  ),
+              ]),
+            ),
+          ),
+          const SizedBox(height: 12),
+          const Card(
+            child: Padding(
+              padding: EdgeInsets.all(15),
+              child: Text(
+                'Important: this is a planning prototype, not a live opportunity search or legal assessment. Check official government and provider sources. Visa and work rules can depend on citizenship, legal residence and destination.',
+                style: TextStyle(fontSize: 12, color: Colors.black54, height: 1.45),
+              ),
+            ),
+          ),
+        ],
+        const SizedBox(height: 14),
+        const Text(
+          'Worldwide by design. Verified country data and live opportunity feeds will be added progressively; this prototype does not claim complete global coverage of current openings.',
+          style: TextStyle(fontSize: 12, color: Colors.black54, height: 1.4),
+        ),
+      ],
+    );
+  }
+
+  Widget _pathField(String label, TextEditingController controller, String hint) {
+    return TextField(
+      controller: controller,
+      textCapitalization: TextCapitalization.words,
+      decoration: InputDecoration(labelText: label, hintText: hint, border: const OutlineInputBorder()),
+      onChanged: (_) { if (_built) setState(() => _built = false); },
     );
   }
 }
