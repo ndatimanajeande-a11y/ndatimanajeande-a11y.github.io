@@ -136,3 +136,82 @@ Add verified institution, employer and programme accounts, authorized applicatio
 **A person can be in one country, aim for another, and understand the real pathway between them.**
 
 Make international opportunities easier to discover, compare, prepare for and act on, while being honest about what is known, what is verified and what still needs confirmation.
+
+
+## Worldwide coverage: every country, every direction
+
+GlobalPath's product model is global from the beginning. Country is a searchable dimension, not a hard-coded destination list. Users must be able to choose any supported origin and any supported destination, including domestic opportunities, cross-border routes between less commonly covered countries, and "anywhere" discovery.
+
+The long-term coverage target is **all countries and territories**, with the exact list maintained as structured reference data and aligned to recognized international country/territory standards. Do not silently exclude smaller states, island countries, lower-income countries or destinations outside major migration corridors.
+
+### Global coverage does not mean pretending every record is already complete
+
+Launch the worldwide country selector and country-page framework globally, but show honest coverage states for each subject and country:
+- **Available and verified:** current records with official sources and review dates.
+- **Partially covered:** some useful information exists, but important categories or details are missing.
+- **Needs verification:** information has been collected but is not yet safe to present as confirmed.
+- **No data yet:** do not fabricate a guide or imply that no opportunities exist.
+
+A country may have strong education coverage but limited job or visa coverage. Track coverage separately for universities, programmes, scholarships, jobs, internships, research, skills, volunteering, entrepreneurship, visas/work authorization, and living information.
+
+### Global pathway engine
+
+Treat every pathway as a relationship between an origin context, destination, purpose and person:
+- Origin country (where the person is physically located)
+- Country of citizenship(s), when relevant
+- Country of legal residence, when relevant
+- Destination country or territory
+- Opportunity category and specific opportunity
+- Applicant profile and eligibility evidence
+- Applicable immigration/authorization route
+- Source records, requirements, dates and next actions
+
+Never assume that physical location, citizenship and legal residence are the same. Some opportunities are open worldwide; others depend on citizenship, residence, current enrolment, or the location from which the person applies. Explain which rule applies.
+
+### Country and source infrastructure
+
+Maintain a country/territory reference record for every supported destination. Each record should link to the relevant official national authorities and trusted source registries, including:
+- Higher education ministry, recognized-institution register and qualification-recognition authority.
+- Official scholarship and public funding agencies.
+- Immigration, embassy/consulate and work-authorization authorities.
+- Public employment services and official job portals.
+- Professional licensing and regulated-occupation authorities.
+- Official cost, health, housing and public-service information where available.
+
+Use international reference databases as discovery and cross-checking aids, not as a substitute for national authorities. For example, the IAU/UNESCO World Higher Education Database (WHED) provides higher-education system and institution information across countries and territories: https://whed.net/ . Confirm institutional recognition and programme accreditation with the competent national authority whenever possible. The ENIC-NARIC guidance explains why recognition must be checked against the relevant national quality-assurance system: https://www.enic-naric.net/page-recognised-heis .
+
+For visas, residence, work rights and regulated professions, the destination country's official authority is the controlling source. Regional groupings must never be treated as one immigration system where national rules differ.
+
+### Universal country-page template
+
+Every country page should use the same information architecture:
+1. Country overview, languages, currency and official source directory.
+2. Study: education system, institutions, courses, admissions, qualification recognition and application steps.
+3. Funding: scholarships, grants, tuition support, eligibility, benefits, deadlines and official application links.
+4. Work: jobs, internships, employer requirements, labour-market resources and work authorization.
+5. Research and innovation: research positions, labs, grants and entrepreneurship programmes.
+6. Skills and learning: courses, credentials, language learning and vocational pathways.
+7. Leadership and service: fellowships, volunteering, exchanges and civic opportunities.
+8. Immigration and mobility: entry visa, study/work permits, residence, dependants where relevant, renewals and post-study routes.
+9. Living and arrival: housing, healthcare, transport, estimated costs and settlement checklist.
+10. Application workspace: required documents, translations, attestations, deadlines, official forms and progress.
+11. Sources and freshness: source owner, last verified, next review, confidence and unresolved questions.
+
+### Global opportunity matching rules
+
+A match must explain:
+- Why the applicant appears eligible.
+- Which requirements are confirmed and which are unknown.
+- Which citizenship/residency/location rules apply.
+- What funding covers and what it does not cover.
+- Whether the opportunity is open, upcoming, closed or unconfirmed.
+- The official source and direct application route.
+- The last verification date and what the applicant should confirm.
+
+Do not hide a critical restriction behind an overall score. A user should be able to compare destinations and see the real trade-offs, including language, total cost, funding availability, work rights, recognition, deadlines and visa requirements.
+
+### Global rollout strategy
+
+Build the data model and user experience for all countries, then populate and verify information in waves. Prioritize coverage using user demand, source availability, safety and feasibility, while keeping every country searchable and clearly labelled. Expand by country and category rather than publishing thousands of unverified listings at once.
+
+The worldwide promise is universal; the depth of verified data must be transparent and improve continuously.
