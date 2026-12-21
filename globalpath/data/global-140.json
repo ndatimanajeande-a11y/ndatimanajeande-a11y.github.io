@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "updatedAt": "2026-12-21",
   "coverageDefinition": "140 country and territory entries outside Africa, organized by the UN DESA Country & City Portals directory's Asia, Europe, Americas and Oceania groupings. Includes the State of Palestine, listed without a national portal URL by the UN directory. It is not a strict list of UN Member States.",
-  "coverageStatus": "140 country and territory records across four regions; national portal links are included only where present in the reviewed UN DESA directory extract. Sector-level official sources and opportunities remain pending.",
+  "coverageStatus": "140 country and territory records across four regions; 130 national portal starting points. Official sector-source research has begun for the first Asia batch; entries without confirmed sector sources remain pending.",
   "sourceDirectory": {
     "name": "United Nations DESA – Country & City Portals",
     "url": "https://ekap.desa.un.org/Resources",
@@ -101,10 +101,10 @@
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
       "sourceStatus": "government_portal_directory",
       "education": {
-        "authorityUrl": null,
+        "authorityUrl": "https://escs.gov.am/",
         "universitiesUrl": null,
         "accreditationUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "funding": {
         "scholarshipsUrl": null,
@@ -112,16 +112,16 @@
         "status": "needs_country_level_research"
       },
       "work": {
-        "labourAuthorityUrl": null,
+        "labourAuthorityUrl": "https://welfare.gov.am/",
         "publicJobsUrl": null,
-        "workPermitUrl": null,
-        "status": "needs_country_level_research"
+        "workPermitUrl": "https://workpermit.am/",
+        "status": "partially_verified_official_sources"
       },
       "mobility": {
-        "immigrationAuthorityUrl": null,
+        "immigrationAuthorityUrl": "https://migration.mia.gov.am/",
         "visaUrl": null,
         "residencePermitUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "enterprise": {
         "businessRegistrationUrl": null,
@@ -134,7 +134,8 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "sectorSourcesLastReviewed": "2026-12-21"
     },
     {
       "iso3": "AZE",
@@ -145,15 +146,15 @@
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
       "sourceStatus": "government_portal_directory",
       "education": {
-        "authorityUrl": null,
-        "universitiesUrl": null,
+        "authorityUrl": "https://www.edu.gov.az/",
+        "universitiesUrl": "https://studyinazerbaijan.edu.az/",
         "accreditationUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "funding": {
-        "scholarshipsUrl": null,
+        "scholarshipsUrl": "https://studyinazerbaijan.edu.az/",
         "studentFinanceUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "work": {
         "labourAuthorityUrl": null,
@@ -178,7 +179,8 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "sectorSourcesLastReviewed": "2026-12-21"
     },
     {
       "iso3": "BHR",
@@ -189,10 +191,10 @@
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
       "sourceStatus": "government_portal_directory",
       "education": {
-        "authorityUrl": null,
+        "authorityUrl": "https://moe.gov.bh/",
         "universitiesUrl": null,
         "accreditationUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "funding": {
         "scholarshipsUrl": null,
@@ -200,16 +202,16 @@
         "status": "needs_country_level_research"
       },
       "work": {
-        "labourAuthorityUrl": null,
+        "labourAuthorityUrl": "https://lmra.gov.bh/en/home",
         "publicJobsUrl": null,
         "workPermitUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "mobility": {
         "immigrationAuthorityUrl": null,
-        "visaUrl": null,
+        "visaUrl": "https://www.evisa.gov.bh/",
         "residencePermitUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "enterprise": {
         "businessRegistrationUrl": null,
@@ -222,7 +224,8 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "sectorSourcesLastReviewed": "2026-12-21"
     },
     {
       "iso3": "BGD",
@@ -246,8 +249,8 @@
       "work": {
         "labourAuthorityUrl": null,
         "publicJobsUrl": null,
-        "workPermitUrl": null,
-        "status": "needs_country_level_research"
+        "workPermitUrl": "https://investbangladesh.gov.bd/",
+        "status": "partially_verified_official_sources"
       },
       "mobility": {
         "immigrationAuthorityUrl": null,
@@ -257,16 +260,17 @@
       },
       "enterprise": {
         "businessRegistrationUrl": null,
-        "investmentAuthorityUrl": null,
+        "investmentAuthorityUrl": "https://investbangladesh.gov.bd/",
         "grantsUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "living": {
         "statisticsUrl": null,
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "sectorSourcesLastReviewed": "2026-12-21"
     },
     {
       "iso3": "BTN",
@@ -277,10 +281,10 @@
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
       "sourceStatus": "government_portal_directory",
       "education": {
-        "authorityUrl": null,
+        "authorityUrl": "https://education.gov.bt/",
         "universitiesUrl": null,
         "accreditationUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "funding": {
         "scholarshipsUrl": null,
@@ -294,10 +298,10 @@
         "status": "needs_country_level_research"
       },
       "mobility": {
-        "immigrationAuthorityUrl": null,
+        "immigrationAuthorityUrl": "https://www.doi.gov.bt/",
         "visaUrl": null,
         "residencePermitUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "enterprise": {
         "businessRegistrationUrl": null,
@@ -310,7 +314,8 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "sectorSourcesLastReviewed": "2026-12-21"
     },
     {
       "iso3": "BRN",
@@ -321,10 +326,10 @@
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
       "sourceStatus": "government_portal_directory",
       "education": {
-        "authorityUrl": null,
+        "authorityUrl": "https://www.moe.gov.bn/",
         "universitiesUrl": null,
         "accreditationUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "funding": {
         "scholarshipsUrl": null,
@@ -332,29 +337,30 @@
         "status": "needs_country_level_research"
       },
       "work": {
-        "labourAuthorityUrl": null,
+        "labourAuthorityUrl": "https://www.labour.gov.bn/",
         "publicJobsUrl": null,
         "workPermitUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "mobility": {
-        "immigrationAuthorityUrl": null,
+        "immigrationAuthorityUrl": "https://www.immigration.gov.bn/",
         "visaUrl": null,
         "residencePermitUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "enterprise": {
         "businessRegistrationUrl": null,
-        "investmentAuthorityUrl": null,
+        "investmentAuthorityUrl": "https://www.bedb.gov.bn/",
         "grantsUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "living": {
         "statisticsUrl": null,
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "sectorSourcesLastReviewed": "2026-12-21"
     },
     {
       "iso3": "KHM",
@@ -409,15 +415,15 @@
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
       "sourceStatus": "government_portal_directory",
       "education": {
-        "authorityUrl": null,
+        "authorityUrl": "https://en.moe.gov.cn/",
         "universitiesUrl": null,
         "accreditationUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "funding": {
-        "scholarshipsUrl": null,
+        "scholarshipsUrl": "https://www.campuschina.org/",
         "studentFinanceUrl": null,
-        "status": "needs_country_level_research"
+        "status": "partially_verified_official_sources"
       },
       "work": {
         "labourAuthorityUrl": null,
@@ -442,7 +448,8 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "sectorSourcesLastReviewed": "2026-12-21"
     },
     {
       "iso3": "CYP",
@@ -6216,6 +6223,23 @@
         "status": "needs_country_level_research"
       },
       "lastReviewed": "2026-12-21"
+    }
+  ],
+  "researchBatches": [
+    {
+      "id": "asia-batch-01",
+      "countries": [
+        "Armenia",
+        "Azerbaijan",
+        "Bahrain",
+        "Bangladesh",
+        "Bhutan",
+        "Brunei Darussalam",
+        "Cambodia",
+        "China"
+      ],
+      "reviewedAt": "2026-12-21",
+      "note": "Initial official-source verification. Only confirmed ministry, government or statutory-agency links have been entered. This is a partial source directory, not a complete legal, admissions, scholarship or live-opportunity profile. Cambodia remains pending in this batch."
     }
   ]
 }
