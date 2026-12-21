@@ -62,3 +62,16 @@ Before adding or changing an entry:
 
 ### Before adding backend features
 The current browser-only privacy notice is accurate for this static prototype. If you add accounts, analytics, cookies beyond essential hosting, forms, cloud sync or a database, review security, consent, retention, access controls and the privacy notice before launch.
+
+
+## Global Explorer prototype (December 2026)
+
+A new country-to-country pathway planner is available at:
+- Web: https://ndatimanajeande-a11y.github.io/globalpath/global-explorer.html
+- Android source: [mobile/lib/main.dart](mobile/lib/main.dart) (Pathway tab)
+
+The planner accepts open-text origin, destination and citizenship countries, plus an opportunity category, career/education stage and funding situation. It produces a practical checklist covering providers, eligibility, funding, immigration, work rights, living costs or programme preparation depending on the selected goal.
+
+The web planner includes research shortcuts to help users locate official destination-country sources. Those links are search starting points, not verified listings. The planner does not yet query a live global opportunity database, calculate legal eligibility, or provide legal advice. The Android planner currently creates an on-device checklist and is also a prototype.
+
+The worldwide product scope is not restricted to a predefined set of destination countries. Actual country information and opportunities must be added progressively with official sources, source URLs, verification status and last-checked dates. Citizenship, legal residence and current location must remain distinct data points.
