@@ -102,6 +102,10 @@ class GlobalPathHome extends StatefulWidget {
 class _GlobalPathHomeState extends State<GlobalPathHome> {
   int _selectedIndex = 0;
   final Set<String> _savedIds = <String>{};
+  final List<_ApplicationRecord> _applications = <_ApplicationRecord>[];
+  final Map<String, String> _profile = <String, String>{
+    'name': '', 'country': '', 'education': '', 'goal': '',
+  };
 
   void _toggleSaved(String id) {
     setState(() {
@@ -122,8 +126,16 @@ class _GlobalPathHomeState extends State<GlobalPathHome> {
         savedIds: _savedIds,
         onToggleSaved: _toggleSaved,
       ),
-      const ApplicationsPage(),
-      const ProfilePage(),
+      ApplicationsPage(
+        records: _applications,
+        onAdd: (title, provider) => setState(() => _applications.add(_ApplicationRecord(title, provider))),
+        onStatus: (record, status) => setState(() => record.status = status),
+        onDelete: (record) => setState(() => _applications.remove(record)),
+      ),
+      ProfilePage(
+        profile: _profile,
+        onSave: (values) => setState(() => _profile.addAll(values)),
+      ),
     ];
 
     return Scaffold(
@@ -454,36 +466,249 @@ class SavedPage extends StatelessWidget {
   }
 }
 
+class _ApplicationRecord {
+  _ApplicationRecord(this.title, this.provider);
+  final String title;
+  final String provider;
+  String status = 'Preparing';
+}
+
 class ApplicationsPage extends StatelessWidget {
-  const ApplicationsPage({super.key});
+  const ApplicationsPage({
+    required this.records,
+    required this.onAdd,
+    required this.onStatus,
+    required this.onDelete,
+    super.key,
+  });
+
+  final List<_ApplicationRecord> records;
+  final void Function(String, String) onAdd;
+  final void Function(_ApplicationRecord, String) onStatus;
+  final ValueChanged<_ApplicationRecord> onDelete;
+
+  Future<void> _addDialog(BuildContext context) async {
+    final title = TextEditingController();
+    final provider = TextEditingController();
+    final formKey = GlobalKey<FormState>();
+    final result = await showDialog<List<String>>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Add an application'),
+        content: Form(
+          key: formKey,
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            TextFormField(
+              controller: title,
+              decoration: const InputDecoration(labelText: 'Programme or opportunity'),
+              validator: (value) => value == null || value.trim().isEmpty ? 'Enter a name' : null,
+            ),
+            const SizedBox(height: 10),
+            TextFormField(
+              controller: provider,
+              decoration: const InputDecoration(labelText: 'Provider or institution'),
+              validator: (value) => value == null || value.trim().isEmpty ? 'Enter a provider' : null,
+            ),
+          ]),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(dialogContext), child: const Text('Cancel')),
+          FilledButton(
+            onPressed: () {
+              if (formKey.currentState!.validate()) {
+                Navigator.pop(dialogContext, [title.text.trim(), provider.text.trim()]);
+              }
+            },
+            child: const Text('Add'),
+          ),
+        ],
+      ),
+    );
+    title.dispose();
+    provider.dispose();
+    if (result != null) onAdd(result[0], result[1]);
+  }
 
   @override
   Widget build(BuildContext context) {
-    return const _SimplePage(
-      title: 'Application tracker',
-      subtitle: 'A clear place to organize your applications and next steps.',
-      child: _EmptyState(
-        icon: Icons.assignment_outlined,
-        title: 'Your tracker is ready for its next stage',
-        message: 'Application records will be added after the profile and local data workflow is implemented.',
-      ),
+    return _SimplePage(
+      title: 'Application workspace',
+      subtitle: 'Organize your next steps from preparation to a final decision.',
+      child: records.isEmpty
+          ? _EmptyState(
+              icon: Icons.assignment_outlined,
+              title: 'Your application journey starts here',
+              message: 'Add a programme, scholarship, internship or fellowship to track your progress.',
+              action: FilledButton.icon(
+                onPressed: () => _addDialog(context),
+                icon: const Icon(Icons.add),
+                label: const Text('Add an application'),
+              ),
+            )
+          : ListView.separated(
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+              itemCount: records.length,
+              separatorBuilder: (_, __) => const SizedBox(height: 10),
+              itemBuilder: (context, index) {
+                final record = records[index];
+                return Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(16),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Row(children: [
+                        Expanded(child: Text(record.title, style: const TextStyle(fontWeight: FontWeight.w800))),
+                        PopupMenuButton<String>(
+                          tooltip: 'Update status',
+                          onSelected: (value) => onStatus(record, value),
+                          itemBuilder: (_) => const [
+                            PopupMenuItem(value: 'Interested', child: Text('Interested')),
+                            PopupMenuItem(value: 'Preparing', child: Text('Preparing')),
+                            PopupMenuItem(value: 'Ready to apply', child: Text('Ready to apply')),
+                            PopupMenuItem(value: 'Submitted', child: Text('Submitted')),
+                            PopupMenuItem(value: 'Interview / assessment', child: Text('Interview / assessment')),
+                            PopupMenuItem(value: 'Offer received', child: Text('Offer received')),
+                            PopupMenuItem(value: 'Not selected', child: Text('Not selected')),
+                            PopupMenuItem(value: 'Withdrawn', child: Text('Withdrawn')),
+                          ],
+                        ),
+                      ]),
+                      const SizedBox(height: 4),
+                      Text(record.provider, style: const TextStyle(color: Colors.black54)),
+                      const SizedBox(height: 8),
+                      Row(children: [
+                        Chip(label: Text(record.status)),
+                        const Spacer(),
+                        TextButton.icon(
+                          onPressed: () => onDelete(record),
+                          icon: const Icon(Icons.delete_outline, size: 17),
+                          label: const Text('Remove'),
+                        ),
+                      ]),
+                    ]),
+                  ),
+                );
+              },
+            ),
     );
   }
 }
 
-class ProfilePage extends StatelessWidget {
-  const ProfilePage({super.key});
+class ProfilePage extends StatefulWidget {
+  const ProfilePage({required this.profile, required this.onSave, super.key});
+  final Map<String, String> profile;
+  final ValueChanged<Map<String, String>> onSave;
+
+  @override
+  State<ProfilePage> createState() => _ProfilePageState();
+}
+
+class _ProfilePageState extends State<ProfilePage> {
+  late final TextEditingController _name;
+  late final TextEditingController _country;
+  late final TextEditingController _education;
+  late final TextEditingController _goal;
+  bool _editing = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _name = TextEditingController(text: widget.profile['name']);
+    _country = TextEditingController(text: widget.profile['country']);
+    _education = TextEditingController(text: widget.profile['education']);
+    _goal = TextEditingController(text: widget.profile['goal']);
+  }
+
+  @override
+  void dispose() {
+    _name.dispose();
+    _country.dispose();
+    _education.dispose();
+    _goal.dispose();
+    super.dispose();
+  }
+
+  void _save() {
+    widget.onSave({
+      'name': _name.text.trim(),
+      'country': _country.text.trim(),
+      'education': _education.text.trim(),
+      'goal': _goal.text.trim(),
+    });
+    setState(() => _editing = false);
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('Profile saved for this app session.')),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
-    return const _SimplePage(
-      title: 'Your profile',
-      subtitle: 'Build a profile to help organize opportunities that fit your goals.',
-      child: _EmptyState(
-        icon: Icons.person_outline,
-        title: 'Your journey, in one place',
-        message: 'Profile creation and secure account sign-in are planned for a later milestone.',
+    final completed = widget.profile.values.where((value) => value.trim().isNotEmpty).length;
+    return _SimplePage(
+      title: 'Student profile',
+      subtitle: 'A portable starting point for your education and career journey.',
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+        children: [
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                const Text('PROFILE COMPLETENESS', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 11, letterSpacing: 1)),
+                const SizedBox(height: 10),
+                LinearProgressIndicator(value: completed / 4, minHeight: 8),
+                const SizedBox(height: 8),
+                Text('$completed of 4 profile details added'),
+              ]),
+            ),
+          ),
+          const SizedBox(height: 12),
+          if (_editing) ...[
+            _profileField('Full name', _name, 'Your name'),
+            _profileField('Country of residence', _country, 'Country'),
+            _profileField('Education level', _education, 'e.g. Secondary school graduate'),
+            _profileField('Current goal', _goal, 'e.g. Study computer science'),
+            FilledButton(onPressed: _save, child: const Text('Save profile')),
+          ] else ...[
+            _profileValue('Full name', widget.profile['name']),
+            _profileValue('Country of residence', widget.profile['country']),
+            _profileValue('Education level', widget.profile['education']),
+            _profileValue('Current goal', widget.profile['goal']),
+            OutlinedButton.icon(
+              onPressed: () => setState(() => _editing = true),
+              icon: const Icon(Icons.edit_outlined),
+              label: const Text('Edit profile'),
+            ),
+          ],
+          const SizedBox(height: 12),
+          const Text(
+            'Prototype note: this profile is held in the current app session only. There is no account, secure cloud storage or cross-device sync yet.',
+            style: TextStyle(color: Colors.black54, fontSize: 12, height: 1.4),
+          ),
+        ],
       ),
+    );
+  }
+
+  Widget _profileField(String label, TextEditingController controller, String hint) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(label, style: const TextStyle(fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        TextField(controller: controller, decoration: InputDecoration(hintText: hint)),
+      ]),
+    );
+  }
+
+  Widget _profileValue(String label, String? value) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 9),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(label, style: const TextStyle(color: Colors.black54, fontSize: 12)),
+        const SizedBox(height: 3),
+        Text(value == null || value.isEmpty ? 'Not added yet' : value),
+        const Divider(height: 18),
+      ]),
     );
   }
 }
