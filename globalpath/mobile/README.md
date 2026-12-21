@@ -1,18 +1,21 @@
 # GlobalPath Android (Flutter)
 
-**Status:** Flutter source foundation committed. The app has not yet been generated with the local Android platform scaffolding, compiled, or tested on a device. Listings currently shown in the Discover screen are illustrative demo records, not live opportunities.
+**Status:** Flutter source foundation and first local workflows are committed. The app has not yet been generated with native platform scaffolding, compiled, or tested on a device. Discover cards are illustrative demo records, not live opportunities.
 
-GlobalPath is designed to help students discover and navigate education, skills, work, leadership and enterprise opportunities worldwide.
+GlobalPath is designed as a global student opportunity and application ecosystem, bringing together education, funding, skills, work, leadership and enterprise pathways.
 
-## Current starter features
+## Current prototype features
 
-- Material 3 Flutter app shell
-- Discover screen with local sample search
-- Clearly labelled demo opportunity cards
-- Save and unsave sample listings on the current device session
-- Saved, Applications and Profile navigation placeholders
-- Initial widget smoke test
-- No paid packages, API keys, analytics, or backend dependency
+- Material 3 Flutter app shell with Discover, Saved, Applications and Profile sections
+- Search and category filtering across illustrative sample records
+- Save and unsave sample listings during the current app session
+- Add and remove personal application-tracker records
+- Update application stages: interested, preparing, ready to apply, submitted, interview/assessment, offer received, not selected or withdrawn
+- Edit a basic student profile with a simple completeness indicator
+- Widget tests for navigation, adding an application and editing a profile
+- No paid packages, API keys, analytics, authentication or backend dependency
+
+**Important limitations:** profile, saved items and application records are currently held in app memory only. They are not persisted after the app process closes and are not synchronized between devices. Sample opportunity cards are not real listings. The app does not submit applications to institutions.
 
 ## Windows 10/11 setup
 
@@ -70,7 +73,7 @@ flutter doctor --android-licenses
 
 ### 5. Run on your Android phone
 
-On the phone, enable Developer options and USB debugging. Connect it by USB, choose File transfer if the phone asks for a USB mode, and approve the computer's debugging fingerprint.
+On the phone, enable Developer options and USB debugging. Connect it by USB and approve the computer's debugging fingerprint.
 
 Then run:
 
@@ -79,19 +82,19 @@ flutter devices
 flutter run
 ```
 
-If Windows does not recognize the phone, install the appropriate USB driver from the phone manufacturer's support site. Wireless debugging is another option once USB setup is working.
+If Windows does not recognize your phone, install the appropriate USB driver from the phone manufacturer's support site.
 
 ## Development principles
 
 - Keep the existing website in the parent `globalpath/` directory intact.
-- Do not present sample listings as real, verified or currently open opportunities.
-- Do not add production secrets, service-role keys or private API keys to the repository.
-- Build useful core workflows before adding AI, notifications or paid services.
-- Add authentication and cloud synchronization only after the local app flows are tested.
-- Keep the first release Android-focused; distribution is intentionally deferred.
+- Never present sample listings as real, verified or currently open opportunities.
+- Never add production secrets, service-role keys or private API keys to the repository.
+- Build and test useful core workflows before adding AI, notifications or paid services.
+- Add authentication and cloud synchronization only after local workflows are tested.
+- Keep the first release Android-focused; public distribution is intentionally deferred.
 
 ## Architecture direction
 
-The starter deliberately has no third-party Dart dependencies. As the app grows, introduce feature-based folders, routing and state management only when needed and keep dependency choices documented.
+The starter deliberately has no third-party Dart dependencies. As the app grows, introduce feature-based folders, routing and state management only when they are useful and documented.
 
 See [ANDROID-IMPLEMENTATION-PLAN.md](../ANDROID-IMPLEMENTATION-PLAN.md) for the broader product scope, security principles, proposed data model and staged roadmap.
