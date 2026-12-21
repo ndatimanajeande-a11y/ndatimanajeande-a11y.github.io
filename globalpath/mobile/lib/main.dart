@@ -534,6 +534,11 @@ class ApplicationsPage extends StatelessWidget {
     return _SimplePage(
       title: 'Application workspace',
       subtitle: 'Organize your next steps from preparation to a final decision.',
+      action: FilledButton.icon(
+        onPressed: () => _addDialog(context),
+        icon: const Icon(Icons.add),
+        label: const Text('Add'),
+      ),
       child: records.isEmpty
           ? _EmptyState(
               icon: Icons.assignment_outlined,
