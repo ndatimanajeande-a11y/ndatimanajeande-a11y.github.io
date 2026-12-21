@@ -100,7 +100,7 @@ The worldwide product scope is not restricted to a predefined set of destination
 - Global directory: https://ndatimanajeande-a11y.github.io/globalpath/global-country-intelligence.html
 - Structured dataset: [data/global-140.json](data/global-140.json)
 - Adds 140 country and territory records outside Africa across Asia (48), Europe (43), the Americas (35) and Oceania (14), using the UN DESA Country & City Portals directory as the starting-point reference.
-- The State of Palestine is retained as a directory entry, but the UN DESA source does not list a national portal URL for it.
+- Ten entries currently have no portal URL confirmed in the reviewed UN DESA directory extract; these are left blank rather than guessed.
 - The dataset contains ISO alpha-3 identifiers, regional groupings, government portal starting points, source references, and separate sector research fields for education, funding, work, mobility, enterprise and living.
 - **Coverage limitation:** these are national portal directory starting points, not 140 fully researched country guides. Sector-specific official sources and opportunity records remain marked as pending until verified with competent authorities.
 - UN DESA source: https://ekap.desa.un.org/Resources
