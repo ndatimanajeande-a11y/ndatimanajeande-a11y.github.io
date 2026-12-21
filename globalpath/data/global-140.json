@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "updatedAt": "2026-12-21",
   "coverageDefinition": "140 country and territory entries outside Africa, organized by the UN DESA Country & City Portals directory's Asia, Europe, Americas and Oceania groupings. Includes the State of Palestine, listed without a national portal URL by the UN directory. It is not a strict list of UN Member States.",
-  "coverageStatus": "national government portal starting points sourced from the UN DESA directory; sector-level official sources and opportunity records are not yet researched or verified",
+  "coverageStatus": "140 country and territory records across four regions; national portal links are included only where present in the reviewed UN DESA directory extract. Sector-level official sources and opportunities remain pending.",
   "sourceDirectory": {
     "name": "United Nations DESA – Country & City Portals",
     "url": "https://ekap.desa.un.org/Resources",
@@ -37,7 +37,8 @@
       "Do not label an opportunity open unless its official provider page confirms the current call and deadline.",
       "Keep citizenship, legal residence and current physical location separate.",
       "Visa, work-rights and regulated-profession guidance must link to the competent authority and include a last-checked date.",
-      "Use needs_review or not_found rather than inventing a URL."
+      "Use needs_review or not_found rather than inventing a URL.",
+      "Do not fill gaps in the source directory with guessed government URLs; leave the portal field null until an official source is independently confirmed."
     ]
   },
   "regionCounts": {
@@ -887,10 +888,10 @@
       "iso3": "KAZ",
       "name": "Kazakhstan",
       "region": "Asia",
-      "governmentPortal": "https://www.gov.kz",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -925,16 +926,17 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "KWT",
       "name": "Kuwait",
       "region": "Asia",
-      "governmentPortal": "https://www.e.gov.kw",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -969,16 +971,17 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "KGZ",
       "name": "Kyrgyzstan",
       "region": "Asia",
-      "governmentPortal": "https://www.gov.kg",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -1013,16 +1016,17 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "LAO",
       "name": "Lao People's Democratic Republic",
       "region": "Asia",
-      "governmentPortal": "https://www.gov.la",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -1057,16 +1061,17 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "LBN",
       "name": "Lebanon",
       "region": "Asia",
-      "governmentPortal": "https://www.gov.lb",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -1101,7 +1106,8 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "MYS",
@@ -1239,10 +1245,10 @@
       "iso3": "MMR",
       "name": "Myanmar",
       "region": "Asia",
-      "governmentPortal": "https://www.myanmar.gov.mm",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -1277,7 +1283,8 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "NPL",
@@ -2999,10 +3006,10 @@
       "iso3": "LVA",
       "name": "Latvia",
       "region": "Europe",
-      "governmentPortal": "https://www.latvija.gov.lv",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -3037,16 +3044,17 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "LIE",
       "name": "Liechtenstein",
       "region": "Europe",
-      "governmentPortal": "https://www.llv.li",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -3081,16 +3089,17 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "LTU",
       "name": "Lithuania",
       "region": "Europe",
-      "governmentPortal": "https://www.lietuva.lt",
+      "governmentPortal": null,
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
-      "sourceStatus": "government_portal_directory",
+      "sourceStatus": "portal_not_listed_in_source_extract",
       "education": {
         "authorityUrl": null,
         "universitiesUrl": null,
@@ -3125,13 +3134,14 @@
         "healthAuthorityUrl": null,
         "status": "needs_country_level_research"
       },
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-21",
+      "governmentPortalAuditNote": "No national portal URL was confirmed in the UN DESA directory material reviewed for this release. A link is intentionally omitted pending independent official-source verification."
     },
     {
       "iso3": "LUX",
       "name": "Luxembourg",
       "region": "Europe",
-      "governmentPortal": "https://guichet.public.lu",
+      "governmentPortal": "https://www.luxembourg.lu",
       "governmentPortalEvidence": "United Nations DESA Country & City Portals directory",
       "governmentPortalEvidenceUrl": "https://ekap.desa.un.org/Resources",
       "sourceStatus": "government_portal_directory",
