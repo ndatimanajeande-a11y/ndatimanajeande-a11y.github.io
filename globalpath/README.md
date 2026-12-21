@@ -85,3 +85,11 @@ The worldwide product scope is not restricted to a predefined set of destination
 - Provides a shared research framework for education, funding, immigration, labour, enterprise and living information.
 
 **Coverage status:** the 54-country selector and pathway-research prototype are implemented. This is not yet 54 fully researched country guides or a live verified opportunities database. Country-specific providers, rules, costs, calls and deadlines must be researched and verified progressively from official sources.
+
+## Africa 54 country intelligence directory (December 2026)
+
+- Country intelligence page: https://ndatimanajeande-a11y.github.io/globalpath/africa-country-intelligence.html
+- Structured dataset: [data/africa-54.json](data/africa-54.json)
+- Includes 54 UN African member-state records, ISO alpha-3 codes, African region, a national government portal starting point where identified, portal evidence notes, and separate sector research status fields for education, funding, work, mobility, enterprise and living.
+- The directory deliberately distinguishes a national portal directory entry from a verified education, immigration, labour or scholarship source. Sector-specific links and live opportunity records remain marked for research until confirmed from competent official authorities.
+- The African Union has 55 members; the Sahrawi Arab Democratic Republic is an AU member and is not included in the 54 UN-member-state country dataset. See the AU member list for the distinction.
