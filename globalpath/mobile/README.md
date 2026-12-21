@@ -98,3 +98,12 @@ If Windows does not recognize your phone, install the appropriate USB driver fro
 The starter deliberately has no third-party Dart dependencies. As the app grows, introduce feature-based folders, routing and state management only when they are useful and documented.
 
 See [ANDROID-IMPLEMENTATION-PLAN.md](../ANDROID-IMPLEMENTATION-PLAN.md) for the broader product scope, security principles, proposed data model and staged roadmap.
+
+
+## Global opportunity vision
+
+GlobalPath is designed for country-to-country journeys worldwide, not only applications to the United States or other popular destinations. A person in the USA should be able to explore studying in Burundi; a person in Asia should be able to explore working in a European country.
+
+The longer-term product includes global country guides, education and employment pathways, official visa and work-permit sources, transparent eligibility, source-verified listings, reusable profiles and an application workspace. Rules must be shown separately for each destination country; Europe is not one immigration system.
+
+See [Global Opportunity and Mobility Architecture](../GLOBAL_OPPORTUNITY_ARCHITECTURE.md) for the product vision, example journeys, trust principles and phased build plan.
