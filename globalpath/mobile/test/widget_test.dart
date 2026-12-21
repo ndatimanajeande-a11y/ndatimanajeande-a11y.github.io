@@ -42,7 +42,7 @@ void main() {
     await tester.tap(find.text('Edit profile'));
     await tester.pumpAndSettle();
 
-    await tester.enterText(find.widgetWithText(TextField, 'Your name'), 'Student Example');
+    await tester.enterText(find.byType(TextField).first, 'Student Example');
     await tester.tap(find.text('Save profile'));
     await tester.pumpAndSettle();
 
