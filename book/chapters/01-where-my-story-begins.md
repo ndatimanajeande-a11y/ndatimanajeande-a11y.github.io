@@ -81,3 +81,15 @@ The next two photographs show a green rural landscape with banana plants, thick 
 **Photograph 4: Growing among the hills.** This view of vegetation and cultivated land reminds me of the importance of agriculture and the people whose livelihoods depend on the land. It also connects to my interest in practical solutions for rural communities. I want the knowledge I gain through education to remain connected to the places and people that shaped me.
 
 These photographs add another part of the story: not only the challenges I hope to address, but also the landscape, work and community that are part of where I come from.
+
+## Learning and Responsibility on Nkombo Island
+
+My secondary-school journey also took me to GS Saint Pierre Nkombo. Life there was different from studying on the mainland. The school was on Nkombo Island, and food supplies were brought by boat. This was part of the practical reality of boarding-school life: the things students needed had to reach the island.
+
+I was given responsibility as Head Boy. I led 32 students when we unloaded food supplies, an activity that took place three times each term. Among the supplies were sacks of rice weighing 25 kilograms. I remember carrying those sacks even though I was about 140 centimetres tall. The responsibility was physical as well as organisational. It required me to take part in the work alongside the other students.
+
+My learning was also shaped by the people around me. My chemistry teacher, Mr Joseph Hategekimana, took my curiosity seriously. He paired me with my deskmate, Nadia. She was strong in mathematics, while chemistry was one of my strengths. He encouraged us to collaborate and learn from one another.
+
+That arrangement reminded me that learning does not happen only through individual effort. A classmate may understand something that I find difficult, just as I may be able to help with a subject that is easier for me. Working together allowed us to bring different strengths to the same learning experience.
+
+When I look back at my time on Nkombo Island, I remember both the academic work and the responsibilities that came with being part of the school community. I was there to study, but I was also learning how to contribute, cooperate and carry responsibility. Those experiences became part of my preparation for life beyond school.
