@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff7f4">
+<title>For Evelyne | A Special Celebration</title>
+<style>
+:root{--ink:#342b39;--rose:#d85c78;--cream:#fff9f4;--gold:#d7a94b;--lav:#a99acb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 12% 8%,#ffe2e8 0,transparent 25%),radial-gradient(circle at 90% 20%,#e8e3ff 0,transparent 25%),var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+main{max-width:760px;margin:auto;padding:34px 20px 70px;position:relative;z-index:1}
+.hero{text-align:center;min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.eyebrow{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#9b6574}
+h1{font-size:clamp(42px,9vw,76px);line-height:1.02;margin:18px 0 12px;color:#8f3f5b;font-weight:normal}
+.subtitle{font-size:18px;line-height:1.6;max-width:490px;color:#6c5a67}
+.seal{margin:28px 0 0;border:1px solid #e7bdc7;border-radius:999px;padding:12px 19px;color:#96566b;font:12px Arial,sans-serif;letter-spacing:.08em}
+.scroll{margin-top:42px;font:12px Arial,sans-serif;color:#9b7885}
+.card{background:rgba(255,255,255,.82);border:1px solid #f0dce0;border-radius:24px;padding:clamp(25px,6vw,54px);box-shadow:0 18px 55px rgba(117,73,91,.09);backdrop-filter:blur(8px)}
+.card h2{text-align:center;font-weight:normal;color:#934c64;font-size:30px;margin:0 0 30px}
+p{font-size:17px;line-height:1.85;margin:0 0 17px}
+.gifts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.gift{background:#fff7f8;border:1px solid #f2dce2;border-radius:16px;padding:18px}
+.gift strong{display:block;color:#96536a;margin-bottom:8px;font-size:18px}
+.sign{margin-top:32px;color:#8f3f5b;font-size:19px}
+.footer{text-align:center;padding:30px 10px;color:#8b7480;font:12px/1.8 Arial,sans-serif}
+.balloon{position:fixed;bottom:-140px;width:48px;height:62px;border-radius:50% 50% 45% 45%;opacity:.72;z-index:0;animation:floatUp linear infinite;pointer-events:none;box-shadow:inset -8px -8px 0 #0000000b}
+.balloon:after{content:"";position:absolute;left:22px;bottom:-8px;border-left:4px solid transparent;border-right:4px solid transparent;border-top:9px solid currentColor}
+.balloon:before{content:"";position:absolute;left:24px;top:61px;height:100px;border-left:1px solid #a99aa0;transform:rotate(4deg);opacity:.8}
+@keyframes floatUp{to{transform:translateY(-125vh) translateX(22px) rotate(8deg)}}
+.sparkle{position:fixed;top:-20px;width:7px;height:12px;opacity:.8;z-index:0;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@media(max-width:520px){.gifts{grid-template-columns:1fr}.hero{min-height:76vh}p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<main>
+<section class="hero">
+<div class="eyebrow">A little celebration made with care</div>
+<h1>Congratulations,<br>Evelyne!</h1>
+<div class="subtitle">Today is a beautiful milestone. May this moment remind you how far you have come and how much possibility lies ahead.</div>
+<div class="seal">WITH JOY • FAITH • WARM WISHES</div>
+<div class="scroll">A personal note for you ↓</div>
+</section>
+<article class="card">
+<h2>Dear Evelyne,</h2>
+<p>First, I want to give thanks to the Lord for bringing you this far. Today is not just another day; it is a special moment that marks your growth, dedication, and achievement.</p>
+<p>I am truly glad to praise the Lord for what He has done in your life and for the journey that has brought you to this important milestone.</p>
+<p>I don't take this occasion for granted. Behind this achievement are prayers, sacrifices, challenges, and God's grace.</p>
+<p>I also have two small gifts for you:</p>
+<div class="gifts">
+<div class="gift"><strong>✧ A notebook</strong>I hope it helps you plan your days, capture your ideas, set goals, and organize the steps towards a brighter future.</div>
+<div class="gift"><strong>✧ A pen</strong>May it inspire you to write your dreams, express your thoughts, share your knowledge, and make your ideas count.</div>
+</div>
+<p>Remember, your graduation is not the end of your journey. It is the beginning of another chapter filled with opportunities, responsibilities, and possibilities.</p>
+<p>Continue trusting God, working hard, learning, and believing in the future ahead of you. May you keep growing in wisdom, courage, kindness, and purpose.</p>
+<p><strong>Enjoy your special day. I am genuinely happy for you. Congratulations once again!</strong></p>
+<div class="sign">With sincere congratulations,<br>Your friend</div>
+</article>
+<div class="footer">Made especially for your graduation celebration · 23 December 2026</div>
+</main>
+<script>
+(()=>{const sky=document.getElementById('sky');const colors=['#f3a6b7','#e9c66d','#a9c5e8','#b8acd8','#a9d0b4'];for(let i=0;i<13;i++){const b=document.createElement('i');b.className='balloon';b.style.left=(Math.random()*100)+'%';b.style.background=colors[i%colors.length];b.style.color=colors[i%colors.length];b.style.animationDuration=(17+Math.random()*18)+'s';b.style.animationDelay=(-Math.random()*28)+'s';b.style.transform='scale('+(0.65+Math.random()*.65)+')';sky.appendChild(b)}for(let i=0;i<24;i++){const s=document.createElement('i');s.className='sparkle';s.style.left=(Math.random()*100)+'%';s.style.background=colors[i%colors.length];s.style.animationDuration=(9+Math.random()*13)+'s';s.style.animationDelay=(-Math.random()*20)+'s';sky.appendChild(s)}})();
+</script>
+</body></html>
