@@ -3,7 +3,7 @@
 GlobalPath is an independent, country-aware opportunity navigation project for people worldwide. It connects education, skills, work, leadership, enterprise and the practical conditions needed to access them. The current public website remains an early static prototype.
 
 ## Live pages
-- Main platform: https://ndatimanajeande-a11y.github.io/globalpath/
+- Main platform: https://ndatimanajeande-a11y.github.io/globalpath/\n- Learner workspace MVP: https://ndatimanajeande-a11y.github.io/globalpath/workspace.html
 - About: https://ndatimanajeande-a11y.github.io/globalpath/about.html
 - Global ecosystem and product strategy: https://ndatimanajeande-a11y.github.io/globalpath/ecosystem.html
 - Pathway planner: https://ndatimanajeande-a11y.github.io/globalpath/pathways.html
@@ -142,3 +142,14 @@ The worldwide product scope is not restricted to a predefined set of destination
 - Global expansion and operating blueprint: https://ndatimanajeande-a11y.github.io/globalpath/global-scale.html
 - Defines global-by-design principles, staged regional expansion, country launch standards, partner model, trust and safeguarding rules, operating roles, 12-month roadmap and outcome metrics.
 - Global reach is a product ambition, not a claim of complete country verification. Country guides and opportunity records must be checked against official sources and dated before being presented as verified.
+
+
+## Integrated learner workspace (December 2026)
+
+- Workspace: https://ndatimanajeande-a11y.github.io/globalpath/workspace.html
+- Connected modules: learner starting-point reflection, free Academy course links, locally stored talent portfolio, official opportunity and country pathway links, saved pathway shortlist, and personal action tracker.
+- The workspace is a static, mobile-responsive browser MVP. Profile, portfolio, shortlist and action data are stored in browser local storage on the current device. There is no authentication, backend, cloud synchronization, central submission or administrator dashboard.
+- Users can export their workspace data as JSON or clear local data from the Action tracker.
+- Academy links lead to published course materials; these are learning resources, not an accredited degree or recognised university programme.
+- The Rwanda GlobalPath 26 page is a separate pilot interest/application page. Do not imply that applications have been reviewed or that participants have been selected.
+- Before inviting minors or collecting applications at scale, establish appropriate safeguarding, consent, privacy, data-retention and secure form-handling procedures.
