@@ -10,6 +10,20 @@ GlobalPath is an independent, country-aware opportunity navigation project for p
 - Privacy: https://ndatimanajeande-a11y.github.io/globalpath/privacy.html
 - Terms: https://ndatimanajeande-a11y.github.io/globalpath/terms.html
 
+
+## GlobalPath MVP hub (December 2026)
+
+- MVP hub: https://ndatimanajeande-a11y.github.io/globalpath/mvp.html
+- Homepage entry: https://ndatimanajeande-a11y.github.io/globalpath/
+- Potential discovery: guided self-reflection covering interests, lived experience, preferred learning and access barriers. It is not an IQ test, diagnosis or automated eligibility decision.
+- Opportunity directory: searchable official starting points across education, skills, work, volunteering and entrepreneurship, with pathway and region filters.
+- Personal shortlist: visitors can save opportunities in browser storage and export their saved list as CSV.
+- Personal action plan: visitors can copy or save a next-step plan on their device.
+- The initial directory is intentionally a small starter collection of official portals, not a comprehensive global database or a list of currently open vacancies. Users must verify current deadlines, costs, eligibility and country restrictions with each provider.
+- No account, server-side profile database, central form submission, live provider feed, real-time deadline tracking or automatic matching is implemented. Discovery answers and saved lists remain in the visitor's browser. Do not enter sensitive information.
+- GlobalPath does not claim formal partnership with the organisations linked in the directory.
+
+
 ## Product direction
 
 GlobalPath is designed around the journey: Discover → Check fit → Prepare → Apply → Transition → Grow and contribute. It is not intended to compete only on the number of listings. Its focus is country-aware clarity, official-source transparency, readiness guidance and connected routes between learning and livelihoods.
