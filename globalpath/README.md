@@ -135,3 +135,10 @@ The worldwide product scope is not restricted to a predefined set of destination
   - UNESCO, Skills for the Future Global Platform: https://www.unesco.org/en/global-education-coalition/skills-academy/skills-future
   - Rwanda, National Employment and Skills Strategy 2024–2029: https://lmis.rw/media/resources/NESS_Abridged-2024-29-Final_web_lTJfljP.pdf
   - ILO/UNICEF, *Microcredentials for youth and work* (2025): https://www.ilo.org/publications/microcredentials-youth-and-work
+
+
+## Global scale blueprint
+
+- Global expansion and operating blueprint: https://ndatimanajeande-a11y.github.io/globalpath/global-scale.html
+- Defines global-by-design principles, staged regional expansion, country launch standards, partner model, trust and safeguarding rules, operating roles, 12-month roadmap and outcome metrics.
+- Global reach is a product ambition, not a claim of complete country verification. Country guides and opportunity records must be checked against official sources and dated before being presented as verified.
