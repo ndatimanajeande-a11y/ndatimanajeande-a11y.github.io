@@ -118,3 +118,20 @@ The worldwide product scope is not restricted to a predefined set of destination
 - The dataset contains ISO alpha-3 identifiers, regional groupings, government portal starting points, source references, and separate sector research fields for education, funding, work, mobility, enterprise and living.
 - **Coverage limitation:** these are national portal directory starting points, not 140 fully researched country guides. Sector-specific official sources and opportunity records remain marked as pending until verified with competent authorities.
 - UN DESA source: https://ekap.desa.un.org/Resources
+
+
+## Final product suite and market direction
+
+- Product strategy: https://ndatimanajeande-a11y.github.io/globalpath/products.html
+- Product sequence: Discover (Explorer) → Learn (Academy) → Prove (Talent Portfolio) → Connect (Opportunities) → Grow (GlobalPath 26 and community hubs) → long-term Institute/University vision.
+- The product page separates existing prototypes and course materials from proposed services and future institutional ambitions. Do not market planned features as live.
+- Initial market: Rwanda learners and community organisations, with a Rutsiro learning-circle test and online access. Expansion sequence: Rwanda → East Africa → wider African markets → global learners and diaspora, subject to country-by-country research and provider verification.
+- Customer groups: learners/families; schools and TVET providers; youth/community organisations; employers/project owners; universities, foundations and development partners.
+- Revenue design: keep core discovery and foundational learning free where possible; seek sponsored cohorts, institutional workshops, employer-paid services, grants and optional transparent coaching. Do not charge job seekers for access to vacancies or promise scholarships, jobs, visas or income.
+- First validation: founder completes the course and portfolio; interview 15–20 learners and 5–10 organisations/employers; run a small learning circle; track completion, evidence of skills, verified applications and genuine next-step outcomes before scaling.
+- Product limitations remain: static prototype; no live feeds, secure accounts, cloud-synced portfolio, verified job marketplace, automated matching, guaranteed income, confirmed university partnerships or accreditation.
+- Market evidence to guide product decisions:
+  - ILO, *Lifelong learning and skills for the future* (May 2026): https://www.ilo.org/publications/lifelong-learning-and-skills-future
+  - UNESCO, Skills for the Future Global Platform: https://www.unesco.org/en/global-education-coalition/skills-academy/skills-future
+  - Rwanda, National Employment and Skills Strategy 2024–2029: https://lmis.rw/media/resources/NESS_Abridged-2024-29-Final_web_lTJfljP.pdf
+  - ILO/UNICEF, *Microcredentials for youth and work* (2025): https://www.ilo.org/publications/microcredentials-youth-and-work
