@@ -20,7 +20,7 @@ I am a Rwandan learner and emerging project builder from Nkombo Island. My inter
 
 I am currently on a gap year and preparing for my next educational opportunity. I previously studied online at the University of the People for one term, then paused when the cost became unsustainable. I am not currently enrolled at a university.
 
-**Explore my work:** [Personal website](https://ndatimanajeande-a11y.github.io/) · [Projects](https://ndatimanajeande-a11y.github.io/projects.html) · [Articles](https://ndatimanajeande-a11y.github.io/blog.html) · [LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/) · [Delphi Digital Mind](https://www.delphi.co/ndatimana-dieu)
+**Explore my work:** [Academic profile](https://ndatimanajeande-a11y.github.io/academic-profile.html) · [Personal website](https://ndatimanajeande-a11y.github.io/) · [Projects](https://ndatimanajeande-a11y.github.io/projects.html) · [Articles](https://ndatimanajeande-a11y.github.io/blog.html) · [LinkedIn](https://www.linkedin.com/in/ndatimana-jean-de-dieu-8b7002415/) · [Delphi Digital Mind](https://www.delphi.co/ndatimana-dieu)
 
 ---
 
@@ -103,6 +103,7 @@ A personal reflection inspired by a visit to Nyabihu, celebrating Rwandan herita
 | Path | What you will find |
 | --- | --- |
 | `index.html` | Main personal website |
+| `academic-profile.html` | Academic interests, education, project evidence and faculty mentorship contact |
 | `projects.html` | Project case studies |
 | `blog.html` | Articles and reflections |
 | `journey.html` | Personal and learning journey |
