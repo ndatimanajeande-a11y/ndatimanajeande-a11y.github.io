@@ -107,6 +107,7 @@ A personal reflection inspired by a visit to Nyabihu, celebrating Rwandan herita
 | `blog.html` | Articles and reflections |
 | `journey.html` | Personal and learning journey |
 | `faith-and-service.html` | Faith, worship and service portfolio |
+| `leadership.html` | Leadership experience, Patron recruitment reflection and interview-development record |
 | `pais-missionary-portfolio.html` | PAIS Movement applicant portfolio |
 | `globalpath/` | GlobalPath prototype and documentation |
 | `ripple-rwanda/` | Ripple Rwanda concept and setup notes |
