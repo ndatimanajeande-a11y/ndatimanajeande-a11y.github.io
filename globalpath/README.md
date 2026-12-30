@@ -153,3 +153,12 @@ The worldwide product scope is not restricted to a predefined set of destination
 - Academy links lead to published course materials; these are learning resources, not an accredited degree or recognised university programme.
 - The Rwanda GlobalPath 26 page is a separate pilot interest/application page. Do not imply that applications have been reviewed or that participants have been selected.
 - Before inviting minors or collecting applications at scale, establish appropriate safeguarding, consent, privacy, data-retention and secure form-handling procedures.
+
+
+## Global opportunity discovery hub (December 2026)
+
+- Public hub: https://ndatimanajeande-a11y.github.io/globalpath/opportunity-universe.html
+- Covers scholarships, financial aid, jobs, remote work, internships, fellowships, grants, research, apprenticeships, courses, competitions, sports, arts, volunteering, exchanges, entrepreneurship, humanitarian work and more.
+- Links are discovery starting points. This is not an exhaustive worldwide catalogue or a live feed of all open opportunities. Every listing must be verified against the official provider, with eligibility, country restrictions, funding, costs, deadline and last-checked date recorded.
+- Structured record template: [data/opportunity-record-template.json](data/opportunity-record-template.json).
+- Never invent vacancies, deadlines, funding or partnerships. Keep closed calls archived and label unverified records clearly.
