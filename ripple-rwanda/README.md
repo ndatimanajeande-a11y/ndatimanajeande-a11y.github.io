@@ -42,6 +42,10 @@ Unless separately tested and confirmed:
 - `Code.gs`: Apps Script code for the booking workflow.
 - `SETUP-CUSTOMER-MANAGEMENT.md`: setup and workflow notes.
 
+## Research and strategy
+
+- [Beyond Building an App: What Rwanda's Digital Marketplaces Can Teach Ripple About Traction](research/marketplace-traction-rwanda.md) — research on OLADO, Murukali, Rwanda's digital adoption challenges and a proposed validation plan for Ripple.
+
 ## Development priorities
 
 1. Test the booking flow end to end using non-sensitive test data.
